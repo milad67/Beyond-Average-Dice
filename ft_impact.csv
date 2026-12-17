@@ -1,0 +1,10 @@
+set,region,profiles,target,largest_L_target,largest_C_target,C_T1ce_above_L_T1ce
+v6,WT,27,FLAIR,27,27,24
+new,WT,11,FLAIR,11,11,11
+combined,WT,38,FLAIR,38,38,35
+v6,TC,27,T1ce,27,27,26
+new,TC,11,T1ce,11,11,11
+combined,TC,38,T1ce,38,38,37
+v6,ET,27,T1ce,27,27,26
+new,ET,11,T1ce,11,11,10
+combined,ET,38,T1ce,38,38,36

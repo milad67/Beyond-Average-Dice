@@ -1,0 +1,98 @@
+id,pdf_page,table,BraTS,scope,arm,WT,TC,ET
+U001,7,1,2021,FNCT-0101,no_KD,85.60,72.36,54.44
+U001,7,1,2021,FNCT-0101,pixel,86.13,72.45,57.50
+U001,7,1,2021,FNCT-0101,pixel+latent,86.15,73.02,59.99
+U001,7,1,2021,FNCT-1100,no_KD,89.80,69.09,57.41
+U001,7,1,2021,FNCT-1100,pixel,89.97,69.29,59.54
+U001,7,1,2021,FNCT-1100,pixel+latent,90.34,70.11,60.27
+U001,7,1,2021,FNCT-0110,no_KD,78.77,85.40,86.03
+U001,7,1,2021,FNCT-0110,pixel,79.46,85.41,86.33
+U001,7,1,2021,FNCT-0110,pixel+latent,79.55,85.82,86.70
+U001,7,1,2021,FNCT-1001,no_KD,90.29,75.13,63.64
+U001,7,1,2021,FNCT-1001,pixel,90.30,75.43,66.12
+U001,7,1,2021,FNCT-1001,pixel+latent,91.17,75.57,67.34
+U001,7,1,2021,FNCT-0011,no_KD,85.39,88.79,86.11
+U001,7,1,2021,FNCT-0011,pixel,85.70,88.82,86.89
+U001,7,1,2021,FNCT-0011,pixel+latent,85.88,88.90,86.88
+U001,7,1,2021,FNCT-1010,no_KD,86.56,87.55,87.01
+U001,7,1,2021,FNCT-1010,pixel,87.43,87.85,87.73
+U001,7,1,2021,FNCT-1010,pixel+latent,92.15,89.90,87.68
+U001,7,1,2021,FNCT-1101,no_KD,90.32,75.52,63.89
+U001,7,1,2021,FNCT-1101,pixel,90.40,75.68,65.48
+U001,7,1,2021,FNCT-1101,pixel+latent,90.85,75.91,66.79
+U001,7,1,2021,FNCT-0111,no_KD,86.02,89.72,89.74
+U001,7,1,2021,FNCT-0111,pixel,86.77,90.41,90.01
+U001,7,1,2021,FNCT-0111,pixel+latent,86.78,91.20,90.10
+U001,7,1,2021,FNCT-1110,no_KD,89.83,82.80,90.56
+U001,7,1,2021,FNCT-1110,pixel,89.85,83.12,90.58
+U001,7,1,2021,FNCT-1110,pixel+latent,89.83,83.33,90.62
+U001,7,1,2021,FNCT-1011,no_KD,90.44,89.82,90.57
+U001,7,1,2021,FNCT-1011,pixel,90.58,89.99,90.57
+U001,7,1,2021,FNCT-1011,pixel+latent,90.50,89.88,90.68
+U001,9,3,2021,FLAIR,two-stage,86.59,63.21,35.38
+U001,9,3,2021,FLAIR,single-stage,87.45,70.04,46.74
+U001,9,3,2021,T1ce,two-stage,78.34,81.23,71.25
+U001,9,3,2021,T1ce,single-stage,80.71,84.19,76.47
+U001,9,5,2021,FLAIR+T1ce,depth1,91.01,90.56,89.45
+U001,9,5,2021,FLAIR+T1ce,depth2,92.18,90.67,89.49
+U001,9,5,2021,FLAIR+T1ce,depth3,92.20,91.11,89.70
+U028,4,III,unspecified,reported mean,none,87.49,77.96,63.61
+U028,4,III,unspecified,reported mean,scSE,87.5,78.02,63.92
+U028,4,III,unspecified,reported mean,MCDA,87.55,78.17,64.55
+U028,4,III,unspecified,reported mean,MRA,87.97,78.86,65.79
+U028,4,III,unspecified,reported mean,DSAM,88.63,80.09,66.67
+U028,4,IV,unspecified,reported mean,baseline,86.72,77.83,61.26
+U028,4,IV,unspecified,reported mean,RFIM,87.49,77.96,63.61
+U028,4,IV,unspecified,reported mean,DSAM,87.53,77.78,65.39
+U028,4,IV,unspecified,reported mean,both,88.63,80.09,66.67
+U034,11,3,2020,15 sets,base,85.32,75.56,59.62
+U034,11,3,2020,15 sets,Reg,86.20,77.62,61.74
+U034,11,3,2020,15 sets,Reg+AMMF,87.07,78.53,64.19
+U034,11,3,2020,15 sets,Reg+AMMF+HCI,87.62,79.16,66.12
+U034,11,3,2020,15 sets,Reg+AMMF+HCI+EEDM,87.97,79.75,66.91
+U035,8,4,2018,reported mean,no_Intra_Fusion,85.39,74.96,59.09
+U035,8,4,2018,reported mean,no_Lp(I),86.44,77.82,60.61
+U035,8,4,2018,reported mean,no_sampling,85.91,75.07,57.62
+U035,8,4,2018,reported mean,full,86.58,77.76,64.90
+U041,20,4,2020,15 sets,baseline,85.71,76.91,56.28
+U041,20,4,2020,15 sets,PMMR,86.79,77.35,61.70
+U041,20,4,2020,15 sets,DFMC,87.54,79.74,64.19
+U041,20,4,2020,15 sets,both,88.57,80.63,66.24
+U041,20,5,2020,15 sets,no_CAIT,87.67,79.93,64.67
+U041,20,5,2020,15 sets,no_MPGA,87.73,79.37,64.60
+U041,20,5,2020,15 sets,full,88.57,80.63,66.24
+U041,21,6,2020,15 sets,no_ACW,87.31,78.26,62.82
+U041,21,6,2020,15 sets,no_GCA,87.45,80.55,65.68
+U041,21,6,2020,15 sets,no_GSA,88.46,79.90,65.69
+U041,21,6,2020,15 sets,no_GCA_GSA,87.62,78.59,64.97
+U041,21,6,2020,15 sets,full,88.57,80.63,66.24
+U041,21,7,2020,15 sets,no_LMS,87.74,79.78,63.80
+U041,21,7,2020,15 sets,no_LMA,87.69,79.27,63.92
+U041,21,7,2020,15 sets,full,88.57,80.63,66.24
+U064,9,5,2020,reported mean,B,84.97,75.95,60.20
+U064,9,5,2020,reported mean,B+MPV,86.55,77.81,62.34
+U064,9,5,2020,reported mean,B+MPV+PGM-noAMP,86.93,79.56,67.53
+U064,9,5,2020,reported mean,B+MPV+PGM,87.20,80.52,70.71
+U064,9,5,2020,reported mean,no_MAM,87.81,81.01,70.80
+U064,9,5,2020,reported mean,no_MS,87.54,81.14,71.24
+U064,9,5,2020,reported mean,full,88.34,81.75,71.59
+U065,10,VI,unspecified,reported mean,base,84.4,76.6,56.4
+U065,10,VI,unspecified,reported mean,prototype+update,86.1,77.9,60.1
+U065,10,VI,unspecified,reported mean,prototype+update+class,86.3,78.4,61.4
+U065,10,VI,unspecified,reported mean,prototype+update+modality,86.2,77.7,61.3
+U065,10,VI,unspecified,reported mean,prototype+modality+class,86.3,78.9,61.8
+U065,10,VI,unspecified,reported mean,full,86.4,79.2,63.4
+U075,7,3,2018,14 incomplete sets,2D-UNet,78.4,61.1,50.8
+U075,7,3,2018,14 incomplete sets,Me,79.0,64.2,52.5
+U075,7,3,2018,14 incomplete sets,Me+IN,80.6,64.9,54.1
+U075,7,3,2018,14 incomplete sets,Me+IN+MSE,80.3,65.0,53.4
+U075,7,3,2018,14 incomplete sets,Me+IN+MSE+adv,80.7,66.6,54.7
+U079,8,4,2018,reported mean,full,84.08,76.57,62.37
+U079,8,4,2018,reported mean,no_ADD,83.04,74.60,61.12
+U079,8,4,2018,reported mean,no_ACI,75.14,67.48,42.11
+U079,8,4,2018,reported mean,no_MMD,69.19,58.01,39.71
+U080,7,IV,2020,reported mean,base,83.59,72.94,55.14
+U080,7,IV,2020,reported mean,FREM,85.72,75.65,57.03
+U080,7,IV,2020,reported mean,ASFM,86.68,77.44,59.78
+U080,7,IV,2020,reported mean,ASFM+GMFIM,87.10,79.17,64.13
+U080,7,IV,2020,reported mean,full,87.31,79.48,65.87

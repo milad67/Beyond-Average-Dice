@@ -1,0 +1,19 @@
+scenario,region,profiles,target,largest_L_target,largest_C_target,C_T1ce_above_L_T1ce
+main,WT,38,FLAIR,38,38,35
+main,TC,38,T1ce,38,38,37
+main,ET,38,T1ce,38,38,36
+exclude specialized guided models,WT,37,FLAIR,37,37,34
+exclude specialized guided models,TC,37,T1ce,37,37,36
+exclude specialized guided models,ET,37,T1ce,37,37,36
+omit flagged profiles,WT,36,FLAIR,36,36,33
+omit flagged profiles,TC,36,T1ce,36,36,35
+omit flagged profiles,ET,36,T1ce,36,36,34
+include MBDR-V2,WT,39,FLAIR,38,39,36
+include MBDR-V2,TC,39,T1ce,38,38,38
+include MBDR-V2,ET,39,T1ce,38,38,37
+include SSRN,WT,39,FLAIR,39,39,36
+include SSRN,TC,39,T1ce,39,39,38
+include SSRN,ET,39,T1ce,39,39,37
+include both,WT,40,FLAIR,39,40,37
+include both,TC,40,T1ce,39,39,39
+include both,ET,40,T1ce,39,39,38

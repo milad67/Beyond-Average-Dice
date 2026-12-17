@@ -87,7 +87,7 @@ for item in log:print(item)
 
 # Selection sensitivity. Preserve the existing profiles and add the endpoint from each paired comparison on the same three main editions.
 endpoints={(r['source'],r['BraTS'],r['variant']) for r in index if r['BraTS'] in ('2018','2020','2023')}
-assert len(main|endpoints)==51
+assert len(main|endpoints)==62
 trail=[]
 for label,keep in [('main',main),('also include paired intervention endpoints',main|endpoints)]:
  for z in regs:

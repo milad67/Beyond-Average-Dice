@@ -21,5 +21,5 @@ def run():
     ds=[g[k|2]-g[k] for k in g if not k&2 and k|2 in g]
     w.writerow([model,metric,len(g),scopes[model][j] if model in scopes else '',round(mean(g.values()),5) if len(g)==15 else '',round(g[m]-g[m-2],3),round(mean(ds),5) if len(ds)==7 else '',len(ds)])
  assert len(read('additional_ablations'))==15
- assert sum(i['use']=='full text unavailable' for i in read('update_screen'))==13
+ assert sum(i['use']=='full text unavailable' for i in read('update_screen'))==0
 if __name__=='__main__':run()

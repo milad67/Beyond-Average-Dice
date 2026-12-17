@@ -1,0 +1,67 @@
+id,source,name,group,coverage,edition,operation,table,search_id,manuscript_table
+1,tb,TransBTS,1,Other,2019,Spatial tokens at finer stride,3,,6
+2,rf,RFNet,2,Profile,2020,Region-aware fusion,2,,6
+3,mm,mmFormer,2,Profile,2018,Restore intermodal block,3,,6
+4,ckd,CKD-TransBTS,2,Other,2021,Grouped cross-attention,II,,6
+5,ma,M3AE,3,Profile,2018,Add pretraining,3,,6
+6,sfu,SFusion,2,Paired,2020,Replace gated fusion,2,,6
+7,emrm,Meta-learning,4,Profile,2018,Extend modality dropout,4,,6
+8,gg,GSS,4,Paired,2018,Train mmFormer with GSS,7,,6
+9,m2,M2FTrans,2,Profile,2020,Add masked fusion,IV,,6
+10,tm,TMFormer,2,Profile,2020,Change token merging,3,,6
+11,mfc,M3FeCon,3,Profile,2018,Add reconstruction loss,2,,6
+12,mask,Masked predictor,3,Profile,2018,Add divergence term,VI,,6
+13,hio,In-out fusion,2,Other,2020,Restore SAF as labeled,4,,6
+14,ls,LS3M,2,Profile,2020,Learn token sorting,3,,6
+15,imf,IM-Fuse,2,Profile,2023,Interleave bottleneck features,2,,6
+16,kmd,KMD,4,Other,2018,Add KMD to mmFormer,1,,6
+17,kd,MST-KDNet,4,Profile,2024,Restore MS-TKD,4,,6
+18,nxt,Parallel fusion,4,Profile,2018,Add both losses,V,,6
+19,dist,MMTSeg,1,Other,2018,Hybrid vs. convolution,VIII,,6
+20,un,UniME,1,Profile,2023,Add encoder pathway,3,,6
+21,hk,HK-Fuse,2,Profile,2023,Add fusion block,2,,6
+22,rem,ReMiX-Seg,3,Profile,2023,Deepen cross-attention,4,,6
+23,sar,SAR-Net,3,Profile,2018,Vote over retrieved features,2,,6
+24,am,AMGFormer,2,Profile,2018,Add QIB,Sec.3.3,,6
+25,mem,PMTM,2,Profile,2020,Restore token exchange,7,,6
+26,cal,MMA-LTS,5,Other,2020,Calibrate mmFormer,3,,6
+27,cma,CMAF-Net,2,Profile,2020,Cross-modal vs. Swin,7,,6
+28,ims,IMS2Trans,2,Other,unspecified,Add vs. concatenate,7,,6
+29,pndc,PNDC,5,Paired,2020,Correct mmFormer output,II,,6
+30,passion,PASSION,4,Paired,2020,Rebalance RFNet training,3,,6
+31,mavp,MAVP,3,Paired,2020,Add prompts to mmFormer,1,,6
+32,few,M2SegMamba,4,Paired,2018,Add pretraining,I,,6
+33,corr,Latent correlation,2,Paired,2018,Add correlation model,V,,6
+34,mmc,MMCFormer,3,Profile,2018,Restore LMCA loss,2,,6
+35,mti,MTI,2,Profile,2020,Add spatial stage,I,,6
+36,uml,UML,4,Other,2018,Restore self-attention,3,,6
+37,left,Adapter fusion,4,Other,2018,Replace shared adapter,14,,6
+38,d3,D3Seg,3,Profile,2023,Graph vs. Mamba,IV,,6
+39,f2,F2Net,1,Other,2020,Expand input channels,V,,6
+40,graph,M2GCNet,2,Other,2018,Add two graphs,I,,6
+41,conflict,Conflict mitigation,2,Other,2018,Add conflict mitigation,7,,6
+42,proto,Prototype model,1,Other,2018,Add prototype module,V,,6
+43,funet,FUNet,2,Other,2023 PED,Replace summation,6,,6
+44,fiham,Progressive fusion,2,Other,unspecified,Add two modules,III,,6
+45,nested,NestedFormer,2,Other,MeniSeg,Replace baseline 4,3,,6
+46,pd,PDFormer,3,Profile,2018,Add DBFE to U-Net,6,,6
+47,mg,MGML,4,Paired,2020,Meta-AMF vs. FPSLD,2,,6
+48,ccsd,CCSD,4,Profile,2018,Combine distillation losses,3,,6
+49,malc,MALCNet,3,Profile,2019,Add first feature module,5,,6
+50,adapt,Feature mapper,3,Other,2021,Mapper without distillation,5,,6
+51,cmam,CMA-mmFormer,3,Other,2018,Reliability gate,"3,5",U025,7
+52,fed,FedAMM,4,Other,2020,Federated aggregation,"2,3",U074,7
+53,failsafe,Fail-SafeAI,5,Other,2020,Evidential prediction,2,U077,7
+54,rehy,ReHyDIL,4,Profile,2019,Layer selection,"1,2",U078,7
+55,u001,Single-stage KD,4,Other,2021,Decoder supervision,"1,3,5",U001,7
+56,u028,Reversible learning,2,Profile,2018/2021,Reversible interaction,I-IV,U028,7
+57,u031,MBDR-V2,2,Profile,2020,Architecture change,"1,2",U031,7
+58,u034,Adaptive fusion,2,Profile,2018/2020,Adaptive fusion,1-3,U034,7
+59,u035,MPDF-UNET,2,Profile,2018/2020,Intra fusion,2-4,U035,7
+60,u041,P2MC,3,Profile,2020,Prototype completion,"1,4-7",U041,7
+61,u064,MIFPN,3,Profile,2020,Feature prompting,"1,5",U064,7
+62,u065,Prototype learning,4,Profile,2018/2020,Contrastive losses,"I,II,VI",U065,7
+63,u071,Guided-learning,4,Profile,2018,Guided learning,1,U071,7
+64,u075,DFH,3,Profile,2018,Generative learning,"2,3",U075,7
+65,u079,IMD-TumorSeg,3,Profile,2018,Auxiliary diffusion,"1,4",U079,7
+66,u080,MARNet,2,Profile,2020,Feature recalibration,"I,IV",U080,7

@@ -65,6 +65,9 @@ if Path('ablations.csv').exists():
 # A profile is a configuration on one edition, not an independent experiment.
 def stratum(k):
  src,y,name=k
+ if src=='u031':return 'architecture sensitivity'
+ if src=='u041':return 'author version'
+ if y=='2021':return '2021 extension'
  if y=='2015':return 'historical'
  if src in ['gg','pndc','passion','mavp','corr','few','mg'] or name=='GFF':return 'paired control series'
  if y=='2019':return '2019 extension'
@@ -98,13 +101,13 @@ for r in pairs:
 write('interaction','source BraTS reference variant without_mask with_mask gain_without gain_with attenuation',detail)
 checks=[('malc','2019','MALCNet','1','63.60'),('malc','2020','MALCNet','2','64.10'),('gg','2020','RFNet + GSS','8','66.42'),('ls','2020','LS3M','1','63.60'),('kd','2024','MST-KDNet','1','59.8'),('sfu','2020','GFF','2','55.31'),('sfu','2020','SFusion','2','57.32')]
 write('mean_checks','source BraTS configuration table printed_ET computed_ET computed_minus_printed',([*r,fmt(x),fmt(x-D(r[-1]))] for r in checks for x in [mean(vector(data[tuple(r[:3])],2).values())]))
-assert len({parent(k[0]) for k in data})==33 and len(main)==27
-assert {parent(k[0]) for k in data} <= {parent(r['source']) for r in ab}
+assert len({parent(k[0]) for k in data})==45 and len(main)==38
+assert {parent(k[0]) for k in data} <= {parent(r['source']) for r in read('all_reports')}
 for r in ab:
  for z in regs+['overall']:assert bool(r['ref_'+z])==bool(r['new_'+z])
 assert len(detail)==182
 
-focused=[k for k in main if k[0] in ('mm','cma','tm','mfc','sfu','rem','mmc','mti','pd','m2','malc')]
+focused=[k for k in main if k[0] in ('mm','cma','tm','mfc','sfu','rem','mmc','mti','pd','m2','malc','u064','u079')]
 write('focus','source BraTS configuration ET_full ET_no_T1ce penalty contribution extra',([*k,*map(fmt,[g[0],g[0]-g[9],g[9],g[13],g[13]-g[9]])] for k in focused for g in [groups(vector(data[k],2))]))
 training=[[r['scope'],r['reference'],r['ref_ET'],r['new_ET'],fmt(D(r['new_ET'])-D(r['ref_ET']))] for r in ab if r['source']=='kmd' and r['table']=='2']
 assert len(set(tuple(r[:2]) for r in training))==18
@@ -142,7 +145,7 @@ for label,keep in [('all',lambda r:True),('without_inferred_edition',lambda r:r[
   sel.append(r)
  summary.append([label,len(sel),len(set(r[0] for r in sel)),sum(r[-1] for r in sel),sum(D(r[10])<0 for r in sel),sum(D(r[11])<0 for r in sel)])
 write('sensitivity','rule comparisons reports sign_changes penalty_grows_full penalty_grows_mean',summary)
-assert len(results)==312 and len(data)==96
+assert len(results)==312 and len(data)==112
 # The CCSD path experiment omits T2 throughout. Treat its three matched contexts separately.
 partial=defaultdict(dict)
 for r in read('ccsd_partial'):
@@ -180,3 +183,4 @@ import quality
 import report_bootstrap; report_bootstrap.run()
 
 import extension; extension.run()
+import fulltext

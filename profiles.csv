@@ -260,6 +260,9 @@ pndc,2023,mmFormer,ET,paired control series,T1ce,T1ce,22.510,26.937,4.427,0.000
 pndc,2023,mmFormer + PNDC,WT,paired control series,FLAIR,FLAIR,0.930,1.527,0.597,3.250
 pndc,2023,mmFormer + PNDC,TC,paired control series,T1ce,T1ce,11.480,14.047,2.567,0.810
 pndc,2023,mmFormer + PNDC,ET,paired control series,T1ce,T1ce,22.540,26.707,4.167,0.690
+rehy,2019,ReHyDIL,WT,2019 extension,FLAIR,FLAIR,1.240,1.161,-0.079,4.450
+rehy,2019,ReHyDIL,TC,2019 extension,T1ce,T1ce,15.560,15.219,-0.341,-1.180
+rehy,2019,ReHyDIL,ET,2019 extension,T1ce,T1ce,37.240,34.470,-2.770,1.890
 rem,2023,ReMiX-Seg,WT,main,FLAIR,FLAIR,0.400,1.271,0.871,2.500
 rem,2023,ReMiX-Seg,TC,main,T1ce,T1ce,10.700,13.357,2.657,0.200
 rem,2023,ReMiX-Seg,ET,main,T1ce,T1ce,21.700,26.343,4.643,0.300
@@ -281,6 +284,51 @@ sfu,2020,SFusion,ET,main,T1ce,T1ce,30.230,37.254,7.024,-1.020
 tm,2020,TMFormer,WT,main,FLAIR,FLAIR,0.320,1.293,0.973,2.290
 tm,2020,TMFormer,TC,main,T1ce,T1ce,9.710,11.877,2.167,0.880
 tm,2020,TMFormer,ET,main,T1ce,T1ce,27.750,31.506,3.756,0.470
+u028,2018,Reversible feature learning,WT,main,FLAIR,FLAIR,0.600,1.120,0.520,2.660
+u028,2018,Reversible feature learning,TC,main,T1ce,T1ce,11.650,14.313,2.663,0.340
+u028,2018,Reversible feature learning,ET,main,T1ce,T1ce,26.320,29.717,3.397,-0.030
+u028,2021,Reversible feature learning,WT,2021 extension,FLAIR,FLAIR,1.130,1.474,0.344,3.070
+u028,2021,Reversible feature learning,TC,2021 extension,T1ce,T1ce,15.840,18.576,2.736,0.020
+u028,2021,Reversible feature learning,ET,2021 extension,T1ce,T1ce,23.770,28.294,4.524,0.190
+u031,2020,MBDR-V2,WT,architecture sensitivity,T2,FLAIR,-0.200,0.200,0.400,3.200
+u031,2020,MBDR-V2,TC,architecture sensitivity,T1,T1,2.800,6.300,3.500,7.600
+u031,2020,MBDR-V2,ET,architecture sensitivity,T1,T1,5.900,9.986,4.086,1.400
+u031,2020,MBDRes-UNet,WT,architecture sensitivity,T1ce,T2,18.800,8.657,-10.143,9.200
+u031,2020,MBDRes-UNet,TC,architecture sensitivity,T1ce,T1ce,33.700,19.143,-14.557,8.800
+u031,2020,MBDRes-UNet,ET,architecture sensitivity,T1ce,T1ce,48.900,26.529,-22.371,6.500
+u034,2018,Adaptive fusion,WT,main,FLAIR,FLAIR,0.390,1.251,0.861,2.710
+u034,2018,Adaptive fusion,TC,main,T1ce,T1ce,8.870,11.413,2.543,0.470
+u034,2018,Adaptive fusion,ET,main,T1ce,T1ce,25.900,29.909,4.009,0.780
+u034,2020,Adaptive fusion,WT,main,FLAIR,FLAIR,0.440,1.230,0.790,2.190
+u034,2020,Adaptive fusion,TC,main,T1ce,T1ce,10.320,12.520,2.200,0.650
+u034,2020,Adaptive fusion,ET,main,T1ce,T1ce,25.840,28.674,2.834,0.050
+u035,2018,MPDF-UNET,WT,main,FLAIR,FLAIR,0.730,1.544,0.814,3.070
+u035,2018,MPDF-UNET,TC,main,T1ce,T1ce,10.900,13.031,2.131,2.020
+u035,2018,MPDF-UNET,ET,main,T1ce,T1ce,29.180,34.256,5.076,1.290
+u035,2020,MPDF-UNET,WT,main,FLAIR,FLAIR,0.550,1.660,1.110,2.630
+u035,2020,MPDF-UNET,TC,main,T1ce,T1ce,10.990,14.007,3.017,0.670
+u035,2020,MPDF-UNET,ET,main,T1ce,T1ce,34.410,38.520,4.110,0.760
+u041,2020,P2MC (SSRN),WT,author version,FLAIR,FLAIR,0.340,1.301,0.961,2.160
+u041,2020,P2MC (SSRN),TC,author version,T1ce,T1ce,8.180,10.684,2.504,0.100
+u041,2020,P2MC (SSRN),ET,author version,T1ce,T1ce,26.690,32.186,5.496,0.120
+u064,2020,MIFPN,WT,main,FLAIR,FLAIR,0.300,0.667,0.367,2.030
+u064,2020,MIFPN,TC,main,T1ce,T1ce,7.080,9.051,1.971,0.350
+u064,2020,MIFPN,ET,main,T1ce,T1ce,15.570,19.589,4.019,-1.910
+u065,2018,Contrastive prototype learning,WT,main,FLAIR,FLAIR,0.500,1.657,1.157,3.100
+u065,2018,Contrastive prototype learning,TC,main,T1ce,T1ce,8.600,11.471,2.871,-0.300
+u065,2018,Contrastive prototype learning,ET,main,T1ce,T1ce,26.900,27.757,0.857,-0.700
+u071,2018,Guided-learning,WT,main,FLAIR,FLAIR,0.180,0.486,0.306,2.240
+u071,2018,Guided-learning,TC,main,T1ce,T1ce,10.940,12.290,1.350,1.320
+u071,2018,Guided-learning,ET,main,T1ce,T1ce,33.450,31.804,-1.646,1.780
+u075,2018,DFH,WT,main,FLAIR,FLAIR,0.400,1.971,1.571,4.400
+u075,2018,DFH,TC,main,T1ce,T1ce,12.600,17.671,5.071,0.000
+u075,2018,DFH,ET,main,T1ce,T1ce,33.400,39.600,6.200,-0.100
+u079,2018,IMD-TumorSeg,WT,main,FLAIR,FLAIR,-0.770,1.026,1.796,4.060
+u079,2018,IMD-TumorSeg,TC,main,T1ce,T1ce,11.960,15.791,3.831,4.740
+u079,2018,IMD-TumorSeg,ET,main,T1ce,T1ce,27.560,31.220,3.660,0.650
+u080,2020,MARNet,WT,main,FLAIR,FLAIR,0.260,1.433,1.173,2.090
+u080,2020,MARNet,TC,main,T1ce,T1ce,11.140,14.521,3.381,0.330
+u080,2020,MARNet,ET,main,T1ce,T1ce,31.680,34.839,3.159,-1.210
 un,2023,UniME,WT,main,FLAIR,FLAIR,0.300,0.973,0.673,2.580
 un,2023,UniME,TC,main,T1ce,T1ce,11.220,13.571,2.351,0.020
 un,2023,UniME,ET,main,T1ce,T1ce,22.050,25.907,3.857,0.110
