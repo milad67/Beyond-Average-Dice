@@ -1,0 +1,27 @@
+source,BraTS,reference,variant,intervention
+sfu,2020,GFF,SFusion,SFusion
+gg,2018,mmFormer control,mmFormer + GSS,GSS
+gg,2018,RFNet control,RFNet + GSS,GSS
+gg,2020,mmFormer control,mmFormer + GSS,GSS
+gg,2020,RFNet control,RFNet + GSS,GSS
+pndc,2020,mmFormer,mmFormer + PNDC,PNDC
+pndc,2020,RFNet,RFNet + PNDC,PNDC
+pndc,2020,A2FSeg,A2FSeg + PNDC,PNDC
+pndc,2018,mmFormer,mmFormer + PNDC,PNDC
+pndc,2018,RFNet,RFNet + PNDC,PNDC
+pndc,2018,A2FSeg,A2FSeg + PNDC,PNDC
+pndc,2023,mmFormer,mmFormer + PNDC,PNDC
+pndc,2023,RFNet,RFNet + PNDC,PNDC
+pndc,2023,A2FSeg,A2FSeg + PNDC,PNDC
+passion,2020,RFNet,RFNet + PASSION,PASSION
+passion,2020,mmFormer,mmFormer + PASSION,PASSION
+passion,2020,M2FTrans,M2FTrans + PASSION,PASSION
+mavp,2020,mmFormer,mmFormer + MAVP,MAVP
+few,2018,M2SegMamba,M2SegMamba + pretraining,pretraining
+few,2020,M2SegMamba,M2SegMamba + pretraining,pretraining
+corr,2018,WoCM,WoCM + CM,CM
+corr,2019,WoCM,WoCM + CM,CM
+mg,2020,Base,Base + MGML,MGML
+mg,2023,mmFormer,mmFormer + MGML,MGML
+mg,2023,RFNet,RFNet + MGML,MGML
+mg,2023,IM-Fuse,IM-Fuse + MGML,MGML

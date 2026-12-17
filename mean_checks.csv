@@ -1,0 +1,8 @@
+source,BraTS,configuration,table,printed_ET,computed_ET,computed_minus_printed
+malc,2019,MALCNet,1,63.60,63.603,0.003
+malc,2020,MALCNet,2,64.10,65.213,1.113
+gg,2020,RFNet + GSS,8,66.42,66.177,-0.243
+ls,2020,LS3M,1,63.60,63.743,0.143
+kd,2024,MST-KDNet,1,59.8,60.073,0.273
+sfu,2020,GFF,2,55.31,55.309,-0.001
+sfu,2020,SFusion,2,57.32,57.324,0.004

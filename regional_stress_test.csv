@@ -1,0 +1,13 @@
+scope,region,metric,sequence,n,top_or_tied,exceptions
+main,WT,drop,FLAIR,27,27,
+main,WT,marginal,FLAIR,27,27,
+main,TC,drop,T1ce,27,27,
+main,TC,marginal,T1ce,27,27,
+main,ET,drop,T1ce,27,27,
+main,ET,marginal,T1ce,27,27,
+also include paired intervention endpoints,WT,drop,FLAIR,51,51,
+also include paired intervention endpoints,WT,marginal,FLAIR,51,51,
+also include paired intervention endpoints,TC,drop,T1ce,51,51,
+also include paired intervention endpoints,TC,marginal,T1ce,51,51,
+also include paired intervention endpoints,ET,drop,T1ce,51,51,
+also include paired intervention endpoints,ET,marginal,T1ce,51,51,

@@ -1,0 +1,228 @@
+row_label,report_id,report,source,table,edition,reference,variant,metric,comparison,shown_in_table_6
+R1,1,TransBTS,tb,3,2019,stride16 512,stride8 4096,Dice_pct,E001,1
+R2,2,RFNet,rf,2,2020,convolution,RFM,Dice_pct,E002,1
+R3,2,RFNet,rf,2,2020,regularizer,regularizer RFM,Dice_pct,E003,0
+R4,2,RFNet,rf,2,2020,regularizer RFM,with postprocessing,Dice_pct,E004,0
+R5,3,mmFormer,mm,3,2018,without InterTrans,full,Dice_pct,E005,1
+R6,3,mmFormer,mm,3,2018,without IntraTrans,full,Dice_pct,E006,0
+R7,3,mmFormer,mm,3,2018,without auxiliary,full,Dice_pct,E007,0
+R8,4,CKD-TransBTS,ckd,II,2021,model1,model2,Dice_pct,E008,1
+R9,4,CKD-TransBTS,ckd,II,2021,model7,model8,Dice_pct,E009,0
+R10,4,CKD-TransBTS,ckd,II,2021,model1,model2,HD95,E008,0
+R11,4,CKD-TransBTS,ckd,II,2021,model7,model8,HD95,E009,0
+R12,5,M3AE,ma,3,2018,no pretrain,full,Dice_pct,E010,1
+R13,5,M3AE,ma,3,2018,modality dropout,full,Dice_pct,E011,0
+R14,5,M3AE,ma,3,2018,zero fill,full,Dice_pct,E012,0
+R15,5,M3AE,ma,3,2018,no distillation,full,Dice_pct,E013,0
+R16,5,M3AE,ma,3,2018,zero fill,full,HD95_mm,E012,0
+R17,6,SFusion,sfu,2,2020,GFF,SFusion,Dice_pct,E014,1
+R18,6,SFusion,sfu,3,2020,without CE,full,Dice_pct,E015,0
+R19,6,SFusion,sfu,3,2020,without MA,full,Dice_pct,E016,0
+R20,7,Meta-learning,emrm,4,2018,mDrop,full,Dice_pct,E017,1
+R21,7,Meta-learning,emrm,4,2018,plus GAN,full,Dice_pct,E018,0
+R22,7,Meta-learning,emrm,4,2018,plus MetaL,full,Dice_pct,E019,0
+R23,7,Meta-learning,emapp,16,2018,sum,weighted,Dice_pct,E020,0
+R24,7,Meta-learning,emapp,16,2018,average,weighted,Dice_pct,E021,0
+R25,7,Meta-learning,emapp,16,2018,attention pool,weighted,Dice_pct,E022,0
+R26,8,GSS,gg,7,2018,mmFormer,mmFormer GSS,Dice_pct,E023,1
+R27,8,GSS,gg,7,2018,RFNet,RFNet GSS,Dice_pct,E024,0
+R28,8,GSS,gg,8,2020,mmFormer,mmFormer GSS,Dice_pct,E025,0
+R29,8,GSS,gg,8,2020,RFNet,RFNet GSS,Dice_pct,E026,0
+R30,9,M2FTrans,m2,IV,2020,Reg,Reg MMFT,Dice_pct,E027,1
+R31,9,M2FTrans,m2,IV,2020,Reg MMFT,full,Dice_pct,E028,0
+R32,9,M2FTrans,m2,IV,2020,Reg MMFT CFT,full,Dice_pct,E029,0
+R33,9,M2FTrans,m2,IV,2020,Reg MMFT SWA,full,Dice_pct,E030,0
+R34,10,TMFormer,tm,3,2020,MMB SA,MMB CO,Dice_pct,E031,1
+R35,10,TMFormer,tm,3,2020,MMB DO,MMB CO,Dice_pct,E032,0
+R36,10,TMFormer,tm,3,2020,UMB SRW,UMB SRW+SAR,Dice_pct,E033,0
+R37,11,M3FeCon,mfc,2,2018,alpha0,alpha1,Dice_pct,E034,1
+R38,11,M3FeCon,mfc,2,2018,alpha1.5,alpha1,Dice_pct,E035,0
+R39,11,M3FeCon,mfc,3,2018,fixed,learnable,Dice_pct,E036,0
+R40,12,Masked predictor,mask,VI,2018,none,Holder1.6,Dice_pct,E037,1
+R41,12,Masked predictor,mask,VI,2018,KL,Holder1.6,Dice_pct,E038,0
+R42,13,In-out fusion,hio,4,2020,w.o. SAF,full,Dice_pct,E039,1
+R43,13,In-out fusion,hio,4,2020,w.o. DDF,full,Dice_pct,E040,0
+R44,14,LS3M,ls,3,2020,GIS S3M,GIS SortP S3M,Dice_pct,E041,1
+R45,15,IM-Fuse,imf,2,2023,MFB bottleneck,interleaved bottleneck,Dice_pct,E042,1
+R46,15,IM-Fuse,imf,2,2023,MFB multiscale,interleaved multiscale,Dice_pct,E043,0
+R47,16,KMD,kmd,1,2018,mmFormer,mmFormer KMD,Dice_pct,E044,1
+R48,17,MST-KDNet,kd,4,2024,without MS-TKD,full,Dice_pct,E045,1
+R49,17,MST-KDNet,kd,4,2024,without GSME,full,Dice_pct,E046,0
+R50,17,MST-KDNet,kd,4,2024,without SLKD,full,Dice_pct,E047,0
+R51,18,Parallel fusion,nxt,V,2018,PNF Dice,full,Dice_pct,E048,1
+R52,18,Parallel fusion,nxt,V,2018,PNF Dice MI,full,Dice_pct,E049,0
+R53,18,Parallel fusion,nxt,V,2018,PNF Dice HD,full,Dice_pct,E050,0
+R54,19,MMTSeg,dist,VIII,2018,convolution,hybrid,bAHD_mm,E051,1
+R55,19,MMTSeg,dist,VIII,2018,transformer,hybrid,bAHD_mm,E052,0
+R56,20,UniME,un,3,2023,pretrained Uni,pretrained dual,Dice_pct,E053,1
+R57,20,UniME,un,3,2023,random dual,pretrained dual,Dice_pct,E054,0
+R58,20,UniME,un,6,2023,zero registers,four registers,Dice_pct,E055,0
+R59,21,HK-Fuse,hk,2,2023,baseline,HK block,Dice_pct,E056,1
+R60,21,HK-Fuse,hk,2,2023,HK block,HK block KVR,Dice_pct,E057,0
+R61,22,ReMiX-Seg,rem,4,2023,1 layer,2 layers,Dice_pct,E058,1
+R62,22,ReMiX-Seg,rem,4,2023,3 layers,2 layers,Dice_pct,E059,0
+R63,22,ReMiX-Seg,rem,4,2023,4 layers,2 layers,Dice_pct,E060,0
+R64,22,ReMiX-Seg,rem,4,2024,1 layer,2 layers,Dice_pct,E061,0
+R65,22,ReMiX-Seg,rem,4,2024,3 layers,2 layers,Dice_pct,E062,0
+R66,22,ReMiX-Seg,rem,4,2024,4 layers,2 layers,Dice_pct,E063,0
+R67,23,SAR-Net,sar,2,2018,nearest plus contrast,voting,Dice_pct,E064,1
+R68,24,AMGFormer,am,Sec.3.3,2018,MGAO,MGAO QIB,ET_Dice_pct,E065,1
+R69,25,PMTM,mem,7,2020,no modality token interaction,full,Dice_pct,E066,1
+R70,25,PMTM,mem,7,2020,no state path,full,Dice_pct,E067,0
+R71,25,PMTM,mem,7,2020,local state,full,Dice_pct,E068,0
+R72,25,PMTM,mem,7,2020,no semantic supervision,full,Dice_pct,E069,0
+R73,26,MMA-LTS,cal,3,2020,uncalibrated,MMA-LTS,ECE_source_scale,E070,1
+R74,27,CMAF-Net,cma,7,2020,Swin,CMAF,Dice_pct,E071,1
+R75,27,CMAF-Net,cma,7,2020,CMAF,CMAF CAM,Dice_pct,E072,0
+R76,28,IMS2Trans,ims,7,unspecified,concatenate,add,Dice_pct,E073,1
+R77,9,M2FTrans,m2,V,2020,stage0 SWA,stage2 SWA,Dice_pct,E074,0
+R78,9,M2FTrans,m2,V,2020,stage1 SWA,stage2 SWA,Dice_pct,E075,0
+R79,9,M2FTrans,m2,V,2020,stage3 SWA,stage2 SWA,Dice_pct,E076,0
+R80,9,M2FTrans,m2,V,2020,stage4 SWA,stage2 SWA,Dice_pct,E077,0
+R81,9,M2FTrans,m2,V,2020,stage5 SWA,stage2 SWA,Dice_pct,E078,0
+R82,9,M2FTrans,m2,VI,2020,one layer,three layers,Dice_pct,E079,0
+R83,9,M2FTrans,m2,VI,2020,two layers,three layers,Dice_pct,E080,0
+R84,16,KMD,kmd,2,2018,RFNet,RFNet KMD,Dice_pct,E081,0
+R85,16,KMD,kmd,2,2018,mmFormer,mmFormer KMD,Dice_pct,E082,0
+R86,16,KMD,kmd,2,2018,M2FTrans,M2FTrans KMD,Dice_pct,E083,0
+R87,16,KMD,kmd,2,2018,RFNet,RFNet KMD,Dice_pct,E084,0
+R88,16,KMD,kmd,2,2018,mmFormer,mmFormer KMD,Dice_pct,E085,0
+R89,16,KMD,kmd,2,2018,M2FTrans,M2FTrans KMD,Dice_pct,E086,0
+R90,16,KMD,kmd,2,2018,RFNet,RFNet KMD,Dice_pct,E087,0
+R91,16,KMD,kmd,2,2018,mmFormer,mmFormer KMD,Dice_pct,E088,0
+R92,16,KMD,kmd,2,2018,M2FTrans,M2FTrans KMD,Dice_pct,E089,0
+R93,16,KMD,kmd,2,2018,RFNet,RFNet KMD,Dice_pct,E090,0
+R94,16,KMD,kmd,2,2018,mmFormer,mmFormer KMD,Dice_pct,E091,0
+R95,16,KMD,kmd,2,2018,M2FTrans,M2FTrans KMD,Dice_pct,E092,0
+R96,16,KMD,kmd,2,2018,RFNet,RFNet KMD,Dice_pct,E093,0
+R97,16,KMD,kmd,2,2018,mmFormer,mmFormer KMD,Dice_pct,E094,0
+R98,16,KMD,kmd,2,2018,M2FTrans,M2FTrans KMD,Dice_pct,E095,0
+R99,16,KMD,kmd,2,2018,RFNet,RFNet KMD,Dice_pct,E096,0
+R100,16,KMD,kmd,2,2018,mmFormer,mmFormer KMD,Dice_pct,E097,0
+R101,16,KMD,kmd,2,2018,M2FTrans,M2FTrans KMD,Dice_pct,E098,0
+R102,29,PNDC,pndc,II,2020,mmFormer,mmFormer + PNDC,Dice_pct,E099,1
+R103,29,PNDC,pndc,II,2020,RFNet,RFNet + PNDC,Dice_pct,E100,0
+R104,29,PNDC,pndc,II,2020,A2FSeg,A2FSeg + PNDC,Dice_pct,E101,0
+R105,29,PNDC,pndc,III,2018,mmFormer,mmFormer + PNDC,Dice_pct,E102,0
+R106,29,PNDC,pndc,III,2018,RFNet,RFNet + PNDC,Dice_pct,E103,0
+R107,29,PNDC,pndc,III,2018,A2FSeg,A2FSeg + PNDC,Dice_pct,E104,0
+R108,29,PNDC,pndc,IV,2023,mmFormer,mmFormer + PNDC,Dice_pct,E105,0
+R109,29,PNDC,pndc,IV,2023,RFNet,RFNet + PNDC,Dice_pct,E106,0
+R110,29,PNDC,pndc,IV,2023,A2FSeg,A2FSeg + PNDC,Dice_pct,E107,0
+R111,30,PASSION,passion,3,2020,RFNet,RFNet + PASSION,Dice_pct,E108,1
+R112,30,PASSION,passion,3,2020,mmFormer,mmFormer + PASSION,Dice_pct,E109,0
+R113,30,PASSION,passion,3,2020,M2FTrans,M2FTrans + PASSION,Dice_pct,E110,0
+R114,31,MAVP,mavp,1,2020,mmFormer,mmFormer + MAVP,Dice_pct,E111,1
+R115,32,M2SegMamba,few,I,2018,M2SegMamba,M2SegMamba + pretraining,Dice_pct,E112,1
+R116,32,M2SegMamba,few,II,2020,M2SegMamba,M2SegMamba + pretraining,Dice_pct,E113,0
+R117,33,Latent correlation,corr,V,2018,WoCM,WoCM + CM,Dice_pct,E114,1
+R118,33,Latent correlation,corr,VI,2019,WoCM,WoCM + CM,Dice_pct,E115,0
+R119,34,MMCFormer,mmc,2,2018,no LMCA,full,Dice_pct,E116,1
+R120,34,MMCFormer,mmc,2,2018,no LMSP,full,Dice_pct,E117,0
+R121,34,MMCFormer,mmc,2,2018,no reconstruction,full,Dice_pct,E118,0
+R122,31,MAVP,mavp,7,2020,intra,both,Dice_pct,E119,0
+R123,31,MAVP,mavp,7,2020,inter,both,Dice_pct,E120,0
+R124,31,MAVP,mavp,6,2020,random,MAVP,Dice_pct,E121,0
+R125,31,MAVP,mavp,6,2020,learned query,MAVP,Dice_pct,E122,0
+R126,30,PASSION,passion,2,2020,pixel,full,Dice_pct,E123,0
+R127,30,PASSION,passion,2,2020,prototype,full,Dice_pct,E124,0
+R128,35,MTI,mti,I,2020,base,SS,Dice_pct,E125,1
+R129,35,MTI,mti,I,2020,SS,SS CS,Dice_pct,E126,0
+R130,35,MTI,mti,I,2020,SS CS,SS CS MT,Dice_pct,E127,0
+R131,35,MTI,mti,I,2020,SS CS MT,full,Dice_pct,E128,0
+R132,35,MTI,mti,II,2020,base,SS,Dice_pct,E129,0
+R133,35,MTI,mti,II,2020,SS,SS CS,Dice_pct,E130,0
+R134,35,MTI,mti,II,2020,SS CS,SS CS MT,Dice_pct,E131,0
+R135,35,MTI,mti,II,2020,SS CS MT,full,Dice_pct,E132,0
+R136,36,UML,uml,3,2018,no self attention,baseline,Dice_pct,E133,1
+R137,36,UML,uml,3,2018,baseline,UML,Dice_pct,E134,0
+R138,36,UML,uml,3,2018,UML,UML MMFR,Dice_pct,E135,0
+R139,36,UML,uml,3,2018,UML MMFR,full,Dice_pct,E136,0
+R140,36,UML,uml,4,2018,baseline,UML,Dice_pct,E137,0
+R141,36,UML,uml,4,2018,baseline,UML,Dice_pct,E138,0
+R142,36,UML,uml,4,2018,baseline,UML,Dice_pct,E139,0
+R143,36,UML,uml,4,2018,baseline,UML,Dice_pct,E140,0
+R144,37,Adapter fusion,left,14,2018,shared adapter,full,Dice_pct,E141,1
+R145,37,Adapter fusion,left,14,2018,linear fusion,full,Dice_pct,E142,0
+R146,37,Adapter fusion,left,14,2024,shared adapter,full,Dice_pct,E143,0
+R147,37,Adapter fusion,left,14,2024,linear fusion,full,Dice_pct,E144,0
+R148,38,D3Seg,d3,IV,2023,Mamba,graph,Dice_pct,E145,1
+R149,38,D3Seg,d3,IV,2023,graph,diffusion,Dice_pct,E146,0
+R150,38,D3Seg,d3,IV,2023,diffusion,revision,Dice_pct,E147,0
+R151,39,F2Net,f2,V,2020,T1ce T2,four inputs,Dice_pct,E148,1
+R152,39,F2Net,f2,V,2020,T1ce FLAIR,four inputs,Dice_pct,E149,0
+R153,39,F2Net,f2,V,2020,T1ce T2 FLAIR,four inputs,Dice_pct,E150,0
+R154,39,F2Net,f2,V,2020,T1 T1ce T2,four inputs,Dice_pct,E151,0
+R155,40,M2GCNet,graph,I,2018,baseline,two graphs,Dice_pct,E152,1
+R156,40,M2GCNet,graph,I,2018,spatial graph,two graphs,Dice_pct,E153,0
+R157,40,M2GCNet,graph,I,2018,channel graph,two graphs,Dice_pct,E154,0
+R158,40,M2GCNet,graph,I,2018,two graphs,plus CLoss,Dice_pct,E155,0
+R159,40,M2GCNet,graph,I,2018,two graphs,plus CLoss,HD95_mm,E155,0
+R160,41,Conflict mitigation,conflict,7,2018,baseline,CMCF,Dice_pct,E156,1
+R161,41,Conflict mitigation,conflict,7,2018,CMCF,CMCF SRHT,Dice_pct,E157,0
+R162,41,Conflict mitigation,conflict,7,2018,CMCF SRHT,full,Dice_pct,E158,0
+R163,42,Prototype model,proto,V,2018,baseline,CTP,Dice_pct,E159,1
+R164,42,Prototype model,proto,V,2018,CTP,CTP PFRF,Dice_pct,E160,0
+R165,43,FUNet,funet,6,2023 PED,Add,FUNet,Dice_pct,E161,1
+R166,43,FUNet,funet,6,2023 PED,MAF,FUNet,Dice_pct,E162,0
+R167,44,Progressive fusion,fiham,III,unspecified,HPC,HPC M1 M2,Dice_pct,E163,1
+R168,44,Progressive fusion,fiham,III,unspecified,HPC M1,HPC M1 M2,Dice_pct,E164,0
+R169,44,Progressive fusion,fiham,III,unspecified,HPC M2,HPC M1 M2,Dice_pct,E165,0
+R170,45,NestedFormer,nested,3,MeniSeg,baseline 4,NestedFormer,Dice_pct,E166,1
+R171,45,NestedFormer,nested,3,MeniSeg,baseline 5,NestedFormer,Dice_pct,E167,0
+R172,46,PDFormer,pd,6,2018,U-Net,DBFE,Dice_pct,E168,1
+R173,46,PDFormer,pd,6,2018,DBFE,DBFE MMPG,Dice_pct,E169,0
+R174,46,PDFormer,pd,6,2018,DBFE MMPG,DBFE MMPG PDI,Dice_pct,E170,0
+R175,46,PDFormer,pd,6,2018,DBFE MMPG PDI,PDFormer,Dice_pct,E171,0
+R176,48,CCSD,ccsd,3,2018,HMSD only,both,Dice_pct,E172,1
+R177,48,CCSD,ccsd,3,2018,DMCD only,both,Dice_pct,E173,0
+R178,48,CCSD,ccsd,3,2018,neither,both,Dice_pct,E174,0
+R179,48,CCSD,ccsd,4,2018,shared,fusion,Dice_pct,E175,0
+R180,48,CCSD,ccsd,4,2018,specific,fusion,Dice_pct,E176,0
+R181,48,CCSD,ccsd,5,2018,random,default,Dice_pct,E177,0
+R182,48,CCSD,ccsd,5,2018,minimum criticality,default,Dice_pct,E178,0
+R183,48,CCSD,ccsd,6,2018,random,cosine,Dice_pct,E179,0
+R184,48,CCSD,ccsd,6,2018,gradient,cosine,Dice_pct,E180,0
+R185,9,M2FTrans,m2,VII,2020,0 CFT layers,2 CFT layers,Dice_pct,E181,0
+R186,9,M2FTrans,m2,VII,2020,1 CFT layer,2 CFT layers,Dice_pct,E182,0
+R187,9,M2FTrans,m2,VII,2020,3 CFT layers,2 CFT layers,Dice_pct,E183,0
+R188,9,M2FTrans,m2,VII,2020,4 CFT layers,2 CFT layers,Dice_pct,E184,0
+R189,47,MGML,mg,2,2020,FPSLD,Meta-AMF,Dice_pct,E185,1
+R190,47,MGML,mg,1,2020,Base,Base + MGML,Dice_pct,E186,0
+R191,47,MGML,mg,1,2020,Base,CR,Dice_pct,E187,0
+R192,47,MGML,mg,1,2020,Base,Meta-AMF,Dice_pct,E188,0
+R193,47,MGML,mg,1,2020,CR,Base + MGML,Dice_pct,E189,0
+R194,47,MGML,mg,1,2020,Meta-AMF,Base + MGML,Dice_pct,E190,0
+R195,47,MGML,mg,4,2023,mmFormer,mmFormer + MGML,Dice_pct,E191,0
+R196,47,MGML,mg,4,2023,RFNet,RFNet + MGML,Dice_pct,E192,0
+R197,47,MGML,mg,4,2023,IM-Fuse,IM-Fuse + MGML,Dice_pct,E193,0
+R198,8,GSS,gg,6,2015,mmFormer,mmFormer GSS,Dice_pct,E194,0
+R199,8,GSS,gg,6,2015,RFNet,RFNet GSS,Dice_pct,E195,0
+R200,49,MALCNet,malc,5,2019,Base,AMSCU,Dice_pct,E196,1
+R201,49,MALCNet,malc,5,2019,AMSCU,AMSCU MIFormer,Dice_pct,E197,0
+R202,49,MALCNet,malc,5,2019,AMSCU MIFormer,AMSCU MIFormer AMP,Dice_pct,E198,0
+R203,49,MALCNet,malc,5,2019,AMSCU MIFormer AMP,Full,Dice_pct,E199,0
+R204,49,MALCNet,malc,6,2019,zero token,Full,Dice_pct,E200,0
+R205,49,MALCNet,malc,6,2019,mean token,Full,Dice_pct,E201,0
+R206,49,MALCNet,malc,6,2019,no source embedding,Full,Dice_pct,E202,0
+R207,49,MALCNet,malc,6,2019,shared keys and values,Full,Dice_pct,E203,0
+R208,49,MALCNet,malc,6,2019,replace all tokens,Full,Dice_pct,E204,0
+R209,49,MALCNet,malc,6,2019,no refiner,Full,Dice_pct,E205,0
+R210,49,MALCNet,malc,7,2019,M2FTrans,M2FTrans + dual branch,Dice_pct,E206,0
+R211,49,MALCNet,malc,7,2019,IM-Fuse,IM-Fuse + dual branch,Dice_pct,E207,0
+R212,49,MALCNet,malc,5,2020,Base,AMSCU,Dice_pct,E208,0
+R213,49,MALCNet,malc,5,2020,AMSCU,AMSCU MIFormer,Dice_pct,E209,0
+R214,49,MALCNet,malc,5,2020,AMSCU MIFormer,AMSCU MIFormer AMP,Dice_pct,E210,0
+R215,49,MALCNet,malc,5,2020,AMSCU MIFormer AMP,Full,Dice_pct,E211,0
+R216,49,MALCNet,malc,6,2020,zero token,Full,Dice_pct,E212,0
+R217,49,MALCNet,malc,6,2020,mean token,Full,Dice_pct,E213,0
+R218,49,MALCNet,malc,6,2020,no source embedding,Full,Dice_pct,E214,0
+R219,49,MALCNet,malc,6,2020,shared keys and values,Full,Dice_pct,E215,0
+R220,49,MALCNet,malc,6,2020,replace all tokens,Full,Dice_pct,E216,0
+R221,49,MALCNet,malc,6,2020,no refiner,Full,Dice_pct,E217,0
+R222,49,MALCNet,malc,7,2020,M2FTrans,M2FTrans + dual branch,Dice_pct,E218,0
+R223,49,MALCNet,malc,7,2020,IM-Fuse,IM-Fuse + dual branch,Dice_pct,E219,0
+R224,50,Feature mapper,adapt,5,2021,SegResNet,Mapper without distillation,Dice_pct,E220,1
+R225,50,Feature mapper,adapt,5,2021,Mapper without distillation,Mapper,Dice_pct,E221,0
+R226,50,Feature mapper,adapt,5,2021,Mapper,Mapper UAA,Dice_pct,E222,0
+R227,50,Feature mapper,adapt,5,2021,Mapper UAA,Full,Dice_pct,E223,0

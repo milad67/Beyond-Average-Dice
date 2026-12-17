@@ -1,0 +1,7 @@
+rule,comparisons,reports,sign_changes,penalty_grows_full,penalty_grows_mean
+all,26,8,13,12,5
+without_inferred_edition,25,8,12,12,4
+without_PNDC,17,7,7,7,4
+transformer_backbones,9,5,4,5,1
+one_per_identical_ET_control,24,7,12,10,4
+both_abs_above_0.25,16,7,6,5,3

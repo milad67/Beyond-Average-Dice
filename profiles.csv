@@ -1,0 +1,289 @@
+source,BraTS,configuration,region,stratum,largest_drop,largest_marginal,drop_T1ce,marginal_T1ce,extra_T1ce,drop_FLAIR
+am,2018,AMGFormer,WT,preprint,T1,T2,-0.090,-0.064,0.026,-0.170
+am,2018,AMGFormer,TC,preprint,FLAIR,FLAIR,0.290,0.176,-0.114,0.340
+am,2018,AMGFormer,ET,preprint,T2,FLAIR,-0.310,-0.173,0.137,-0.050
+ccsd,2018,CCSD,WT,main,FLAIR,FLAIR,1.260,1.137,-0.123,3.680
+ccsd,2018,CCSD,TC,main,T1ce,T1ce,11.060,13.900,2.840,0.280
+ccsd,2018,CCSD,ET,main,T1ce,T1ce,32.650,31.149,-1.501,2.810
+cma,2018,CMAF-Net,WT,main,FLAIR,FLAIR,0.600,1.143,0.543,1.900
+cma,2018,CMAF-Net,TC,main,T1ce,T1ce,7.400,9.257,1.857,-0.100
+cma,2018,CMAF-Net,ET,main,T1ce,T1ce,24.500,28.700,4.200,-0.500
+cma,2020,CMAF-Net,WT,main,FLAIR,FLAIR,0.500,1.014,0.514,2.100
+cma,2020,CMAF-Net,TC,main,T1ce,T1ce,9.200,11.357,2.157,-0.800
+cma,2020,CMAF-Net,ET,main,T1ce,T1ce,26.500,30.757,4.257,-0.300
+corr,2018,WoCM,WT,paired control series,FLAIR,FLAIR,4.400,8.957,4.557,41.000
+corr,2018,WoCM,TC,paired control series,T1ce,T1ce,34.900,31.714,-3.186,25.000
+corr,2018,WoCM,ET,paired control series,T1ce,T1ce,57.000,49.529,-7.471,13.800
+corr,2018,WoCM + CM,WT,paired control series,FLAIR,FLAIR,2.800,10.429,7.629,38.100
+corr,2018,WoCM + CM,TC,paired control series,T1ce,T1ce,34.200,36.657,2.457,26.500
+corr,2018,WoCM + CM,ET,paired control series,T1ce,T1ce,56.500,51.000,-5.500,14.600
+corr,2019,WoCM,WT,paired control series,FLAIR,FLAIR,2.000,6.514,4.514,16.200
+corr,2019,WoCM,TC,paired control series,T1ce,T1ce,26.500,30.329,3.829,12.200
+corr,2019,WoCM,ET,paired control series,T1ce,T1ce,67.400,48.114,-19.286,16.000
+corr,2019,WoCM + CM,WT,paired control series,FLAIR,FLAIR,1.500,4.671,3.171,15.500
+corr,2019,WoCM + CM,TC,paired control series,T1ce,T1ce,25.400,28.400,3.000,10.900
+corr,2019,WoCM + CM,ET,paired control series,T1ce,T1ce,67.700,56.014,-11.686,6.600
+d3,2023,D3Seg,WT,preprint,FLAIR,FLAIR,0.200,0.929,0.729,2.600
+d3,2023,D3Seg,TC,preprint,T1ce,T1ce,9.200,11.114,1.914,0.300
+d3,2023,D3Seg,ET,preprint,T1ce,T1ce,18.700,23.229,4.529,0.100
+emapp,2020,Konwer et al.,WT,main,FLAIR,FLAIR,-0.110,0.573,0.683,2.080
+emapp,2020,Konwer et al.,TC,main,T1ce,T1ce,10.820,12.813,1.993,-0.230
+emapp,2020,Konwer et al.,ET,main,T1ce,T1ce,28.430,29.483,1.053,-0.310
+emrm,2018,Konwer et al.,WT,main,FLAIR,FLAIR,0.520,0.860,0.340,3.170
+emrm,2018,Konwer et al.,TC,main,T1ce,T1ce,11.150,13.531,2.381,0.210
+emrm,2018,Konwer et al.,ET,main,T1ce,T1ce,30.080,31.737,1.657,1.590
+few,2018,M2SegMamba,WT,paired control series,FLAIR,FLAIR,-0.060,1.234,1.294,2.710
+few,2018,M2SegMamba,TC,paired control series,T1ce,T1ce,7.220,10.367,3.147,1.260
+few,2018,M2SegMamba,ET,paired control series,T1ce,T1ce,24.500,29.696,5.196,-0.390
+few,2018,M2SegMamba + pretraining,WT,paired control series,FLAIR,FLAIR,-0.240,0.966,1.206,2.280
+few,2018,M2SegMamba + pretraining,TC,paired control series,T1ce,T1ce,8.630,11.384,2.754,1.060
+few,2018,M2SegMamba + pretraining,ET,paired control series,T1ce,T1ce,25.240,29.041,3.801,-0.650
+few,2020,M2SegMamba,WT,paired control series,FLAIR,FLAIR,0.400,2.349,1.949,4.450
+few,2020,M2SegMamba,TC,paired control series,T1ce,T1ce,16.870,21.074,4.204,1.350
+few,2020,M2SegMamba,ET,paired control series,T1ce,T1ce,33.310,37.491,4.181,-0.250
+few,2020,M2SegMamba + pretraining,WT,paired control series,FLAIR,FLAIR,-0.010,2.033,2.043,4.500
+few,2020,M2SegMamba + pretraining,TC,paired control series,T1ce,T1ce,16.070,20.523,4.453,0.820
+few,2020,M2SegMamba + pretraining,ET,paired control series,T1ce,T1ce,33.110,36.989,3.879,-0.130
+gg,2015,RFNet + GSS,WT,historical,FLAIR,FLAIR,0.280,1.039,0.759,1.660
+gg,2015,RFNet + GSS,TC,historical,T1ce,T1ce,9.650,11.801,2.151,1.730
+gg,2015,RFNet + GSS,ET,historical,T1ce,T1ce,35.920,41.486,5.566,0.470
+gg,2015,RFNet control,WT,historical,FLAIR,FLAIR,0.560,1.197,0.637,2.080
+gg,2015,RFNet control,TC,historical,T1ce,T1ce,10.410,13.364,2.954,0.980
+gg,2015,RFNet control,ET,historical,T1ce,T1ce,43.470,47.181,3.711,0.210
+gg,2015,mmFormer + GSS,WT,historical,FLAIR,FLAIR,0.410,1.236,0.826,2.650
+gg,2015,mmFormer + GSS,TC,historical,T1ce,T1ce,12.970,14.337,1.367,0.360
+gg,2015,mmFormer + GSS,ET,historical,T1ce,T1ce,15.560,17.449,1.889,0.300
+gg,2015,mmFormer control,WT,historical,FLAIR,FLAIR,0.000,0.940,0.940,3.070
+gg,2015,mmFormer control,TC,historical,T1ce,T1ce,13.340,15.043,1.703,1.440
+gg,2015,mmFormer control,ET,historical,T1ce,T1ce,16.060,18.371,2.311,1.410
+gg,2018,RFNet + GSS,WT,paired control series,FLAIR,FLAIR,0.510,1.351,0.841,2.700
+gg,2018,RFNet + GSS,TC,paired control series,T1ce,T1ce,9.240,12.684,3.444,0.050
+gg,2018,RFNet + GSS,ET,paired control series,T1ce,T1ce,28.160,31.856,3.696,-0.180
+gg,2018,RFNet control,WT,paired control series,FLAIR,FLAIR,0.580,1.684,1.104,3.480
+gg,2018,RFNet control,TC,paired control series,T1ce,T1ce,10.930,14.344,3.414,0.050
+gg,2018,RFNet control,ET,paired control series,T1ce,T1ce,28.420,32.924,4.504,0.650
+gg,2018,mmFormer + GSS,WT,paired control series,FLAIR,FLAIR,0.250,1.243,0.993,2.740
+gg,2018,mmFormer + GSS,TC,paired control series,T1ce,T1ce,11.840,14.851,3.011,-0.250
+gg,2018,mmFormer + GSS,ET,paired control series,T1ce,T1ce,34.480,36.429,1.949,1.340
+gg,2018,mmFormer control,WT,paired control series,FLAIR,FLAIR,0.190,1.410,1.220,3.610
+gg,2018,mmFormer control,TC,paired control series,T1ce,T1ce,12.790,16.016,3.226,0.330
+gg,2018,mmFormer control,ET,paired control series,T1ce,T1ce,35.850,37.303,1.453,0.710
+gg,2020,RFNet + GSS,WT,paired control series,FLAIR,FLAIR,0.550,1.389,0.839,2.590
+gg,2020,RFNet + GSS,TC,paired control series,T1ce,T1ce,10.060,12.281,2.221,1.410
+gg,2020,RFNet + GSS,ET,paired control series,T1ce,T1ce,29.130,32.266,3.136,1.760
+gg,2020,RFNet control,WT,paired control series,FLAIR,FLAIR,0.510,1.574,1.064,2.860
+gg,2020,RFNet control,TC,paired control series,T1ce,T1ce,10.020,12.637,2.617,1.740
+gg,2020,RFNet control,ET,paired control series,T1ce,T1ce,28.080,33.131,5.051,1.010
+gg,2020,mmFormer + GSS,WT,paired control series,FLAIR,FLAIR,0.320,1.140,0.820,2.340
+gg,2020,mmFormer + GSS,TC,paired control series,T1ce,T1ce,9.720,13.041,3.321,0.070
+gg,2020,mmFormer + GSS,ET,paired control series,T1ce,T1ce,30.860,33.934,3.074,-0.170
+gg,2020,mmFormer control,WT,paired control series,FLAIR,FLAIR,0.710,1.811,1.101,2.900
+gg,2020,mmFormer control,TC,paired control series,T1ce,T1ce,12.190,16.067,3.877,0.950
+gg,2020,mmFormer control,ET,paired control series,T1ce,T1ce,29.840,34.337,4.497,2.580
+hk,2023,HK-Fuse,WT,main,FLAIR,FLAIR,0.300,1.129,0.829,2.500
+hk,2023,HK-Fuse,TC,main,T1ce,T1ce,8.900,11.271,2.371,0.000
+hk,2023,HK-Fuse,ET,main,T1ce,T1ce,20.000,24.157,4.157,0.000
+imf,2023,IM-Fuse,WT,main,FLAIR,FLAIR,0.300,0.943,0.643,2.800
+imf,2023,IM-Fuse,TC,main,T1ce,T1ce,10.100,12.529,2.429,0.000
+imf,2023,IM-Fuse,ET,main,T1ce,T1ce,18.800,23.129,4.329,0.200
+kd,2024,MST-KDNet,WT,post-treatment,FLAIR,FLAIR,0.700,1.314,0.614,6.800
+kd,2024,MST-KDNet,TC,post-treatment,T1ce,T1ce,19.500,26.400,6.900,0.500
+kd,2024,MST-KDNet,ET,post-treatment,T1ce,T1ce,21.400,26.614,5.214,0.800
+ls,2020,LS3M,WT,main,FLAIR,FLAIR,0.700,1.490,0.790,2.400
+ls,2020,LS3M,TC,main,T1ce,T1ce,8.990,12.130,3.140,0.030
+ls,2020,LS3M,ET,main,T1ce,T1ce,29.410,34.814,5.404,-0.590
+m2,2018,M2FTrans,WT,main,FLAIR,FLAIR,0.340,1.244,0.904,1.730
+m2,2018,M2FTrans,TC,main,T1ce,T1ce,9.190,12.319,3.129,0.210
+m2,2018,M2FTrans,ET,main,T1ce,T1ce,30.820,36.669,5.849,-0.210
+m2,2020,M2FTrans,WT,main,FLAIR,FLAIR,0.450,1.260,0.810,2.350
+m2,2020,M2FTrans,TC,main,T1ce,T1ce,9.290,12.066,2.776,0.530
+m2,2020,M2FTrans,ET,main,T1ce,T1ce,28.840,34.173,5.333,-0.190
+ma,2018,M3AE,WT,main,FLAIR,FLAIR,0.200,0.671,0.471,4.400
+ma,2018,M3AE,TC,main,T1ce,T1ce,11.800,14.500,2.700,0.100
+ma,2018,M3AE,ET,main,T1ce,T1ce,30.700,31.900,1.200,0.100
+malc,2019,MALCNet,WT,2019 extension,FLAIR,FLAIR,0.530,0.983,0.453,2.010
+malc,2019,MALCNet,TC,2019 extension,T1ce,T1ce,11.260,12.791,1.531,0.890
+malc,2019,MALCNet,ET,2019 extension,T1ce,T1ce,25.890,29.564,3.674,0.250
+malc,2020,MALCNet,WT,main,FLAIR,FLAIR,1.810,1.461,-0.349,2.920
+malc,2020,MALCNet,TC,main,T1ce,T1ce,11.320,13.367,2.047,0.510
+malc,2020,MALCNet,ET,main,T1ce,T1ce,27.830,30.973,3.143,1.150
+mask,2018,Sun et al.,WT,preprint,FLAIR,FLAIR,-0.300,0.271,0.571,2.300
+mask,2018,Sun et al.,TC,preprint,T1ce,T1ce,11.000,11.571,0.571,0.500
+mask,2018,Sun et al.,ET,preprint,T1ce,T1ce,27.800,31.529,3.729,0.000
+mask,2020,Sun et al.,WT,preprint,FLAIR,FLAIR,0.100,1.000,0.900,1.200
+mask,2020,Sun et al.,TC,preprint,T1ce,T1ce,11.800,14.214,2.414,-0.300
+mask,2020,Sun et al.,ET,preprint,T1ce,T1ce,29.800,32.000,2.200,3.800
+mavp,2020,mmFormer,WT,paired control series,FLAIR,FLAIR,0.070,1.237,1.167,2.480
+mavp,2020,mmFormer,TC,paired control series,T1ce,T1ce,9.030,12.771,3.741,0.440
+mavp,2020,mmFormer,ET,paired control series,T1ce,T1ce,29.630,34.719,5.089,0.630
+mavp,2020,mmFormer + MAVP,WT,paired control series,FLAIR,FLAIR,0.400,1.604,1.204,2.160
+mavp,2020,mmFormer + MAVP,TC,paired control series,T1ce,T1ce,10.590,14.083,3.493,-0.070
+mavp,2020,mmFormer + MAVP,ET,paired control series,T1ce,T1ce,29.930,34.896,4.966,-1.080
+mem,2018,PMTM,WT,preprint,FLAIR,FLAIR,0.360,1.106,0.746,3.170
+mem,2018,PMTM,TC,preprint,T1ce,T1ce,9.500,13.414,3.914,-0.510
+mem,2018,PMTM,ET,preprint,T1ce,T1ce,22.340,27.254,4.914,0.170
+mem,2020,PMTM,WT,preprint,FLAIR,FLAIR,0.550,1.739,1.189,2.920
+mem,2020,PMTM,TC,preprint,T1ce,T1ce,10.190,13.803,3.613,0.200
+mem,2020,PMTM,ET,preprint,T1ce,T1ce,25.080,29.534,4.454,-0.240
+mem,2023,PMTM,WT,preprint,FLAIR,FLAIR,0.500,1.333,0.833,3.560
+mem,2023,PMTM,TC,preprint,T1ce,T1ce,10.660,13.314,2.654,0.420
+mem,2023,PMTM,ET,preprint,T1ce,T1ce,21.410,25.401,3.991,-0.030
+mfc,2018,M3FeCon,WT,main,FLAIR,FLAIR,0.450,0.996,0.546,3.900
+mfc,2018,M3FeCon,TC,main,T1ce,T1ce,9.050,12.771,3.721,0.640
+mfc,2018,M3FeCon,ET,main,T1ce,T1ce,25.180,28.061,2.881,0.480
+mg,2020,Base,WT,paired control series,FLAIR,FLAIR,0.350,2.584,2.234,3.210
+mg,2020,Base,TC,paired control series,T1ce,T1ce,11.140,14.943,3.803,0.500
+mg,2020,Base,ET,paired control series,T1ce,T1ce,29.280,33.139,3.859,-0.920
+mg,2020,Base + MGML,WT,paired control series,FLAIR,FLAIR,0.340,1.480,1.140,2.520
+mg,2020,Base + MGML,TC,paired control series,T1ce,T1ce,10.040,13.469,3.429,0.430
+mg,2020,Base + MGML,ET,paired control series,T1ce,T1ce,28.850,33.646,4.796,0.220
+mg,2020,CR,WT,paired control series,FLAIR,FLAIR,0.370,1.953,1.583,2.640
+mg,2020,CR,TC,paired control series,T1ce,T1ce,11.480,15.447,3.967,0.620
+mg,2020,CR,ET,paired control series,T1ce,T1ce,30.000,34.386,4.386,-0.850
+mg,2020,Meta-AMF,WT,paired control series,FLAIR,FLAIR,0.440,1.736,1.296,3.000
+mg,2020,Meta-AMF,TC,paired control series,T1ce,T1ce,10.390,14.006,3.616,0.560
+mg,2020,Meta-AMF,ET,paired control series,T1ce,T1ce,30.020,34.189,4.169,0.230
+mg,2023,IM-Fuse,WT,paired control series,FLAIR,FLAIR,1.070,1.509,0.439,2.160
+mg,2023,IM-Fuse,TC,paired control series,T1ce,T1ce,10.900,12.580,1.680,1.320
+mg,2023,IM-Fuse,ET,paired control series,T1ce,T1ce,26.580,30.767,4.187,0.770
+mg,2023,IM-Fuse + MGML,WT,paired control series,FLAIR,FLAIR,1.110,1.469,0.359,2.330
+mg,2023,IM-Fuse + MGML,TC,paired control series,T1ce,T1ce,10.690,12.509,1.819,0.290
+mg,2023,IM-Fuse + MGML,ET,paired control series,T1ce,T1ce,26.680,30.560,3.880,0.750
+mg,2023,RFNet,WT,paired control series,FLAIR,FLAIR,0.790,1.453,0.663,2.110
+mg,2023,RFNet,TC,paired control series,T1ce,T1ce,11.420,12.843,1.423,0.530
+mg,2023,RFNet,ET,paired control series,T1ce,T1ce,26.400,30.531,4.131,0.560
+mg,2023,RFNet + MGML,WT,paired control series,FLAIR,FLAIR,1.000,1.621,0.621,2.160
+mg,2023,RFNet + MGML,TC,paired control series,T1ce,T1ce,11.240,12.619,1.379,0.350
+mg,2023,RFNet + MGML,ET,paired control series,T1ce,T1ce,26.400,30.387,3.987,0.620
+mg,2023,mmFormer,WT,paired control series,FLAIR,FLAIR,1.030,1.979,0.949,2.260
+mg,2023,mmFormer,TC,paired control series,T1ce,T1ce,11.520,13.043,1.523,0.510
+mg,2023,mmFormer,ET,paired control series,T1ce,T1ce,26.160,30.737,4.577,0.550
+mg,2023,mmFormer + MGML,WT,paired control series,FLAIR,FLAIR,0.830,1.821,0.991,2.230
+mg,2023,mmFormer + MGML,TC,paired control series,T1ce,T1ce,11.400,12.853,1.453,0.490
+mg,2023,mmFormer + MGML,ET,paired control series,T1ce,T1ce,26.520,30.496,3.976,0.660
+mm,2018,mmFormer,WT,main,FLAIR,FLAIR,1.890,1.880,-0.010,6.930
+mm,2018,mmFormer,TC,main,T1ce,T1ce,14.260,14.577,0.317,5.390
+mm,2018,mmFormer,ET,main,T1ce,T1ce,29.910,32.720,2.810,2.860
+mmc,2018,MMCFormer,WT,main,FLAIR,FLAIR,0.500,1.314,0.814,2.200
+mmc,2018,MMCFormer,TC,main,T1ce,T1ce,19.600,16.014,-3.586,0.700
+mmc,2018,MMCFormer,ET,main,T1ce,T1ce,29.400,30.943,1.543,0.900
+mti,2018,MTI,WT,main,FLAIR,FLAIR,0.830,1.136,0.306,2.170
+mti,2018,MTI,TC,main,T1ce,T1ce,11.840,14.939,3.099,0.070
+mti,2018,MTI,ET,main,T1ce,T1ce,30.330,32.520,2.190,1.910
+mti,2019,MTI,WT,2019 extension,FLAIR,FLAIR,0.560,1.141,0.581,1.880
+mti,2019,MTI,TC,2019 extension,T1ce,T1ce,12.530,17.491,4.961,0.690
+mti,2019,MTI,ET,2019 extension,T1ce,T1ce,30.950,34.170,3.220,1.730
+mti,2020,MTI,WT,main,FLAIR,FLAIR,0.310,1.109,0.799,1.940
+mti,2020,MTI,TC,main,T1ce,T1ce,11.510,13.954,2.444,0.940
+mti,2020,MTI,ET,main,T1ce,T1ce,29.020,33.663,4.643,3.100
+nxt,2018,Cheng et al.,WT,main,FLAIR,FLAIR,0.300,1.000,0.700,2.100
+nxt,2018,Cheng et al.,TC,main,T1ce,T1ce,7.200,9.443,2.243,-0.100
+nxt,2018,Cheng et al.,ET,main,T1ce,T1ce,25.700,29.771,4.071,0.600
+nxt,2020,Cheng et al.,WT,main,FLAIR,FLAIR,0.100,0.671,0.571,2.800
+nxt,2020,Cheng et al.,TC,main,T1ce,T1ce,6.300,8.843,2.543,0.200
+nxt,2020,Cheng et al.,ET,main,T1ce,T1ce,25.700,30.614,4.914,0.000
+passion,2020,M2FTrans,WT,paired control series,FLAIR,FLAIR,1.100,6.129,5.029,4.140
+passion,2020,M2FTrans,TC,paired control series,T1ce,T1ce,16.950,27.280,10.330,-0.720
+passion,2020,M2FTrans,ET,paired control series,T1ce,T1ce,33.000,42.186,9.186,-1.300
+passion,2020,M2FTrans + PASSION,WT,paired control series,FLAIR,FLAIR,0.470,1.981,1.511,3.070
+passion,2020,M2FTrans + PASSION,TC,paired control series,T1ce,T1ce,12.840,18.716,5.876,-0.150
+passion,2020,M2FTrans + PASSION,ET,paired control series,T1ce,T1ce,30.200,34.583,4.383,-0.320
+passion,2020,RFNet,WT,paired control series,FLAIR,FLAIR,0.600,3.367,2.767,4.900
+passion,2020,RFNet,TC,paired control series,T1ce,T1ce,15.170,21.854,6.684,-0.180
+passion,2020,RFNet,ET,paired control series,T1ce,T1ce,40.060,41.714,1.654,0.850
+passion,2020,RFNet + PASSION,WT,paired control series,FLAIR,FLAIR,0.290,1.336,1.046,5.160
+passion,2020,RFNet + PASSION,TC,paired control series,T1ce,T1ce,14.290,18.683,4.393,0.790
+passion,2020,RFNet + PASSION,ET,paired control series,T1ce,T1ce,33.870,37.193,3.323,1.450
+passion,2020,mmFormer,WT,paired control series,FLAIR,FLAIR,1.380,4.424,3.044,3.080
+passion,2020,mmFormer,TC,paired control series,T1ce,T1ce,16.800,21.996,5.196,-1.280
+passion,2020,mmFormer,ET,paired control series,T1ce,T1ce,38.840,40.960,2.120,-1.810
+passion,2020,mmFormer + PASSION,WT,paired control series,FLAIR,FLAIR,1.300,2.470,1.170,3.000
+passion,2020,mmFormer + PASSION,TC,paired control series,T1ce,T1ce,14.110,19.566,5.456,-0.330
+passion,2020,mmFormer + PASSION,ET,paired control series,T1ce,T1ce,33.570,37.763,4.193,-0.470
+pd,2018,PDFormer,WT,main,FLAIR,FLAIR,0.310,0.779,0.469,2.750
+pd,2018,PDFormer,TC,main,T1ce,T1ce,7.950,11.206,3.256,-1.490
+pd,2018,PDFormer,ET,main,T1ce,T1ce,18.680,25.244,6.564,-0.490
+pd,2020,PDFormer,WT,main,FLAIR,FLAIR,0.570,1.291,0.721,3.070
+pd,2020,PDFormer,TC,main,T1ce,T1ce,7.950,11.044,3.094,-0.440
+pd,2020,PDFormer,ET,main,T1ce,T1ce,25.420,28.353,2.933,0.200
+pndc,2018,A2FSeg,WT,paired control series,FLAIR,FLAIR,0.590,0.936,0.346,3.040
+pndc,2018,A2FSeg,TC,paired control series,T1ce,T1ce,9.840,12.143,2.303,0.260
+pndc,2018,A2FSeg,ET,paired control series,T1ce,T1ce,28.480,29.587,1.107,0.230
+pndc,2018,A2FSeg + PNDC,WT,paired control series,FLAIR,FLAIR,0.300,0.940,0.640,2.280
+pndc,2018,A2FSeg + PNDC,TC,paired control series,T1ce,T1ce,9.240,12.163,2.923,0.260
+pndc,2018,A2FSeg + PNDC,ET,paired control series,T1ce,T1ce,28.610,28.729,0.119,1.530
+pndc,2018,RFNet,WT,paired control series,FLAIR,FLAIR,0.580,1.684,1.104,3.480
+pndc,2018,RFNet,TC,paired control series,T1ce,T1ce,10.930,14.344,3.414,0.050
+pndc,2018,RFNet,ET,paired control series,T1ce,T1ce,28.420,32.847,4.427,0.650
+pndc,2018,RFNet + PNDC,WT,paired control series,FLAIR,FLAIR,0.460,0.803,0.343,6.730
+pndc,2018,RFNet + PNDC,TC,paired control series,T1ce,T1ce,10.550,13.790,3.240,0.690
+pndc,2018,RFNet + PNDC,ET,paired control series,T1ce,T1ce,27.510,33.089,5.579,0.000
+pndc,2018,mmFormer,WT,paired control series,FLAIR,FLAIR,0.380,1.293,0.913,3.070
+pndc,2018,mmFormer,TC,paired control series,T1ce,T1ce,10.350,13.557,3.207,-0.090
+pndc,2018,mmFormer,ET,paired control series,T1ce,T1ce,32.430,36.424,3.994,0.250
+pndc,2018,mmFormer + PNDC,WT,paired control series,FLAIR,FLAIR,0.450,1.296,0.846,3.310
+pndc,2018,mmFormer + PNDC,TC,paired control series,T1ce,T1ce,10.730,14.339,3.609,-0.020
+pndc,2018,mmFormer + PNDC,ET,paired control series,T1ce,T1ce,32.790,35.894,3.104,-0.290
+pndc,2020,A2FSeg,WT,paired control series,FLAIR,FLAIR,0.480,1.416,0.936,2.490
+pndc,2020,A2FSeg,TC,paired control series,T1ce,T1ce,9.260,11.679,2.419,0.310
+pndc,2020,A2FSeg,ET,paired control series,T1ce,T1ce,25.090,28.259,3.169,-0.610
+pndc,2020,A2FSeg + PNDC,WT,paired control series,FLAIR,FLAIR,0.500,1.106,0.606,2.530
+pndc,2020,A2FSeg + PNDC,TC,paired control series,T1ce,T1ce,9.210,11.317,2.107,0.340
+pndc,2020,A2FSeg + PNDC,ET,paired control series,T1ce,T1ce,25.180,27.674,2.494,0.800
+pndc,2020,RFNet,WT,paired control series,FLAIR,FLAIR,0.510,1.574,1.064,2.860
+pndc,2020,RFNet,TC,paired control series,T1ce,T1ce,10.020,12.584,2.564,1.740
+pndc,2020,RFNet,ET,paired control series,T1ce,T1ce,28.080,33.131,5.051,1.010
+pndc,2020,RFNet + PNDC,WT,paired control series,FLAIR,FLAIR,0.650,1.509,0.859,2.340
+pndc,2020,RFNet + PNDC,TC,paired control series,T1ce,T1ce,9.330,12.439,3.109,0.270
+pndc,2020,RFNet + PNDC,ET,paired control series,T1ce,T1ce,28.290,31.450,3.160,0.110
+pndc,2020,mmFormer,WT,paired control series,FLAIR,FLAIR,0.070,1.237,1.167,2.480
+pndc,2020,mmFormer,TC,paired control series,T1ce,T1ce,9.030,12.771,3.741,0.440
+pndc,2020,mmFormer,ET,paired control series,T1ce,T1ce,29.630,34.719,5.089,0.630
+pndc,2020,mmFormer + PNDC,WT,paired control series,FLAIR,FLAIR,0.450,1.480,1.030,2.700
+pndc,2020,mmFormer + PNDC,TC,paired control series,T1ce,T1ce,9.600,12.944,3.344,0.060
+pndc,2020,mmFormer + PNDC,ET,paired control series,T1ce,T1ce,29.030,33.984,4.954,0.630
+pndc,2023,A2FSeg,WT,paired control series,FLAIR,FLAIR,0.550,0.933,0.383,3.310
+pndc,2023,A2FSeg,TC,paired control series,T1ce,T1ce,11.250,13.406,2.156,-0.500
+pndc,2023,A2FSeg,ET,paired control series,T1ce,T1ce,23.030,25.153,2.123,0.190
+pndc,2023,A2FSeg + PNDC,WT,paired control series,FLAIR,FLAIR,0.360,0.790,0.430,2.520
+pndc,2023,A2FSeg + PNDC,TC,paired control series,T1ce,T1ce,10.990,12.833,1.843,-0.360
+pndc,2023,A2FSeg + PNDC,ET,paired control series,T1ce,T1ce,22.430,24.480,2.050,0.310
+pndc,2023,RFNet,WT,paired control series,FLAIR,FLAIR,0.660,1.561,0.901,2.560
+pndc,2023,RFNet,TC,paired control series,T1ce,T1ce,12.610,15.107,2.497,0.070
+pndc,2023,RFNet,ET,paired control series,T1ce,T1ce,22.850,27.774,4.924,0.020
+pndc,2023,RFNet + PNDC,WT,paired control series,FLAIR,FLAIR,0.620,1.476,0.856,2.220
+pndc,2023,RFNet + PNDC,TC,paired control series,T1ce,T1ce,10.890,13.571,2.681,0.360
+pndc,2023,RFNet + PNDC,ET,paired control series,T1ce,T1ce,20.620,25.750,5.130,-0.270
+pndc,2023,mmFormer,WT,paired control series,FLAIR,FLAIR,0.900,1.664,0.764,2.980
+pndc,2023,mmFormer,TC,paired control series,T1ce,T1ce,11.430,13.979,2.549,0.640
+pndc,2023,mmFormer,ET,paired control series,T1ce,T1ce,22.510,26.937,4.427,0.000
+pndc,2023,mmFormer + PNDC,WT,paired control series,FLAIR,FLAIR,0.930,1.527,0.597,3.250
+pndc,2023,mmFormer + PNDC,TC,paired control series,T1ce,T1ce,11.480,14.047,2.567,0.810
+pndc,2023,mmFormer + PNDC,ET,paired control series,T1ce,T1ce,22.540,26.707,4.167,0.690
+rem,2023,ReMiX-Seg,WT,main,FLAIR,FLAIR,0.400,1.271,0.871,2.500
+rem,2023,ReMiX-Seg,TC,main,T1ce,T1ce,10.700,13.357,2.657,0.200
+rem,2023,ReMiX-Seg,ET,main,T1ce,T1ce,21.700,26.343,4.643,0.300
+rem,2024,ReMiX-Seg,WT,post-treatment,FLAIR,FLAIR,0.500,1.586,1.086,6.500
+rem,2024,ReMiX-Seg,TC,post-treatment,T1ce,T1ce,14.300,15.414,1.114,0.200
+rem,2024,ReMiX-Seg,ET,post-treatment,T1ce,T1ce,22.300,25.186,2.886,0.000
+rf,2020,RFNet,WT,main,FLAIR,FLAIR,0.510,1.574,1.064,2.860
+rf,2020,RFNet,TC,main,T1ce,T1ce,10.020,12.637,2.617,1.740
+rf,2020,RFNet,ET,main,T1ce,T1ce,28.080,33.131,5.051,1.010
+sar,2020,SAR-Net,WT,main,FLAIR,FLAIR,-0.200,1.100,1.300,1.400
+sar,2020,SAR-Net,TC,main,T1ce,T1ce,10.000,11.929,1.929,1.600
+sar,2020,SAR-Net,ET,main,T1ce,T1ce,30.500,34.971,4.471,-0.700
+sfu,2020,GFF,WT,paired control series,FLAIR,FLAIR,1.810,4.096,2.286,4.170
+sfu,2020,GFF,TC,paired control series,T1ce,T1ce,15.910,21.853,5.943,1.460
+sfu,2020,GFF,ET,paired control series,T1ce,T1ce,33.650,39.124,5.474,0.810
+sfu,2020,SFusion,WT,main,FLAIR,FLAIR,1.300,3.081,1.781,4.340
+sfu,2020,SFusion,TC,main,T1ce,T1ce,13.420,19.526,6.106,-0.140
+sfu,2020,SFusion,ET,main,T1ce,T1ce,30.230,37.254,7.024,-1.020
+tm,2020,TMFormer,WT,main,FLAIR,FLAIR,0.320,1.293,0.973,2.290
+tm,2020,TMFormer,TC,main,T1ce,T1ce,9.710,11.877,2.167,0.880
+tm,2020,TMFormer,ET,main,T1ce,T1ce,27.750,31.506,3.756,0.470
+un,2023,UniME,WT,main,FLAIR,FLAIR,0.300,0.973,0.673,2.580
+un,2023,UniME,TC,main,T1ce,T1ce,11.220,13.571,2.351,0.020
+un,2023,UniME,ET,main,T1ce,T1ce,22.050,25.907,3.857,0.110
+un,2024,UniME,WT,post-treatment,FLAIR,FLAIR,0.490,1.034,0.544,3.920
+un,2024,UniME,TC,post-treatment,T1ce,T1ce,9.990,12.353,2.363,2.050
+un,2024,UniME,ET,post-treatment,T1ce,T1ce,11.920,13.730,1.810,1.230

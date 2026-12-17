@@ -1,0 +1,16 @@
+record,table,arm,WT,TC,ET,source_Dice,caveat
+U025,5,No encoder,,,,72.8,Conflict. Prose gives 3.10.
+U025,5,No gating,,,,72.1,Conflict. Prose gives 3.60.
+U025,5,No quality-failure training,,,,83.2,
+U025,5,No reliability input,,,,83.7,
+U025,5,Full,,,,85.7,
+U074,3,Neither loss,73.42,57.75,43.09,58.09,
+U074,3,First single loss row,79.29,68.37,51.92,66.53,
+U074,3,Second single loss row,76.88,65.55,49.33,63.92,
+U074,3,Both losses,81.16,70.37,53.09,68.21,
+U074,3,Both and aggregation,82.19,72.34,54.62,69.71,
+U078,2a,Layer 5,85.32,76.48,61.95,,
+U078,2a,Layers 5 and 4,87.78,79.49,66.16,,
+U078,2a,Layers 5 to 3,79.95,68.59,50.82,,
+U078,2a,Cosine,84.18,75.03,62.74,,
+U078,2a,Tversky,87.78,79.49,66.16,,

@@ -1,0 +1,3 @@
+source,table,rare_sequence,training_availability,test_condition,sets,WT,TC,ET
+emrm,6,FLAIR,0.35,FLAIR present,8,89.37,78.11,60.80
+emapp,15,T1ce,0.35,T1ce present,8,86.21,84.51,76.36

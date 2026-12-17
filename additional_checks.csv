@@ -1,0 +1,9 @@
+model,metric,sets,printed_mean,cell_mean,T1ce_penalty_at_largest_set,mean_T1ce_contribution,contexts
+ReHyDIL,WT,15,87.78,87.77667,1.24,1.16143,7
+ReHyDIL,TC,15,79.49,79.48133,15.56,15.21857,7
+ReHyDIL,ET,15,66.16,66.168,37.24,34.47,7
+FedAvg,source_Dice,15,58.09,58.08467,16.92,16.51857,7
+FedAMM,source_Dice,15,69.71,69.71333,16.34,15.16286,7
+mmFormer,source_Dice,5,,,7.1,,1
+CMA-mmFormer,source_Dice,5,,,6.2,,1
+Fail-SafeAI,source_Dice,3,,,6.9,,1

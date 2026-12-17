@@ -1,0 +1,51 @@
+id,source,name,group,coverage,contrast_id,edition,operation,availability,metric,reference_value,variant_value,condition,table,focus,handling
+1,tb,TransBTS,1,Other,1,2019,Spatial tokens at finer stride,Full,ET,73.30,74.96,"complete, five-fold",3,Spatial attention,--
+2,rf,RFNet,2,Profile,2,2020,Region-aware fusion,Sets,ET,53.73,56.78,15 subsets,2,Region fusion,Zero maps
+3,mm,mmFormer,2,Profile,5,2018,Restore intermodal block,Mask,ET,56.05,59.85,15 subsets,3,Intermodal tokens,Mask
+4,ckd,CKD-TransBTS,2,Other,8,2021,Grouped cross-attention,Full,ET,83.51,87.20,complete,II,Paired branches,--
+5,ma,M3AE,3,Profile,12,2018,Add pretraining,Inversion,ET,53.1,59.7,"validation, 15 subsets",3,Reconstruction,Inversion
+6,sfu,SFusion,2,Paired,17,2020,Replace gated fusion,Omit,ET,55.31,57.32,15 subsets,2,Self-attention,Omit
+7,emrm,Meta-learning,4,Profile,20,2018,Extend modality dropout,Sets,ET,52.06,62.53,15 subsets,4,Weighted fusion,--
+8,gg,GSS,4,Paired,26,2018,Train mmFormer with GSS,Sets,ET,56.95,59.03,15 subsets,7,Group support,--
+9,m2,M2FTrans,2,Profile,30,2020,Add masked fusion,Mask,ET,61.85,64.24,15 subsets,IV,Masked fusion,Mask
+10,tm,TMFormer,2,Profile,34,2020,Change token merging,Omit,ET,62.89,63.43,15 subsets,3,Token merging,Omit
+11,mfc,M3FeCon,3,Profile,37,2018,Add reconstruction loss,Learned,ET,54.68,63.84,15 subsets,2,Reconstruction,Learned token
+12,mask,Masked predictor,3,Profile,40,2018,Add divergence term,T2 only,ET,50.2,51.3,T2 only,VI,Autoencoding,--
+13,hio,In-out fusion,2,Other,42,2020,Restore SAF as labeled,Sets,ET,57.56,62.43,15 subsets,4,In-out fusion,--
+14,ls,LS3M,2,Profile,44,2020,Learn token sorting,Sets,ET,62.94,63.60,15 subsets,3,State space,Zero maps
+15,imf,IM-Fuse,2,Profile,45,2023,Interleave bottleneck features,Sets,ET,73.14,73.26,15 subsets,2,State space,Zero maps
+16,kmd,KMD,4,Other,47,2018,Add KMD to mmFormer,Sets,ET,57.89,72.29,15 subsets,1,Decomposition,--
+17,kd,MST-KDNet,4,Profile,48,2024,Restore MS-TKD,Partial,ET,54.2,59.8,reported average,4,Distillation,--
+18,nxt,Parallel fusion,4,Profile,51,2018,Add both losses,Partial,Avg,70.7,80.1,source average,V,Parallel branches,--
+19,dist,MMTSeg,1,Other,54,2018,Hybrid vs. convolution,Partial,bAHD,8.43,3.75,source average,VIII,Hybrid features,--
+20,un,UniME,1,Profile,56,2023,Add encoder pathway,Sets,ET,73.67,75.59,15 subsets,3,Dual encoding,--
+21,hk,HK-Fuse,2,Profile,59,2023,Add fusion block,Sets,ET,71.2,72.6,15 subsets,2,Delta attention,Zero tokens
+22,rem,ReMiX-Seg,3,Profile,61,2023,Deepen cross-attention,Latent,Avg,82.915,83.398,reported average,4,Expert routing,Latent fill
+23,sar,SAR-Net,3,Profile,67,2018,Vote over retrieved features,Retrieval,Avg,76.55,77.33,reported average,2,Retrieval,Retrieval
+24,am,AMGFormer,2,Profile,68,2018,Add QIB,Sets,ET,51.79,66.91,ET only,Sec.3.3,Token exchange,--
+25,mem,PMTM,2,Profile,69,2020,Restore token exchange,Sets,ET,63.01,63.47,15 subsets,7,Token exchange,Mask
+26,cal,MMA-LTS,5,Other,73,2020,Calibrate mmFormer,Partial,ECE,26.5,16.5,source average,3,Calibration,--
+27,cma,CMAF-Net,2,Profile,74,2020,Cross-modal vs. Swin,Sets,ET,62.1,63.3,15 subsets,7,Cross-attention,--
+28,ims,IMS2Trans,2,Other,76,unspecified,Add vs. concatenate,Partial,ET,58.05,58.28,source average,7,Swin features,--
+29,pndc,PNDC,5,Paired,102,2020,Correct mmFormer output,Sets,ET,64.08,65.08,15 subsets,II,Correction,--
+30,passion,PASSION,4,Paired,111,2020,Rebalance RFNet training,Sets,ET,49.63,52.87,15 subsets,3,Distillation,--
+31,mavp,MAVP,3,Paired,114,2020,Add prompts to mmFormer,Prompts,ET,64.08,64.87,15 subsets,1,Prompting,Prompts
+32,few,M2SegMamba,4,Paired,115,2018,Add pretraining,Sets,ET,43.13,44.05,15 subsets,I,State space,--
+33,corr,Latent correlation,2,Paired,117,2018,Add correlation model,Sets,ET,32.620,37.700,15 subsets,V,Correlation,--
+34,mmc,MMCFormer,3,Profile,119,2018,Restore LMCA loss,T2 only,ET,49.7,50.7,T2 only,2,Compensation,Feature fill
+35,mti,MTI,2,Profile,128,2020,Add spatial stage,Full,ET,66.25,72.52,complete,I,Intermodal tokens,Impute
+36,uml,UML,4,Other,136,2018,Restore self-attention,Mixed,ET,53.98,55.46,three folds,3,Unimodal training,--
+37,left,Adapter fusion,4,Other,144,2018,Replace shared adapter,Partial,ET,61.28,63.75,source aggregate,14,Distillation,--
+38,d3,D3Seg,3,Profile,148,2023,Graph vs. Mamba,F + N,ET,63.1,64.4,FLAIR T1,IV,Diffusion,Revision
+39,f2,F2Net,1,Other,151,2020,Expand input channels,Mixed,ET,90.22,90.53,reported subset models,V,Shared path,--
+40,graph,M2GCNet,2,Other,155,2018,Add two graphs,Full,ET,73.2,75.7,complete,I,Dual graphs,--
+41,conflict,Conflict mitigation,2,Other,160,2018,Add conflict mitigation,Full,ET,85.20,85.48,complete,7,Cross-modal fusion,--
+42,proto,Prototype model,1,Other,163,2018,Add prototype module,Validation,ET,78.58,79.87,validation,V,Prototypes,--
+43,funet,FUNet,2,Other,165,2023 PED,Replace summation,Pediatric,Avg,89.82,90.27,pediatric,6,Frequency fusion,--
+44,fiham,Progressive fusion,2,Other,167,unspecified,Add two modules,Unclear,Avg,89.5,90.5,source aggregate,III,Hierarchical fusion,--
+45,nested,NestedFormer,2,Other,170,MeniSeg,Replace baseline 4,Full,Avg,76.2,76.5,tumor and edema,3,Skip gating,--
+46,pd,PDFormer,3,Profile,172,2018,Add DBFE to U-Net,Activator,ET,53.47,55.19,source aggregate,6,Prompting,Generator
+47,mg,MGML,4,Paired,189,2020,Meta-AMF vs. FPSLD,Sets,ET,59.43,59.82,source aggregate,2,Adaptive fusion,--
+48,ccsd,CCSD,4,Profile,176,2018,Combine distillation losses,Sets,ET,61.34,62.70,source aggregate,3,Self-distillation,Zero input
+49,malc,MALCNet,3,Profile,200,2019,Add first feature module,Latent,ET,56.78,58.66,published aggregate,5,Latent completion,Latent fill
+50,adapt,Feature mapper,3,Other,224,2021,Mapper without distillation,No T1ce,ET,80.45,83.10,validation without T1ce,5,Feature mapping,Mapper

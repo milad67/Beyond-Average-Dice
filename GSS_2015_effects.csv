@@ -1,0 +1,3 @@
+source,year,reference,variant,mean15,wins,full,seven,six,by_count,median7,reverse7,reverse6,reverse_count,reverse_median,contexts_opposite,n_positive,n_negative
+gg,2015,mmFormer control,mmFormer + GSS,1.600000,15,0.500000,0.922857,0.993333,0.828889,0.500000,0,0,0,0,1,6,1
+gg,2015,RFNet control,RFNet + GSS,2.792667,13,7.550000,5.695714,5.386667,6.107778,4.150000,0,0,0,0,0,7,0

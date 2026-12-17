@@ -1,0 +1,13 @@
+region,source1,edition1,model1,source2,edition2,model2
+WT,rf,2020,RFNet,gg,2020,RFNet control
+WT,rf,2020,RFNet,pndc,2020,RFNet
+WT,gg,2020,RFNet control,pndc,2020,RFNet
+TC,rf,2020,RFNet,gg,2020,RFNet control
+ET,rf,2020,RFNet,gg,2020,RFNet control
+ET,rf,2020,RFNet,pndc,2020,RFNet
+ET,gg,2020,RFNet control,pndc,2020,RFNet
+WT,gg,2018,RFNet control,pndc,2018,RFNet
+TC,gg,2018,RFNet control,pndc,2018,RFNet
+WT,pndc,2020,mmFormer,mavp,2020,mmFormer
+TC,pndc,2020,mmFormer,mavp,2020,mmFormer
+ET,pndc,2020,mmFormer,mavp,2020,mmFormer

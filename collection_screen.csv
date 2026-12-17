@@ -1,0 +1,139 @@
+record,source,decision,reason
+D001,,Outside scope,Different task or target.
+D002,,Outside scope,Different task or target.
+D003,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D004,priv,context,Source linked by study identity. See sources.csv for version and use.
+D005,mmc,quantitative,Source linked by study identity. See sources.csv for version and use.
+D006,domain,context,Source linked by study identity. See sources.csv for version and use.
+D007,vitreview,context,Source linked by study identity. See sources.csv for version and use.
+D008,,Other material,No original comparison taken from this item.
+D009,,Other material,No original comparison taken from this item.
+D010,hemis,context,Source linked by study identity. See sources.csv for version and use.
+D011,effunet,context,Source linked by study identity. See sources.csv for version and use.
+D012,me,context,Source linked by study identity. See sources.csv for version and use.
+D013,mavp,quantitative,Source linked by study identity. See sources.csv for version and use.
+D014,uml,quantitative,Source linked by study identity. See sources.csv for version and use.
+D015,passion,quantitative,Source linked by study identity. See sources.csv for version and use.
+D016,,Related record,Related study on latent correlation (corr). Kept separate from the extracted journal report.
+D017,rf,quantitative,Source linked by study identity. See sources.csv for version and use.
+D018,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D019,,Duplicate,Byte match to D018
+D020,emrm,quantitative,Source linked by study identity. See sources.csv for version and use.
+D021,latent,context,Source linked by study identity. See sources.csv for version and use.
+D022,hved,context,Source linked by study identity. See sources.csv for version and use.
+D023,dcl,context,Source linked by study identity. See sources.csv for version and use.
+D024,corr,quantitative,Source linked by study identity. See sources.csv for version and use.
+D025,curriculum,context,Source linked by study identity. See sources.csv for version and use.
+D026,ma,quantitative,Source linked by study identity. See sources.csv for version and use.
+D027,azad,context,Source linked by study identity. See sources.csv for version and use.
+D028,mti,quantitative,Source linked by study identity. See sources.csv for version and use.
+D029,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D030,smu,context,Source linked by study identity. See sources.csv for version and use.
+D031,gg,quantitative,Source linked by study identity. See sources.csv for version and use.
+D032,hybrid,context,Source linked by study identity. See sources.csv for version and use.
+D033,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D034,mm,quantitative,Source linked by study identity. See sources.csv for version and use.
+D035,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D036,,Related record,Same title or method family as D041. No separate extraction.
+D037,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D038,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D039,,Related record,Same title or method family as D041. No separate extraction.
+D040,b24,context,Source linked by study identity. See sources.csv for version and use.
+D041,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D042,a2,context,Source linked by study identity. See sources.csv for version and use.
+D043,asym,context,Source linked by study identity. See sources.csv for version and use.
+D044,,Related record,Same title or method family as D043. No separate extraction.
+D045,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D046,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D047,pndc,quantitative,Source linked by study identity. See sources.csv for version and use.
+D048,funet,quantitative,Source linked by study identity. See sources.csv for version and use.
+D049,f2,quantitative,Source linked by study identity. See sources.csv for version and use.
+D050,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D051,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D052,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D053,,Related record,Same title or method family as D029. No separate extraction.
+D054,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D055,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D056,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D057,graph,quantitative,Source linked by study identity. See sources.csv for version and use.
+D058,nested,quantitative,Source linked by study identity. See sources.csv for version and use.
+D059,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D060,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D061,trad,context,Source linked by study identity. See sources.csv for version and use.
+D062,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D063,,Collection,Volume containing multiple contributions. No volume-level comparison.
+D064,,Outside scope,Different task or target.
+D065,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D066,,Outside scope,Different task or target.
+D067,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D068,,Outside scope,Different task or target.
+D069,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D070,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D071,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D072,,Outside scope,Different task or target.
+D073,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D074,,Outside scope,Different task or target.
+D075,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D076,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D077,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D078,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D079,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D080,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D081,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D082,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D083,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D084,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D085,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D086,,Outside scope,Different task or target.
+D087,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D088,,Outside scope,Different task or target.
+D089,,Outside scope,Different task or target.
+D090,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D091,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D092,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D093,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D094,disent,context,Source linked by study identity. See sources.csv for version and use.
+D095,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D096,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D097,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D098,biomed,context,Source linked by study identity. See sources.csv for version and use.
+D099,,Screened only,Retrospective tag. Background review or challenge analysis. No additional contrast verified. Original reason unavailable.
+D100,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D101,,Other material,No original comparison taken from this item.
+D102,,Related record,Related study on distillation (dist). Kept separate from the extracted journal report.
+D103,conflict,quantitative,Source linked by study identity. See sources.csv for version and use.
+D104,,Screened only,Retrospective tag. Background review or challenge analysis. No additional contrast verified. Original reason unavailable.
+D105,,Outside scope,Different task or target.
+D106,,Screened only,Retrospective tag. Background review or challenge analysis. No additional contrast verified. Original reason unavailable.
+D107,,Screened only,Retrospective tag. Architecture or application candidate. No additional contrast verified. Original reason unavailable.
+D108,,Screened only,Retrospective tag. Background review or challenge analysis. No additional contrast verified. Original reason unavailable.
+D109,,Related record,Same title or method family as D051. No separate extraction.
+D110,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D111,bal,context,Source linked by study identity. See sources.csv for version and use.
+D112,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D113,,Outside scope,Different task or target.
+D114,proto,quantitative,Source linked by study identity. See sources.csv for version and use.
+D115,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D116,,Other material,No original comparison taken from this item.
+D117,,Duplicate,Byte match to D092
+D118,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D119,,Other material,No original comparison taken from this item.
+D120,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D121,,Other material,No original comparison taken from this item.
+D122,,Other material,No original comparison taken from this item.
+D123,,Collection,Volume containing multiple contributions. No volume-level comparison.
+D124,,Outside scope,Different task or target.
+D125,,Related record,Same title or method family as D103. No separate extraction.
+D126,,Screened only,Retrospective tag. Background review or challenge analysis. No additional contrast verified. Original reason unavailable.
+D127,,Duplicate,Byte match to D032
+D128,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D129,,Screened only,Retrospective tag. General representation or segmentation method. No additional contrast verified. Original reason unavailable.
+D130,fiham,quantitative,Source linked by study identity. See sources.csv for version and use.
+D131,few,quantitative,Source linked by study identity. See sources.csv for version and use.
+D132,,Related record,Same title or method family as D057. No separate extraction.
+D133,,Screened only,Retrospective tag. Background review or challenge analysis. No additional contrast verified. Original reason unavailable.
+D134,,Related record,Same title or method family as D024. No separate extraction.
+D135,,Screened only,Retrospective tag. Background review or challenge analysis. No additional contrast verified. Original reason unavailable.
+D138,ccsd,quantitative,Source linked by study identity. See sources.csv for version and use.
+D139,pd,quantitative,Source linked by study identity. See sources.csv for version and use.
+D140,m2,quantitative,Source linked by study identity. See sources.csv for version and use.

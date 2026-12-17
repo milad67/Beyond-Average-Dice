@@ -1,0 +1,85 @@
+record,candidate_label,source,locator_or_candidate_DOI,decision,reason
+L001,Focal Cross Transformer (FCT),focal,https://doi.org/10.3389/fnins.2023.1192867,context,Contextual use only. No numerical contrast imported from earlier notes.
+L002,Efficient R-Transformer Network (ERTN),,10.1016/j.bspc.2022.104034,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L003,Clinical knowledge-based hybrid Swin Transformer,,10.32604/cmc.2023.042069,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L004,Transformer with optimal patch size,,10.1007/978-3-031-33842-7_17,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L005,3D Medical Axial Transformer,,https://proceedings.mlr.press/v227/liu24b.html,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L006,BrainTumNet,braintumnet,https://doi.org/10.3389/fonc.2025.1585891,context,Contextual use only. No numerical contrast imported from earlier notes.
+L007,Zhou et al. - attention + context constraint,,10.1016/j.compmedimag.2020.101811,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L008,Ben Naceur et al. - selective-attention DCNN,,10.1016/j.media.2020.101692,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L009,RFNet,rf,https://openaccess.thecvf.com/content/ICCV2021/papers/Ding_RFNet_Region-Aware_Fusion_Network_for_Incomplete_Multi-Modal_Brain_Tumor_Segmentation_ICCV_2021_paper.pdf,quantitative,Re-extracted from original study or supplement.
+L010,Ranjbarzadeh et al. - attention multimodal segmentation,,10.1038/s41598-021-90428-8,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L011,Lin et al. - Aggregation-and-Attention Network,,10.1186/s12880-021-00639-8,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L012,Liu et al. - pixel- and feature-level fusion,,10.3389/fnins.2022.1000587,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L013,Flexible Fusion Network (F2Net),f2,https://doi.org/10.1109/jbhi.2023.3271808,quantitative,Re-extracted from original study or supplement.
+L014,Deep semantics + edge fusion,,10.1016/j.inffus.2022.10.022,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L015,Deep mutual learning fusion network,,10.1016/j.neucom.2022.11.038,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L016,HFTrans / multi-modal transformer,,10.1007/978-3-031-33842-7_12,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L017,DPAFNet,,10.1016/j.bspc.2022.104037,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L018,Feature fusion + latent feature learning recovery network,latent,https://doi.org/10.1016/j.patcog.2023.109665,context,Contextual use only. No numerical contrast imported from earlier notes.
+L019,RIRN,,https://www.sciencedirect.com/science/article/abs/pii/S0893608024005811,Screened only,Retrospective tag. Teacher-student relation reconstruction. No additional contrast verified. Original reason unavailable.
+L020,Dual ViT-DSUNET,,10.1016/j.heliyon.2024.e37804,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L021,3DUV-NetR+,,10.1016/j.rineng.2024.101892,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L022,EHFF,,https://pmc.ncbi.nlm.nih.gov/articles/PMC11511318/,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L023,CFCI-Net / SCFF-MFCI,,10.48550/arXiv.2503.16149,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L024,CFNet,,10.1016/j.bspc.2024.106876,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L025,MGML,mg,https://doi.org/10.1016/j.neunet.2025.108525,quantitative,Re-extracted from original study or supplement.
+L026,MM-MSCA-AF,,10.48550/arXiv.2504.09088,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L027,LR-Net,,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141627/,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L028,SAU-Net,,10.1177/20552076261426312,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L029,Dual-stream multiscale 3D-UNET with DenseNet and attention,,10.1038/s41598-026-43470-3,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L030,DeepLabV3+ fire module with self-attention,,10.1186/s40001-026-04161-x,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L031,CKD-TransBTS,ckd,https://doi.org/10.1109/tmi.2023.3250474,quantitative,Re-extracted from original study or supplement.
+L032,SFusion,sfu,https://doi.org/10.1007/978-3-031-43895-0_15,quantitative,Re-extracted from original study or supplement.
+L033,CMAF-Net,cma,https://doi.org/10.21037/qims-24-9,quantitative,Re-extracted from original study or supplement.
+L034,EA-DFFTU-Net,,https://www.sciencedirect.com/science/article/abs/pii/S1568494624004836,Screened only,Retrospective tag. Explicit missing MRI modality setting. No additional contrast verified. Original reason unavailable.
+L035,MTI,mti,https://doi.org/10.1109/jbhi.2023.3286689,quantitative,Re-extracted from original study or supplement.
+L036,MSegNet,,10.1007/s44196-025-00787-7,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L037,HFF-Net / frequency-domain fusion,hff,https://doi.org/10.1109/tmi.2025.3579213,context,Contextual use only. No numerical contrast imported from earlier notes.
+L038,TextBraTS,textbrats,https://doi.org/10.1007/978-3-032-04978-0_61,context,Contextual use only. No numerical contrast imported from earlier notes.
+L039,TMA-TransBTS,,https://arxiv.org/abs/2504.09088,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L040,MARSeg,,10.1016/j.bspc.2026.110417,Screened only,Retrospective tag. Addresses cross-modal inconsistency and uncertainty. No additional contrast verified. Original reason unavailable.
+L041,mmFormer,mm,https://doi.org/10.1007/978-3-031-16443-9_11,quantitative,Re-extracted from original study or supplement.
+L042,M3AE,ma,https://doi.org/10.1609/aaai.v37i2.25253,quantitative,Re-extracted from original study or supplement.
+L043,MAVP,mavp,https://doi.org/10.1145/3581783.3611712,quantitative,Re-extracted from original study or supplement.
+L044,GSS,gg,https://doi.org/10.1109/iccv51070.2023.01949,quantitative,Re-extracted from original study or supplement.
+L045,QuMo,,10.1007/978-3-031-47425-5_13,Screened only,Retrospective tag. Query-based modality-gnostic inference. No additional contrast verified. Original reason unavailable.
+L046,EMRM,emrm,https://doi.org/10.1109/iccv51070.2023.01958,quantitative,Re-extracted from original study or supplement.
+L047,MMMViT,mv,https://doi.org/10.1016/j.bspc.2023.105827,context,Contextual use only. No numerical contrast imported from earlier notes.
+L048,Scalable Swin Transformer,ims,https://doi.org/10.1016/j.artmed.2024.102788,quantitative,Re-extracted from original study or supplement.
+L049,TMFormer,tm,https://doi.org/10.1609/aaai.v38i7.28572,quantitative,Re-extracted from original study or supplement.
+L050,M3FeCon / Missing as Masking,mfc,https://doi.org/10.1007/978-3-031-72111-3_40,quantitative,Re-extracted from original study or supplement.
+L051,Deformation-aware/reconstruction-driven representation learning,,https://www.sciencedirect.com/science/article/pii/S1746809424000703,Screened only,Retrospective tag. Handles missing modalities with representation recovery. No additional contrast verified. Original reason unavailable.
+L052,Masked predicted auto-encoder + divergence learning,mask,https://doi.org/10.48550/arXiv.2406.08634,quantitative,Re-extracted from original study or supplement.
+L053,DPONet / frequency filtering prompt tuning,,https://www.aimspress.com/aimspress-data/bdia/2024/0/PDF/bdia-08-006.pdf,Screened only,Retrospective tag. Missing modalities via prompt tuning. No additional contrast verified. Original reason unavailable.
+L054,MIFPNet,,https://www.sciencedirect.com/science/article/pii/S0925231224016187,Screened only,Retrospective tag. Prompt/invariant feature learning under modal loss. No additional contrast verified. Original reason unavailable.
+L055,Prompt-driven transformer,pd,https://doi.org/10.1016/j.asoc.2026.115275,quantitative,Re-extracted from original study or supplement.
+L056,Yuan - Scale Attention Network,,10.48550/arXiv.2011.03188,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L057,Liu et al. - IOUC-3DSFCNN,,10.1038/s41598-020-63242-x,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L058,TransBTS,tb,https://doi.org/10.1007/978-3-030-87193-2_11,quantitative,Re-extracted from original study or supplement.
+L059,Zhang et al. - ensembling UNets,,10.3389/fradi.2021.704888,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L060,Swin UNETR,sw,https://doi.org/10.1007/978-3-031-08999-2_22,context,Contextual use only. No numerical contrast imported from earlier notes.
+L061,SwinBTS,swinb,https://doi.org/10.3390/brainsci12060797,context,Contextual use only. No numerical contrast imported from earlier notes.
+L062,3D PSwinBTS,,10.1016/j.dsp.2022.103784,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L063,TransBTSV2,,https://arxiv.org/abs/2201.12785,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L064,Huang et al. - transformer-based GAN,transgan,https://doi.org/10.3389/fnins.2022.1054948,context,Contextual use only. No numerical contrast imported from earlier notes.
+L065,nnUnetFormer,,10.1088/1361-6560/ad0c8d,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L066,MMGan,,https://pubmed.ncbi.nlm.nih.gov/38116237/,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L067,HUT,,10.1016/j.heliyon.2023.e22412,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L068,SARFNet,,10.3390/app14104233,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L069,DTASUnet,dtas,https://doi.org/10.1038/s41598-024-78067-1,context,Contextual use only. No numerical contrast imported from earlier notes.
+L070,3D-TransUNet for BraTS2023 metastases,,10.48550/arXiv.2403.15735,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L071,VcaNet,,10.1016/j.compbiomed.2025.109662,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L072,multiPI-TransBTS,,10.1016/j.compbiomed.2025.110148,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L073,Hierarchical in-out fusion,hio,https://doi.org/10.1038/s41598-025-07466-9,quantitative,Re-extracted from original study or supplement.
+L074,Generative adversarial DacFormer,,10.1038/s41598-025-02714-4,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L075,3D U-Net-ViT hybrid with multi-scale fusion,,10.3390/electronics14183604,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L076,UKAN-EP,,10.1186/s12880-025-02053-w,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L077,SwinCLNet,,10.1038/s41598-025-31937-8,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L078,TransUNetB,,10.1016/j.imu.2025.101706,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L079,LCBTS-Net,,10.1016/j.compmedimag.2026.102727,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L080,Dynamic expert routing + boundary-aware decoding,,10.1038/s41598-026-48187-x,Screened only,Retrospective tag. Explicit incomplete input setting. No additional contrast verified. Original reason unavailable.
+L081,ExU-Trans,,10.1007/s40747-026-02279-3,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L082,CT-UNet,,https://www.mdpi.com/2079-9292/15/4/782,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L083,MultiScaleSegNet,,10.1016/j.bspc.2026.109786,Screened only,Retrospective tag. Complete modalities. No additional contrast verified. Original reason unavailable.
+L084,Explainable CNN-Transformer-Mamba network,,https://www.sciencedirect.com/science/article/pii/S0950705126007264,Screened only,"Retrospective tag. Complete modalities, cross-dataset evaluation. No additional contrast verified. Original reason unavailable."

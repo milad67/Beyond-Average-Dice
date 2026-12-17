@@ -1,0 +1,6 @@
+source,BraTS,configuration,table,region,printed,computed15,delta
+m2,2020,M2FTrans,II,WT,87.86,87.863,0.003
+ccsd,2018,CCSD,1,WT,86.47,86.471,0.001
+ccsd,2018,CCSD,3,WT,86.44,86.471,0.031
+mti,2018,MTI,IV,TC,77.90,77.897,-0.003
+mmc,2018,MMCFormer,1,WT,85.9,85.840,-0.060
