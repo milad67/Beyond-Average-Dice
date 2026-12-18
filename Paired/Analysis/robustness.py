@@ -7,7 +7,7 @@ def out(n,r):
  with (p/(n+'.csv')).open('w',newline='') as h:
   w=csv.writer(h);w.writerows(r)
 pairs=read('expanded_results')
-ctx=read('A_per_context')[:48]
+ctx=read('A_per_context')[:53]
 grids=collections.defaultdict(dict)
 for x in read('expanded_cells_ET'):
  grids[x['pair']][x['FNCT']]=(F(x['base_ET']),F(x['variant_ET']))

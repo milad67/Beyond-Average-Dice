@@ -1,0 +1,18 @@
+id,doi,pages_in_file,PDF_page,table,sha256,disposition,reason
+S018,10.1109/tmi.2022.3175478,12,9,II,8b6ff6622870ef1a0c520f97def34650733c3cf301d5e35c6fdea3fd45311a5b,no_qualifying_pair_located,Loss ablation reports averages.
+S046,10.1109/tbme.2021.3137561,12,7,III,c2dac0a1d43bb3ab7bcc3beddcbd2bb3dc1bf9d2fe40dda4364c74f03c8e2f3b,no_qualifying_pair_located,Selected targets and regions only.
+S074,10.1002/ima.23177,10,8,3,361bdd052b7e4f4ea24d8e01d67f0824ae3227eba32d102c3290dd0b1cb8b924,no_qualifying_pair_located,The matched arms omit the complete input.
+S075,10.1007/978-3-031-47425-5_13,394,158,3,e9d821f921c9fe2a1dc844675d66ffa895e2d5bc6385aa04ae44ca55406c8e92,no_qualifying_pair_located,Ablation gives aggregate Dice.
+S077,10.1016/j.bspc.2026.112058,16,11,9,8a058e4ee596123eb95343576b528c87bd5b34eea4184ba4b5b8fb82e9a99b6b,no_qualifying_pair_located,Grouped input results in ablation.
+S081,10.1109/jbhi.2026.3763051,12,11,IV,90145830ca9d89bdcbefd3505b8e315942a7907d4cf5c61e2d63d57bbf4f9bd7,no_qualifying_pair_located,Ablation restricted to selected inputs.
+S083,10.1007/s11517-024-03130-y,13,7,2,ed976b6e9964f397f400773892d3e4b8bb659751590843b925b6d6b346d1c497,paired,Three internal variants share BL.
+S100,10.1109/jbhi.2025.3525854,12,8,II,e0b07ff10b39bda04ff52b33a30c59c54896384079abb33a68dd85e8f9dc8d85,no_qualifying_pair_located,Regional averages in component ablation.
+S120,10.1109/isbi61048.2026.11515680,4,4,1,b5eeb3ce5ba341494878e9d2fb6c1c47540f67e38322454b53b94634f4727627,no_qualifying_pair_located,Other methods do not provide a matched control.
+S126,10.1016/j.bspc.2025.109220,13,11,4,147416c5aa0d78bb51dd1aab7239594cfb7943b48b6a0ebfdddc9e9c67229e45,no_qualifying_pair_located,Component combinations reported as means.
+S134,10.1016/j.eswa.2026.131396,17,14,6,80d9f383f5a0383718c8c836487760cf369cfccde1324b759fbb37365c689d53,no_qualifying_pair_located,Published losses alone do not identify the four levels.
+S153,10.1007/978-3-031-47679-2_4,200,61,2,c69bbd11d768a20a4d8c721e964e37f0d68e685ee47f87096d9c310d6f223449,no_qualifying_pair_located,Summary ablation and borrowed comparator.
+S168,10.1109/jbhi.2026.3720675,14,10,V,9896dfa478affc57d8c179c13d50181d2c9013760fd2242915722d96d495c956,no_qualifying_pair_located,Means for the component variants.
+S177,10.1109/jbhi.2026.3740406,9,7,III,752fe5290adcd93d8d4b7d60dac30823d5ea1e65d6856a55044d95410c44e500,no_qualifying_pair_located,Aggregate results across clients.
+S193,10.1109/tmi.2023.3301934,12,9,II,5eb193759c68bd1650ef2f785431d0af5a43c0c6b65f56f4a7e7421833aa2a8b,paired,Two internal variants share the arm without GF or ACF.
+S212,10.1007/s00371-026-04677-7,30,25,10,d8ba25b4e53801d61ab42ed9223fac0034d6313101518aa93f1ebb9d027f55ac,no_qualifying_pair_located,Inputs grouped by cardinality.
+S215,10.1016/j.ipm.2026.104960,19,14,10,0996f02a0137c63edca3adc28d539914cc809e4eb2860c50bc48ae1b3e7d401a,no_qualifying_pair_located,Input contrast within one configuration.

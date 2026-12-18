@@ -1,0 +1,16 @@
+id,table,PDF_page,outcome,contrast,first,second,limitation
+S018,II,9,ET mean over 15 inputs,None to all four auxiliary loss terms,38.1,42.3,Loss ablation reports averages.
+S046,III,7,WT with T1 only,Add feature distillation from T2,71.37,77.88,Selected targets and regions only.
+S074,3,8,ET mean over 14 incomplete inputs,Single to twin branch,46.1,70.1,The matched arms omit the complete input.
+S075,3,158,Mean Dice,Random to code initialization with deep supervision and both MGT locations,75.10,75.54,Ablation gives aggregate Dice.
+S077,9,11,Mean Dice over 14 incomplete inputs,E1 to E2 in the single-seed ablation,76.86,78.06,Grouped input results in ablation.
+S081,IV,11,ET on FLAIR alone,Add reconstruction with the other modules active,55.70,56.07,Ablation restricted to selected inputs.
+S100,II,8,Mean ET,First to last row,38.8,42.7,Regional averages in component ablation.
+S120,1,4,ET across inputs,Proposed system only,,54.3,Other methods do not provide a matched control.
+S126,4,11,Mean ET on BraTS 2020,Baseline to both components,59.15,67.99,Component combinations reported as means.
+S134,6,14,ET loss on removing T1ce,Baseline to MECS-Net,30.3,26.1,Published losses alone do not identify the four levels.
+S153,2,61,Mean ET,One decoder to full system with consistency loss at all outputs,58.00,64.41,Summary ablation and borrowed comparator.
+S168,V,10,Mean ET,Add SGG to LFC and SATP,62.15,71.25,Means for the component variants.
+S177,III,7,Dice on BraTS 2023 GLI,Base to TwinFedSeg,77.25,80.77,Aggregate results across clients.
+S212,10,25,Mean Dice for single inputs,Baseline to full method,75.4,78.7,Inputs grouped by cardinality.
+S215,10,14,ET in one configuration,All sequences to no T1ce,94.86,91.75,Input contrast within one configuration.

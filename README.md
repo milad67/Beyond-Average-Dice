@@ -2,11 +2,11 @@
 
 Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation* by Milad Rostamian and Motahare Shekari.
 
-## Paired extension for version 9
+## Paired extension for version 9.1
 
-The [supplementary search and analysis](Paired/README.md) extend the 26 core comparisons to **48 comparisons from 16 reports**. ET Dice improved across all 15 input sets in 22 comparisons. In 9 of those 22, removing T1ce from the complete input cost more after the intervention. Excluding all members of repeated ET reference groups left 3 of 10. The full search record includes 63 unresolved records. The review is targeted.
+The [supplementary search and analysis](Paired/README.md) extend the 26 core comparisons to **53 comparisons from 18 reports**. ET Dice improved across all 15 input sets in 24 comparisons. In 10 of those 24, removing T1ce from the complete input cost more after the intervention. Excluding all members of repeated ET reference groups left 3 of 10. The full search record includes 46 unresolved records. The latest review of 17 full texts added five pairs from two studies. The other 15 studies contribute separate descriptive results. The review is targeted.
 
-Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 55-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
+Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 60-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
 
 ## Reproduce the core results
 

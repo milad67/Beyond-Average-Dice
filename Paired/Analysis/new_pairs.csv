@@ -21,6 +21,11 @@ S161,2018,mmFormer control,mmFormer + GSS+,GSS+,12,extension,1
 S161,2018,RFNet control,RFNet + GSS+,GSS+,12,extension,1
 S161,2020,mmFormer control,mmFormer + GSS+,GSS+,13,extension,1
 S161,2020,RFNet control,RFNet + GSS+,GSS+,13,extension,1
+S083,2018,BL,ME,MoE encoder,2,extension,0
+S083,2018,BL,SG,Semantic-guided decoder,2,extension,0
+S083,2018,BL,ME + SG,Both components,2,extension,1
+S193,2019,No GF or ACF,GF only,Graph-attention fusion,II,extension,0
+S193,2019,No GF or ACF,GF + ACF,Fusion and adversarial constraint,II,extension,1
 S187,2020,RFNet,RFNet + RMM,RMM,A5,mask sensitivity,1
 S187,2020,mmFormer,mmFormer + RMM,RMM,A5,mask sensitivity,1
 S187,2020,M2FTrans,M2FTrans + RMM,RMM,A5,mask sensitivity,1

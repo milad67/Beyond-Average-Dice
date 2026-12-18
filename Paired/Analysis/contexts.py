@@ -20,7 +20,7 @@ for i,x in enumerate(read('all_printed_results'),1):
  r=dict(pair=i,source=x['source'],all_gain=int(x['all_gain']),event=int(x['event']),flagged=int(any((x['source'],x['year'],x[k]) in flag for k in ['reference','variant'])),**vals)
  v.append(r)
  tab.append({**r,**{'A_'+format(m,'04b'):y for m,y in a.items()}})
-for scope in [26,40,48,55]:
+for scope in [26,40,48,53,60]:
  b=v[:scope]
  def record(label,rows):
   a=dict(scope=scope,analysis=label,pairs=len(rows),reports=len(set(x['source'] for x in rows)),wins=sum(x['all_gain'] for x in rows),events=sum(x['event'] for x in rows))

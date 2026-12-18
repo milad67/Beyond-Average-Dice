@@ -47,3 +47,8 @@ pair,source,reference,variant,mean_gain,ET_reference_repeated,ET_variant_repeate
 46,S161,RFNet control,RFNet + GSS+,6.669333,1,0,2018
 47,S161,mmFormer control,mmFormer + GSS+,2.802667,1,0,2020
 48,S161,RFNet control,RFNet + GSS+,5.468000,1,0,2020
+49,S083,BL,ME,3.833333,1,0,2018
+50,S083,BL,SG,1.546667,1,0,2018
+51,S083,BL,ME + SG,8.113333,1,0,2018
+52,S193,No GF or ACF,GF only,-0.156000,1,0,2019
+53,S193,No GF or ACF,GF + ACF,0.252000,1,0,2019
