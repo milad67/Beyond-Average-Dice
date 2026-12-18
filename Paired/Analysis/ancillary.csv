@@ -1,0 +1,53 @@
+id,table,page,BraTS,scope,configuration,WT,TC,ET,scalar,unit
+S009,Fig. 5,6,2020,full,ResUNet50,,,,84.05,"Dice (IoU) as labelled, scaled by 100"
+S009,Fig. 5,6,2020,no FLAIR,ResUNet50,,,,73.16,"Dice (IoU) as labelled, scaled by 100"
+S009,Fig. 5,6,2020,no T1,ResUNet50,,,,82.77,"Dice (IoU) as labelled, scaled by 100"
+S009,Fig. 5,6,2020,no T1ce,ResUNet50,,,,82.45,"Dice (IoU) as labelled, scaled by 100"
+S009,Fig. 5,6,2020,no T2,ResUNet50,,,,81.88,"Dice (IoU) as labelled, scaled by 100"
+S021,III,5,2019,aggregate,U-Net Baseline No dropout,,,,94.6300,Dice points
+S021,III,5,2020,aggregate,U-Net Baseline No dropout,,,,95.0700,Dice points
+S021,III,5,2019,aggregate,MC Dropout Only No Modality Dropout,,,,91.4700,Dice points
+S021,III,5,2020,aggregate,MC Dropout Only No Modality Dropout,,,,94.0400,Dice points
+S021,III,5,2019,aggregate,Modality Dropout Only No MC Dropout,,,,94.9300,Dice points
+S021,III,5,2020,aggregate,Modality Dropout Only No MC Dropout,,,,94.9900,Dice points
+S021,III,5,2019,aggregate,DropBlock Spatial Dropout,,,,95.3400,Dice points
+S021,III,5,2020,aggregate,DropBlock Spatial Dropout,,,,90.7700,Dice points
+S021,III,5,2019,aggregate,Ours MC + Modality Dropout,,,,96.2300,Dice points
+S021,III,5,2020,aggregate,Ours MC + Modality Dropout,,,,95.0800,Dice points
+S033,2,6,2020,aggregate,Direct fine-tuning,85.1,76.2,60.4,,Dice points
+S033,2,6,2020,aggregate,with MSP,86.8,78.2,64.8,,Dice points
+S033,2,6,2020,aggregate,with SP (w/o PG),86.2,77.3,62.6,,Dice points
+S033,2,6,2020,aggregate,with SP,87.1,79.7,68.2,,Dice points
+S033,2,6,2020,aggregate,Ours,88.4,81.4,70.1,,Dice points
+S159,7,9,BraTS-SSA,AVG15 cumulative,Source model,61.37,40.02,33.47,,Dice points
+S159,7,9,BraTS-SSA,AVG15 cumulative,+ CMIR,70.98,42.10,36.54,,Dice points
+S159,7,9,BraTS-SSA,AVG15 cumulative,+ OSSA,74.53,47.16,38.74,,Dice points
+S159,7,9,BraTS-SSA,AVG15 cumulative,+ HREF,79.52,51.37,40.24,,Dice points
+S159,7,9,BraTS-PED,AVG15 cumulative,Source model,47.85,20.73,23.83,,Dice points
+S159,7,9,BraTS-PED,AVG15 cumulative,+ CMIR,55.06,20.07,27.69,,Dice points
+S159,7,9,BraTS-PED,AVG15 cumulative,+ OSSA,61.55,25.91,23.58,,Dice points
+S159,7,9,BraTS-PED,AVG15 cumulative,+ HREF,65.37,30.02,25.93,,Dice points
+S159,7,9,BraTS-Mets,AVG15 cumulative,Source model,33.92,20.40,17.64,,Dice points
+S159,7,9,BraTS-Mets,AVG15 cumulative,+ CMIR,41.10,25.53,21.38,,Dice points
+S159,7,9,BraTS-Mets,AVG15 cumulative,+ OSSA,44.58,28.10,22.09,,Dice points
+S159,7,9,BraTS-Mets,AVG15 cumulative,+ HREF,48.26,31.79,25.48,,Dice points
+S161,10,8,2020,controlled component summary,Baseline,86.98,78.23,61.47,,Dice points
+S161,10,8,2020,controlled component summary,GSS,87.60,79.14,65.01,,Dice points
+S161,10,8,2020,controlled component summary,+GLS,87.55,79.35,65.20,,Dice points
+S161,10,8,2020,controlled component summary,+UASG,87.61,79.23,65.16,,Dice points
+S161,10,8,2020,controlled component summary,+GLS&UASG(GSS+),87.64,79.37,65.49,,Dice points
+S144,4,8,2018,aggregate,U-Net,86.94,79.19,63.19,,Dice points
+S144,4,8,2018,aggregate,U-Net + prompt,87.97,79.87,63.74,,Dice points
+S144,4,8,2018,aggregate,U-Net + prompt + M2O,88.54,80.19,64.10,,Dice points
+S144,4,8,2018,aggregate,SAM + prompt + M2O,89.35,82.34,68.51,,Dice points
+S122,3,7,2020,full,Random dropout (p = 0.3),,,,69.63,mean Dice points
+S122,3,7,2020,FLAIR and T1ce,Random dropout (p = 0.3),,,,69.40,mean Dice points
+S122,3,7,2020,only T1ce,Random dropout (p = 0.3),,,,46.41,mean Dice points
+S122,3,7,2020,no FLAIR,Random dropout (p = 0.3),,,,67.25,mean Dice points
+S122,3,7,2020,full,Full inputs only (p = 0.0),,,,63.50,mean Dice points
+S122,3,7,2020,FLAIR and T1ce,Full inputs only (p = 0.0),,,,54.64,mean Dice points
+S122,3,7,2020,only T1ce,Full inputs only (p = 0.0),,,,9.87,mean Dice points
+S122,3,7,2020,no FLAIR,Full inputs only (p = 0.0),,,,20.76,mean Dice points
+S122,4,7,2020,validation,Baseline,80.700,75.700,77.600,,Dice points
+S122,4,7,2020,validation,SCM only,80.900,74.800,80.000,,Dice points
+S122,4,7,2020,validation,CMFF only,80.800,74.800,80.800,,Dice points

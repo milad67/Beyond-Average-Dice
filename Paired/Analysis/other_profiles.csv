@@ -1,0 +1,76 @@
+source,BraTS,table,configuration,FLAIR,T1,T1ce,T2,WT,TC,ET,url
+S161,2018,12,mmFormer + GSS,0,0,0,1,85.88,66.98,38.86,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,0,0,1,0,77.18,81.15,75.75,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,0,1,0,0,77.27,64.36,35.53,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,0,0,0,87.01,64.60,36.21,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,0,0,1,1,86.88,83.26,75.47,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,0,1,1,0,80.77,82.87,76.65,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,1,0,0,88.86,70.81,40.41,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,0,1,0,1,86.64,69.85,42.75,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,0,0,1,89.54,69.82,41.82,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,0,1,0,89.35,82.90,76.61,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,1,1,0,89.33,83.26,75.91,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,1,0,1,89.69,71.20,41.93,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,0,1,1,90.12,82.96,76.39,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,0,1,1,1,87.20,83.29,75.07,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,mmFormer + GSS,1,1,1,1,89.94,83.04,76.41,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,0,0,0,1,86.40,69.43,45.76,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,0,0,1,0,78.47,82.32,77.10,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,0,1,0,0,78.79,67.47,42.37,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,0,0,0,87.65,68.60,42.88,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,0,0,1,1,87.94,84.35,79.39,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,0,1,1,0,81.90,83.71,77.90,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,1,0,0,89.56,73.81,47.34,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,0,1,0,1,87.48,73.24,48.98,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,0,0,1,89.93,73.38,48.59,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,0,1,0,90.90,83.71,77.84,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,1,1,0,90.25,84.73,78.42,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,1,0,1,90.23,75.37,50.17,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,0,1,1,90.73,84.42,78.69,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,0,1,1,1,88.04,84.56,78.51,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2018,12,RFNet + GSS,1,1,1,1,90.74,84.61,78.33,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,0,0,0,1,86.55,70.88,49.20,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,0,0,1,0,79.10,83.68,79.61,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,0,1,0,0,78.97,66.88,41.40,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,0,0,0,87.95,71.10,42.61,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,0,0,1,1,88.11,85.56,80.79,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,0,1,1,0,82.27,85.18,82.44,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,1,0,0,89.65,75.09,46.60,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,0,1,0,1,87.93,73.59,50.84,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,0,0,1,89.97,74.30,51.57,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,0,1,0,89.38,85.49,81.48,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,1,1,0,90.03,86.07,81.58,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,1,0,1,90.40,75.99,50.73,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,0,1,1,90.51,85.47,80.85,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,0,1,1,1,88.38,85.64,81.76,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,mmFormer + GSS,1,1,1,1,90.72,85.71,81.59,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,0,0,0,1,87.62,72.26,51.28,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,0,0,1,0,80.14,83.38,78.62,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,0,1,0,0,79.79,66.39,39.74,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,0,0,0,88.07,72.45,42.29,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,0,0,1,1,88.70,84.55,80.49,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,0,1,1,0,83.09,83.18,80.82,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,1,0,0,90.10,73.72,49.50,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,0,1,0,1,88.72,73.43,53.05,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,0,0,1,90.38,75.66,54.36,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,0,1,0,90.64,85.96,80.99,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,1,1,0,91.08,85.75,82.27,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,1,0,1,91.05,75.69,53.87,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,0,1,1,91.33,86.04,81.14,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,0,1,1,1,89.01,84.34,81.24,https://doi.org/10.1016/j.patcog.2026.115298
+S161,2020,13,RFNet + GSS,1,1,1,1,91.60,85.75,83.00,https://doi.org/10.1016/j.patcog.2026.115298
+S033,2020,1,Low-rank and synergy prompts,0,0,0,1,88.1,74.8,58.2,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,0,0,1,0,81.2,84.9,82.8,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,0,1,0,0,81.9,69.1,50.1,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,0,0,0,87.8,75.1,53.4,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,0,0,1,1,90.1,86.1,82.1,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,0,1,1,0,83.1,85.8,84.1,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,1,0,0,90.8,77.2,52.2,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,0,1,0,1,88.7,76.8,54.3,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,0,0,1,90.5,77.1,61.0,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,0,1,0,90.5,88.1,82.8,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,1,1,0,91.1,86.5,83.4,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,1,0,1,91.2,78.1,60.1,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,0,1,1,91.4,87.8,82.1,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,0,1,1,1,89.1,86.1,83.1,https://doi.org/10.1016/j.eswa.2025.129102
+S033,2020,1,Low-rank and synergy prompts,1,1,1,1,91.2,86.9,81.8,https://doi.org/10.1016/j.eswa.2025.129102

@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-18T09:47:40.592777+00:00",
+  "request": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42388667%2C38462288%2C37862279&retstart=0",
+  "sha256": "10f24828a3f5700bf5997b7f789b5003693f546d3f3db7b1492fa982d361d40a"
+}

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-18T09:46:21.424584+00:00",
+  "request": "https://api.openalex.org/works?filter=from_publication_date%3A2018-01-01%2Cto_publication_date%3A2026-12-18%2Ctitle.search%3A%28mmFormer+OR+M2FTrans+OR+M2SegMamba+OR+RFNet%29+AND+%28MRI+OR+brain+OR+segmentation+OR+glioma%29&per_page=200&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Copen_access%2Cprimary_location&cursor=%2A",
+  "total": 6,
+  "returned": 6,
+  "sha256": "85efc071bb6e4a758263381478d66db6fb9919f94c8abd334362a91052f8d7fc"
+}

@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-18T09:47:39.421164+00:00",
+  "request": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term=%28%22brain+tumor%22%5Btiab%5D+OR+%22brain+tumour%22%5Btiab%5D+OR+glioma%2A%5Btiab%5D+OR+BraTS%5Btiab%5D+OR+glioblastoma%2A%5Btiab%5D%29+AND+segment%2A%5Btiab%5D+AND+%28mmFormer%5Btiab%5D+OR+RFNet%5Btiab%5D+OR+M2FTrans%5Btiab%5D+OR+%22M%C2%B2FTrans%22%5Btiab%5D+OR+M2SegMamba%5Btiab%5D+OR+HeMIS%5Btiab%5D+OR+%22M3AE%22%5Btiab%5D+OR+%22modality-incomplete%22%5Btiab%5D+OR+%22missing+multimodal%22%5Btiab%5D+OR+%22missing+multi-modal%22%5Btiab%5D%29+AND+%28%222018%2F01%2F01%22%5Bdp%5D+%3A+%222026%2F12%2F18%22%5Bdp%5D%29&retmax=9999",
+  "sha256": "19e98fd2ac42b6c109835f8d2af7d1e6966b46891134dc8ba2c9d0f0f62c3a1c"
+}

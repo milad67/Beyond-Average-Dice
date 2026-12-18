@@ -1,0 +1,106 @@
+[
+ {
+  "id": "W1",
+  "query": "\"mmFormer\" \"RFNet\" \"plug\" brain tumor missing modalities ablation \"BraTS\" 2026 enhanced results"
+ },
+ {
+  "id": "W2",
+  "query": "\"M2FTrans\" \"RFNet\" \"mmFormer\" missing modalities brain tumor 2026 plug-and-play baseline \"ours\" modality missing improvement"
+ },
+ {
+  "id": "W3",
+  "query": "BraTS segmentation incomplete modalities \"+ Ours\" mmFormer RFNet 2025 2026 supplemental results github arxiv tables 15 combinations"
+ },
+ {
+  "id": "W4",
+  "query": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer"
+ },
+ {
+  "id": "W5",
+  "query": "\"GSS+\" \"Standardized and reliable\" brain segmentation PDF modality 15 RFNet arxiv tables"
+ },
+ {
+  "id": "W6",
+  "query": "\"MedMAP\" segmentation brain tumor RFNet mmFormer plugin improvement brain tumor arxiv tables"
+ },
+ {
+  "id": "W7",
+  "query": "\"mmFormer\" \"RFNet\" \"plug-and-play\" missing modality segmentation 15 combinations MICCAI 2025 2026 distillation baseline table gain methods +"
+ },
+ {
+  "id": "W8",
+  "query": "\"RFNet\" \"mmFormer\" + our method improving baseline incomplete modality segmentation method 15 combinations plugins \"Table\" across missing MRI 2026"
+ },
+ {
+  "id": "W9",
+  "query": "\"CMR-PCL\" \"RFNet\" brain 10.1038 65210-3 scientific reports Xu"
+ },
+ {
+  "id": "W10",
+  "query": "\"mmFormer\" \"RFNet\" training \"backbones\" 15 incomplete multimodal tumor segmentation \"RFNet+\" methods improvement 2026 MRI strategy plug and play comparison baseline CMR-PCL"
+ },
+ {
+  "id": "W11",
+  "query": "\"mmFormer\" \"RFNet\" brain \"plug-and-play\" missing MRI progression beyond GSS MGML PNDC improvement different backbones arxiv \"Table\" distillation"
+ },
+ {
+  "id": "W12",
+  "query": "site:arxiv.org \"mmFormer\" \"RFNet\" \"baseline\" \"15\" brain segmentation methods \"plug\" improving modality imbalance 2026"
+ },
+ {
+  "id": "W13",
+  "query": "\"RFNet\" \"mmFormer\" \"GSS+\" Standardized reliable Pattern Recognition \"CMR\" 115298 brain paper missing modalities pdf 2026"
+ },
+ {
+  "id": "W14",
+  "query": "\"Segmentation\" incomplete modality Brain tumor \"mmFormer\" \"RFNet\" \"ours\" improving baselines experimental results \"15\" \"backbone\" 2026 site:link.springer.com"
+ },
+ {
+  "id": "W15",
+  "query": "\"NeuroMesh\" \"30\" \"BraTS\" false modalities test FLAIR ablation site:biorxiv.org full PDF"
+ },
+ {
+  "id": "W16",
+  "query": "brain tumor segmentation \"RFNet\" augmentation \"mmFormer\" baselines network \"combinations\" GSS modality 2025 2026 RMM pixel contrastive learning + performance general method"
+ },
+ {
+  "id": "W17",
+  "query": "\"GSS+\" \"115298\" segmentation modalities Qiu 2026 10.1016/j.patcog.2026.115298"
+ },
+ {
+  "id": "W18",
+  "query": "\"CMR-PCL\" \"RFNet\" \"Cross modal reliable pixel contrastive learning\" DOI 10.1038/s41598-026-65210-3"
+ },
+ {
+  "id": "W19",
+  "query": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng"
+ },
+ {
+  "id": "W20",
+  "query": "\"DEALING WITH ALL-STAGE MISSING MODALITY\" segmentation openreview brain tumor pdf"
+ },
+ {
+  "id": "W21",
+  "query": "\"NeuroMesh\" \"BraTS\" 746542 bottleneck whole cases pdf preprint"
+ },
+ {
+  "id": "W22",
+  "query": "\"Tackling missing modalities\" \"memory-efficient\" 130976  \"brain\" pdf github"
+ },
+ {
+  "id": "W23",
+  "query": "\"Low-rank and synergy prompts\" brain tumor mmFormer segmentation networks 129102 pdf prompts"
+ },
+ {
+  "id": "W24",
+  "query": "\"Multi-modal continual test-time adaptation\" brain missing OOD 105023 pdf"
+ },
+ {
+  "id": "W25",
+  "query": "\"SGAFNet\" BraTS robust segmentation ablation backbone 15 pdf \"2026\""
+ },
+ {
+  "id": "W26",
+  "query": "\"FMC-Net\" \"ajet.9078\" brain tumor segmentation"
+ }
+]

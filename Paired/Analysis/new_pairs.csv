@@ -1,0 +1,30 @@
+source,BraTS,reference,variant,intervention,table,stratum,preferred
+S027,2021,no dropout,sequence dropout,sequence dropout,1,extension,1
+S060,2018,PMKL,PMKL with alignment,teacher alignment,III,extension,1
+S070,2018,Baseline,CMFM,CMFM,2,extension,0
+S070,2018,Baseline,CMFM + MSFM,CMFM + MSFM,2,extension,0
+S070,2018,Baseline,MTL,CMFM + MSFM + SC-LFLM,2,extension,1
+S070,2018,STL,DTL reconstruction,DTL reconstruction,4,extension,0
+S070,2018,STL,DTL generation,DTL generation,4,extension,0
+S070,2018,STL,MTL,MTL,4,extension,1
+S104,2018,mmFormer,mmFormer + CMR-PCL,CMR-PCL,3,extension,1
+S104,2018,RFNet,RFNet + CMR-PCL,CMR-PCL,3,extension,1
+S104,2020,mmFormer,mmFormer + CMR-PCL,CMR-PCL,4,extension,1
+S104,2020,RFNet,RFNet + CMR-PCL,CMR-PCL,4,extension,1
+S105,2018,FeG baseline,FeG,FeG,1,extension,0
+S105,2018,FeG baseline,FeG + CC,FeG + CC,1,extension,1
+S122,2020,Vanilla 3D U-Net,FMC-Net,matched architecture change,1,extension,1
+S122,2020,HeMIS-style U-Net,FMC-Net,matched architecture change,1,extension,1
+S144,2018,MC-Prompt U-Net,MC-Prompt SAM,backbone and training,1,extension,1
+S144,2023,MC-Prompt U-Net,MC-Prompt SAM,backbone and training,2,extension,1
+S161,2018,mmFormer control,mmFormer + GSS+,GSS+,12,extension,1
+S161,2018,RFNet control,RFNet + GSS+,GSS+,12,extension,1
+S161,2020,mmFormer control,mmFormer + GSS+,GSS+,13,extension,1
+S161,2020,RFNet control,RFNet + GSS+,GSS+,13,extension,1
+S187,2020,RFNet,RFNet + RMM,RMM,A5,mask sensitivity,1
+S187,2020,mmFormer,mmFormer + RMM,RMM,A5,mask sensitivity,1
+S187,2020,M2FTrans,M2FTrans + RMM,RMM,A5,mask sensitivity,1
+S187,2020,IMS2Trans,IMS2Trans + 3CM,3CM,A5,mask sensitivity,0
+S187,2020,IMS2Trans,IMS2Trans + RMM,RMM,A5,mask sensitivity,1
+S183,2018,WBVAE,gWBVAE,gWBVAE,2,preprint,0
+S183,2018,WBVAE,gWBVAE-H,gWBVAE-H,2,preprint,1

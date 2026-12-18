@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-18T09:46:20.886758+00:00",
+  "request": "https://api.openalex.org/works?filter=from_publication_date%3A2018-01-01%2Cto_publication_date%3A2026-12-18%2Ctitle.search%3A%28brain+OR+glioma+OR+BraTS+OR+glioblastoma%29+AND+%28tumor+OR+tumour+OR+glioma+OR+BraTS+OR+glioblastoma%29+AND+segmentation+AND+%28missing+OR+incomplete+OR+%22modality+agnostic%22+OR+%22modality+dropout%22%29&per_page=200&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Copen_access%2Cprimary_location&cursor=%2A",
+  "total": 171,
+  "returned": 171,
+  "sha256": "9fec9009fce11d61a259490ce62fc0a526d54728648d49922dd125e0b0251e9e"
+}

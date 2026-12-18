@@ -1,0 +1,440 @@
+[
+ {
+  "q": "\"mmFormer\" \"RFNet\" \"plug\" brain tumor missing modalities ablation \"BraTS\" 2026 enhanced results",
+  "k": "W1",
+  "title": "Bridging Annotation Gaps: Hierarchical Self-Support Learning for Brain Tumor Segmentation",
+  "url": "https://www.mdpi.com/2075-4418/16/11/1588"
+ },
+ {
+  "q": "\"mmFormer\" \"RFNet\" \"plug\" brain tumor missing modalities ablation \"BraTS\" 2026 enhanced results",
+  "k": "W1",
+  "title": "Bridging Annotation Gaps: Hierarchical Self-Support Learning for Brain Tumor Segmentation",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256090/"
+ },
+ {
+  "q": "\"mmFormer\" \"RFNet\" \"plug\" brain tumor missing modalities ablation \"BraTS\" 2026 enhanced results",
+  "k": "W1",
+  "title": "MGML: A plug-and-play meta-guided multi-modal learning framework for incomplete multimodal brain tumor segmentation",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0893608025014066"
+ },
+ {
+  "q": "\"M2FTrans\" \"RFNet\" \"mmFormer\" missing modalities brain tumor 2026 plug-and-play baseline \"ours\" modality missing improvement",
+  "k": "W2",
+  "title": "MFTrans: Modality-Masked Fusion Transformer for Incomplete Multi-Modality Brain Tumor Segmentation<inline-formula><tex-math notation=\"LaTeX\"/></inline-formula>",
+  "url": "https://openreview.net/pdf/5e692f7fef46f0584afdea6a5fa5cd74a2e22dc1.pdf"
+ },
+ {
+  "q": "\"M2FTrans\" \"RFNet\" \"mmFormer\" missing modalities brain tumor 2026 plug-and-play baseline \"ours\" modality missing improvement",
+  "k": "W2",
+  "title": "PF-CMNet: Progressive Frequency-Aware Cross-Modal Network with Missing-Modality Distillation for 3D Brain Tumor Segmentation",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13297487/"
+ },
+ {
+  "q": "\"M2FTrans\" \"RFNet\" \"mmFormer\" missing modalities brain tumor 2026 plug-and-play baseline \"ours\" modality missing improvement",
+  "k": "W2",
+  "title": "Mamba-based brain tumor segmentation of incomplete multi-modal MR images",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12883476/"
+ },
+ {
+  "q": "\"M2FTrans\" \"RFNet\" \"mmFormer\" missing modalities brain tumor 2026 plug-and-play baseline \"ours\" modality missing improvement",
+  "k": "W2",
+  "title": "Mamba-based brain tumor segmentation of incomplete multi-modal MR images",
+  "url": "https://qims.amegroups.org/article/view/148220/html"
+ },
+ {
+  "q": "\"M2FTrans\" \"RFNet\" \"mmFormer\" missing modalities brain tumor 2026 plug-and-play baseline \"ours\" modality missing improvement",
+  "k": "W2",
+  "title": "PF-CMNet: Progressive Frequency-Aware Cross-Modal Network with Missing-Modality Distillation for 3D Brain Tumor Segmentation",
+  "url": "https://www.mdpi.com/2076-3425/16/6/588"
+ },
+ {
+  "q": "BraTS segmentation incomplete modalities \"+ Ours\" mmFormer RFNet 2025 2026 supplemental results github arxiv tables 15 combinations",
+  "k": "W3",
+  "title": "**Table 9. Comparison with five SOTA methods on BraTS2018**",
+  "url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Zhang_Incomplete_Multi-modal_Brain_CVPR_2025_supplemental.pdf"
+ },
+ {
+  "q": "BraTS segmentation incomplete modalities \"+ Ours\" mmFormer RFNet 2025 2026 supplemental results github arxiv tables 15 combinations",
+  "k": "W3",
+  "title": "<table id=\"e1\">",
+  "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Song_Uni-Encoder_Meets_Multi-Encoders_CVPR_2026_supplemental.pdf"
+ },
+ {
+  "q": "BraTS segmentation incomplete modalities \"+ Ours\" mmFormer RFNet 2025 2026 supplemental results github arxiv tables 15 combinations",
+  "k": "W3",
+  "title": "Towards a Universal 3D Medical Multi-modality Generalization via Learning",
+  "url": "https://openaccess.thecvf.com/content/ICCV2025/supplemental/Tan_Towards_a_Universal_ICCV_2025_supplemental.pdf"
+ },
+ {
+  "q": "BraTS segmentation incomplete modalities \"+ Ours\" mmFormer RFNet 2025 2026 supplemental results github arxiv tables 15 combinations",
+  "k": "W3",
+  "title": "Hierarchical in-out fusion for incomplete multimodal brain tumor segmentation",
+  "url": "https://www.nature.com/articles/s41598-025-07466-9"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "HK-Fuse: Hilbert-Interleaved Kimi Delta Attention for Incomplete-Modality Brain Tumor Segmentation | MICCAI 2026 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026/0473-Paper5288.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "ReMiX-Seg: Latent Modality Completion Meets Expert Routing for Robust Glioma Segmentation | MICCAI 2026 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026/0878-Paper2915.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "Pre-Operative to Intra-Operative: A Brain Tumor Segmentation Generalization Study | MICCAI 2026 Satellite Events - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026-sat/BrainWorks_013.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "Missing Modality Imputation and Brain Metastasis Segmentation via Latent-Space Ensemble Synthesis and Size-Aware Focal Loss | MICCAI 2026 Satellite Events - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026-sat/BraTS_METS_028.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "Set-Inclusive Uncertainty Modeling for Robust Brain Tumor Segmentation | MICCAI 2026 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026/0949-Paper1877.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "Missing Modality-Aware Calibration for Trustworthy Brain Tumor Segmentation | MICCAI 2026 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026/0659-Paper1236.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "Missing as Masking: Arbitrary Cross-modal Feature Reconstruction for Incomplete Multimodal Brain Tumor Segmentation | MICCAI 2024 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2024/520-Paper0067.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "SAR-Net: Sample-Agnostic Retrieval Network for Robust Brain Tumor Segmentation with Missing Modalities | MICCAI 2026 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026/0920-Paper1730.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "This MICCAI paper is the Open Access versi",
+  "url": "https://papers.miccai.org/miccai-2024/paper/0067_paper.pdf"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "DC-Seg: Disentangled Contrastive Learning for Brain Tumor Segmentation with Missing Modalities | MICCAI 2025 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2025/0213-Paper0653.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "IM-Fuse: A Mamba-based Fusion Block for Brain Tumor Segmentation with Incomplete Modalities | MICCAI 2025 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2025/0437-Paper0747.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "Hypergraph Tversky-Aware Domain Incremental Learning for Brain Tumor Segmentation with Missing Modalities | MICCAI 2025 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2025/0430-Paper2774.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "Retrieval-Based Mixture-of-Experts for Patient-Specific Cancer Survival Prediction with Incomplete Multimodal Data | MICCAI 2026 - Open Access",
+  "url": "https://papers.miccai.org/miccai-2026/0893-Paper2015.html"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "This MICCAI paper is the Open Access versi",
+  "url": "https://papers.miccai.org/miccai-2025/paper/2774_paper.pdf"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "DC-Seg: Disentangled Contrastive Learning for Brain Tumor Segmentation with Missing Modalities",
+  "url": "https://papers.miccai.org/miccai-2025/paper/0653_paper.pdf"
+ },
+ {
+  "q": "site:papers.miccai.org 2026 incomplete missing modalities brain tumor segmentation backbone RFNet mmFormer",
+  "k": "W4",
+  "title": "FedAMM: Federated Learning with Arbitrary Missing Modalities 3",
+  "url": "https://papers.miccai.org/miccai-2025/paper/1764_paper.pdf"
+ },
+ {
+  "q": "\"GSS+\" \"Standardized and reliable\" brain segmentation PDF modality 15 RFNet arxiv tables",
+  "k": "W5",
+  "title": "GSS+: Standardized and reliable category aware group self-support learning for incomplete multi-modal brain tumor segmentation",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0031320326022612"
+ },
+ {
+  "q": "\"GSS+\" \"Standardized and reliable\" brain segmentation PDF modality 15 RFNet arxiv tables",
+  "k": "W5",
+  "title": "Reproducibility of retinal thickness measurements with retinal thickness analyser in healthy and glaucomatous subjects",
+  "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1034/j.1600-0420.80.s236.25.x"
+ },
+ {
+  "q": "\"MedMAP\" segmentation brain tumor RFNet mmFormer plugin improvement brain tumor arxiv tables",
+  "k": "W6",
+  "title": "MedMAP: Promoting Incomplete Multi-modal Brain Tumor Segmentation with Alignment",
+  "url": "https://arxiv.org/abs/2408.09465"
+ },
+ {
+  "q": "\"MedMAP\" segmentation brain tumor RFNet mmFormer plugin improvement brain tumor arxiv tables",
+  "k": "W6",
+  "title": "MedMAP: Promoting Incomplete Multi-Modal Brain Tumor Segmentation With Alignment | IEEE Journals & Magazine | IEEE Xplore",
+  "url": "https://ieeexplore.ieee.org/abstract/document/11130883"
+ },
+ {
+  "q": "\"MedMAP\" segmentation brain tumor RFNet mmFormer plugin improvement brain tumor arxiv tables",
+  "k": "W6",
+  "title": "MedMAP: Promoting Incomplete Multi-Modal Brain Tumor Segmentation With Alignment.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40833905/"
+ },
+ {
+  "q": "\"MedMAP\" segmentation brain tumor RFNet mmFormer plugin improvement brain tumor arxiv tables",
+  "k": "W6",
+  "title": "MedMAP: Promoting Incomplete Multi-Modal Brain Tumor Segmentation With Alignment | IEEE Journals & Magazine | IEEE Xplore",
+  "url": "https://ieeexplore.ieee.org/abstract/document/11130883/authors"
+ },
+ {
+  "q": "\"MedMAP\" segmentation brain tumor RFNet mmFormer plugin improvement brain tumor arxiv tables",
+  "k": "W6",
+  "title": "Published as a conference paper at ICLR 2026",
+  "url": "https://openreview.net/pdf?id=xsSJw6jJBL"
+ },
+ {
+  "q": "\"mmFormer\" \"RFNet\" \"plug-and-play\" missing modality segmentation 15 combinations MICCAI 2025 2026 distillation baseline table gain methods +",
+  "k": "W7",
+  "title": "PASSION: Towards Effective Incomplete Multi-Modal Medical Image Segmentation with Imbalanced Missing Rates",
+  "url": "https://openreview.net/pdf/1fff8d6d75dab2353dfb72a898f4c2e01b45267b.pdf"
+ },
+ {
+  "q": "\"mmFormer\" \"RFNet\" \"plug-and-play\" missing modality segmentation 15 combinations MICCAI 2025 2026 distillation baseline table gain methods +",
+  "k": "W7",
+  "title": "KMD: Koopman Multi-modality Decomposition for Generalized Brain Tumor Segmentation under Incomplete Modalities",
+  "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_KMD_Koopman_Multi-modality_Decomposition_for_Generalized_Brain_Tumor_Segmentation_under_CVPR_2025_paper.pdf"
+ },
+ {
+  "q": "\"RFNet\" \"mmFormer\" + our method improving baseline incomplete modality segmentation method 15 combinations plugins \"Table\" across missing MRI 2026",
+  "k": "W8",
+  "title": "Anatomy-Guided, Modality-Agnostic Segmentation of Neuroimaging Abnormalities",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.70329"
+ },
+ {
+  "q": "\"RFNet\" \"mmFormer\" + our method improving baseline incomplete modality segmentation method 15 combinations plugins \"Table\" across missing MRI 2026",
+  "k": "W8",
+  "title": "Anatomy‐Guided, Modality‐Agnostic Segmentation of Neuroimaging Abnormalities",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12441204/"
+ },
+ {
+  "q": "\"RFNet\" \"mmFormer\" + our method improving baseline incomplete modality segmentation method 15 combinations plugins \"Table\" across missing MRI 2026",
+  "k": "W8",
+  "title": "Anatomy-Guided, Modality-Agnostic Segmentation of Neuroimaging Abnormalities",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/hbm.70329?af=R"
+ },
+ {
+  "q": "\"RFNet\" \"mmFormer\" + our method improving baseline incomplete modality segmentation method 15 combinations plugins \"Table\" across missing MRI 2026",
+  "k": "W8",
+  "title": "MFTrans: Modality-Masked Fusion Transformer for Incomplete Multi-Modality Brain Tumor Segmentation<inline-formula><tex-math notation=\"LaTeX\"/></inline-formula>",
+  "url": "https://openreview.net/pdf?id=oPZrGjZ4ul"
+ },
+ {
+  "q": "\"RFNet\" \"mmFormer\" + our method improving baseline incomplete modality segmentation method 15 combinations plugins \"Table\" across missing MRI 2026",
+  "k": "W8",
+  "title": "Anatomy-Guided, Modality-Agnostic Segmentation of Neuroimaging Abnormalities",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/hbm.70329"
+ },
+ {
+  "q": "\"mmFormer\" \"RFNet\" training \"backbones\" 15 incomplete multimodal tumor segmentation \"RFNet+\" methods improvement 2026 MRI strategy plug and play comparison baseline CMR-PCL",
+  "k": "W10",
+  "title": "Anatomy-guided, modality-agnostic segmentation of neuroimaging abnormalities",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12060938/"
+ },
+ {
+  "q": "brain tumor segmentation \"RFNet\" augmentation \"mmFormer\" baselines network \"combinations\" GSS modality 2025 2026 RMM pixel contrastive learning + performance general method",
+  "k": "W16",
+  "title": "Incomplete Multi-modal Brain Tumor Segmentation via Learnable Sorting State Space Model",
+  "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Incomplete_Multi-modal_Brain_Tumor_Segmentation_via_Learnable_Sorting_State_Space_CVPR_2025_paper.pdf"
+ },
+ {
+  "q": "brain tumor segmentation \"RFNet\" augmentation \"mmFormer\" baselines network \"combinations\" GSS modality 2025 2026 RMM pixel contrastive learning + performance general method",
+  "k": "W16",
+  "title": "Scratch Each Other's Back: Incomplete Multi-Modal Brain Tumor Segmentation via Category Aware Group Self-Support Learning",
+  "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Qiu_Scratch_Each_Others_Back_Incomplete_Multi-Modal_Brain_Tumor_Segmentation_via_ICCV_2023_paper.pdf"
+ },
+ {
+  "q": "brain tumor segmentation \"RFNet\" augmentation \"mmFormer\" baselines network \"combinations\" GSS modality 2025 2026 RMM pixel contrastive learning + performance general method",
+  "k": "W16",
+  "title": "Bridging Annotation Gaps: Hierarchical Self-Support Learning for Brain Tumor Segmentation",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256090/pdf/"
+ },
+ {
+  "q": "brain tumor segmentation \"RFNet\" augmentation \"mmFormer\" baselines network \"combinations\" GSS modality 2025 2026 RMM pixel contrastive learning + performance general method",
+  "k": "W16",
+  "title": "Hierarchical in-out fusion for incomplete multimodal brain tumor segmentation",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219404/"
+ },
+ {
+  "q": "brain tumor segmentation \"RFNet\" augmentation \"mmFormer\" baselines network \"combinations\" GSS modality 2025 2026 RMM pixel contrastive learning + performance general method",
+  "k": "W16",
+  "title": "MODALITY-AGNOSTIC LEARNING FOR MEDICAL IMAGE SEGMENTATION USING MULTI-MODALITY SELF-DISTILLATION",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11673955/"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "Brain Tumor Segmentation for Multi-Modal MRI with Missing Information",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10501967/"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "MALCNet: modality-aware latent completion network for brain tumor segmentation with incomplete MRI modalities",
+  "url": "https://link.springer.com/article/10.1186/s12880-026-02726-0"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "Variational Autoencoders for Medical Image Segmentation: A Review",
+  "url": "https://www.mdpi.com/2313-433x/12/10/481"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "A review of deep learning for brain tumor analysis in MRI",
+  "url": "https://www.nature.com/articles/s41698-024-00789-2.pdf"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "MALCNet: modality-aware latent completion network for brain tumor segmentation with incomplete MRI modalities",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13791715/"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "Brain Tumor Segmentation on MRI with Missing Modalities",
+  "url": "https://arxiv.org/abs/1904.07290"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "A review of deep learning for brain tumor analysis in MRI",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11698745/pdf/"
+ },
+ {
+  "q": "\"brain\" \"segmentation\" modality dropout with and without dropout \"15\" MRI BraTS loss by sequence tumor sequences paired combination methods comparison networks Feng",
+  "k": "W19",
+  "title": "Deep learning based brain tumor segmentation: a survey",
+  "url": "https://link.springer.com/article/10.1007/s40747-022-00815-5"
+ },
+ {
+  "q": "\"DEALING WITH ALL-STAGE MISSING MODALITY\" segmentation openreview brain tumor pdf",
+  "k": "W20",
+  "title": "Dealing with All-stage Missing Modality: Towards A Universal Model with Robust Reconstruction and Personalization",
+  "url": "https://arxiv.org/abs/2406.01987"
+ },
+ {
+  "q": "\"DEALING WITH ALL-STAGE MISSING MODALITY\" segmentation openreview brain tumor pdf",
+  "k": "W20",
+  "title": "SimMLM: A Simple Framework for Multi-modal Learning with Missing Modality",
+  "url": "https://openreview.net/pdf/2aa0af9f2e4c4835d95feaf5e241f0a4b66041c9.pdf"
+ },
+ {
+  "q": "\"Tackling missing modalities\" \"memory-efficient\" 130976  \"brain\" pdf github",
+  "k": "W22",
+  "title": "Tackling missing modalities with memory-efficient modality-complementary prompt learning for robust brain tumor segmentation",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0957417425045919"
+ },
+ {
+  "q": "\"Tackling missing modalities\" \"memory-efficient\" 130976  \"brain\" pdf github",
+  "k": "W22",
+  "title": "Tackling missing modalities with memory-efficient modality-complementary prompt learning for robust brain tumor segmentation",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0957417425045919"
+ },
+ {
+  "q": "\"Low-rank and synergy prompts\" brain tumor mmFormer segmentation networks 129102 pdf prompts",
+  "k": "W23",
+  "title": "Low-rank and synergy prompts for efficient multimodal glioma segmentation with missing modalities",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0957417425027198"
+ },
+ {
+  "q": "\"Low-rank and synergy prompts\" brain tumor mmFormer segmentation networks 129102 pdf prompts",
+  "k": "W23",
+  "title": "Low-rank and synergy prompts for efficient multimodal glioma segmentation with missing modalities",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0957417425027198"
+ },
+ {
+  "q": "\"Multi-modal continual test-time adaptation\" brain missing OOD 105023 pdf",
+  "k": "W24",
+  "title": "Multi-modal continual test-time adaptation for brain tumor segmentation across OOD cohorts with missing modalities",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1566253526008985"
+ },
+ {
+  "q": "\"Multi-modal continual test-time adaptation\" brain missing OOD 105023 pdf",
+  "k": "W24",
+  "title": "Multi-Modal Continual Test-Time Adaptation for 3D Semantic Segmentation",
+  "url": "https://arxiv.org/abs/2303.10457"
+ },
+ {
+  "q": "\"Multi-modal continual test-time adaptation\" brain missing OOD 105023 pdf",
+  "k": "W24",
+  "title": "<table id=\"e1\">",
+  "url": "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Cao_Multi-Modal_Continual_Test-Time_ICCV_2023_supplemental.pdf"
+ },
+ {
+  "q": "\"Multi-modal continual test-time adaptation\" brain missing OOD 105023 pdf",
+  "k": "W24",
+  "title": "Multi-Modal Continual Test-Time Adaptation for 3D Semantic Segmentation",
+  "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Cao_Multi-Modal_Continual_Test-Time_Adaptation_for_3D_Semantic_Segmentation_ICCV_2023_paper.pdf"
+ },
+ {
+  "q": "\"Multi-modal continual test-time adaptation\" brain missing OOD 105023 pdf",
+  "k": "W24",
+  "title": "Under review as a conference paper at ICLR 2025",
+  "url": "https://openreview.net/pdf?id=UhKkWHkvfg"
+ },
+ {
+  "q": "\"SGAFNet\" BraTS robust segmentation ablation backbone 15 pdf \"2026\"",
+  "k": "W25",
+  "title": "SGAFNet: Robust brain tumor segmentation via learnable sequence-guided adaptive fusion in available MRI acquisitions",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0895611126000066"
+ },
+ {
+  "q": "\"SGAFNet\" BraTS robust segmentation ablation backbone 15 pdf \"2026\"",
+  "k": "W25",
+  "title": "SGAFNet: Robust brain tumor segmentation via learnable sequence-guided adaptive fusion in available MRI acquisitions",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0895611126000066"
+ },
+ {
+  "q": "\"SGAFNet\" BraTS robust segmentation ablation backbone 15 pdf \"2026\"",
+  "k": "W25",
+  "title": "SGAFNet: Robust brain tumor segmentation via learnable sequence-guided adaptive fusion in available MRI acquisitions.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41519032/"
+ },
+ {
+  "q": "\"SGAFNet\" BraTS robust segmentation ablation backbone 15 pdf \"2026\"",
+  "k": "W25",
+  "title": "Tao Tan | ScienceDirect",
+  "url": "https://www.sciencedirect.com/author/57191707849/tao-tan"
+ },
+ {
+  "q": "\"SGAFNet\" BraTS robust segmentation ablation backbone 15 pdf \"2026\"",
+  "k": "W25",
+  "title": "Leveraging its ability to capture local and global context, the model improved the understanding of spatial relationships in image data.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13521898/pdf/"
+ },
+ {
+  "q": "\"FMC-Net\" \"ajet.9078\" brain tumor segmentation",
+  "k": "W26",
+  "title": "FMC-Net: A Frequency-Domain Completion Network for Brain Tumor Segmentation from Incomplete MRI",
+  "url": "https://academics.erytis.com/index.php/AJET/article/view/882"
+ }
+]

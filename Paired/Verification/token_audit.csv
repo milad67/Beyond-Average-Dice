@@ -1,0 +1,53 @@
+source,edition,arm,page,ET_values_on_best_page
+corr,2018,WoCM,11,15
+corr,2018,WoCM + CM,11,15
+corr,2019,WoCM,12,15
+corr,2019,WoCM + CM,12,15
+few,2018,M2SegMamba,9,15
+few,2018,M2SegMamba + pretraining,9,15
+few,2020,M2SegMamba,9,15
+few,2020,M2SegMamba + pretraining,9,15
+gg,2018,RFNet + GSS,7,15
+gg,2018,RFNet control,7,15
+gg,2018,mmFormer + GSS,7,15
+gg,2018,mmFormer control,7,15
+gg,2020,RFNet + GSS,7,15
+gg,2020,RFNet control,7,15
+gg,2020,mmFormer + GSS,7,15
+gg,2020,mmFormer control,7,15
+mavp,2020,mmFormer,5,15
+mavp,2020,mmFormer + MAVP,5,15
+mg,2020,Base,14,15
+mg,2020,Base + MGML,16,15
+mg,2023,IM-Fuse,17,15
+mg,2023,IM-Fuse + MGML,17,15
+mg,2023,RFNet,17,15
+mg,2023,RFNet + MGML,17,15
+mg,2023,mmFormer,17,15
+mg,2023,mmFormer + MGML,17,15
+passion,2020,M2FTrans,8,15
+passion,2020,M2FTrans + PASSION,8,15
+passion,2020,RFNet,8,15
+passion,2020,RFNet + PASSION,8,15
+passion,2020,mmFormer,8,15
+passion,2020,mmFormer + PASSION,8,15
+pndc,2018,A2FSeg,8,15
+pndc,2018,A2FSeg + PNDC,8,15
+pndc,2018,RFNet,8,15
+pndc,2018,RFNet + PNDC,8,15
+pndc,2018,mmFormer,8,15
+pndc,2018,mmFormer + PNDC,8,15
+pndc,2020,A2FSeg,7,15
+pndc,2020,A2FSeg + PNDC,7,15
+pndc,2020,RFNet,7,15
+pndc,2020,RFNet + PNDC,7,15
+pndc,2020,mmFormer,7,15
+pndc,2020,mmFormer + PNDC,7,15
+pndc,2023,A2FSeg,8,15
+pndc,2023,A2FSeg + PNDC,8,15
+pndc,2023,RFNet,8,15
+pndc,2023,RFNet + PNDC,8,15
+pndc,2023,mmFormer,8,15
+pndc,2023,mmFormer + PNDC,8,15
+sfu,2020,GFF,7,15
+sfu,2020,SFusion,7,15

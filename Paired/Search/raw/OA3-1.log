@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-18T09:55:21.904657+00:00",
+  "request": "https://api.openalex.org/works?filter=from_publication_date%3A2018-01-01%2Cto_publication_date%3A2026-12-18%2Ctitle.search%3A%28brain+OR+glioma+OR+BraTS+OR+glioblastoma%29+AND+segmentation+AND+%28%22sequence+dropout%22+OR+%22missingness%22+OR+%22modality-incomplete%22+OR+%22partial+modalities%22+OR+%22modality-robust%22+OR+%22modality-independent%22+OR+%22arbitrary+modalities%22+OR+%22arbitrary+subset%22+OR+%22sequence+dropout%22+OR+%22incomplete+sequences%22+OR+%22absent+modalities%22+OR+%22self-support%22+OR+%22modality+imputation%22+OR+%22limited+modalities%22+OR+%22modality-agnostic%22+OR+%22varying+modalities%22%29&per_page=200&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Copen_access%2Cprimary_location&cursor=%2A",
+  "total": 130,
+  "returned": 130,
+  "sha256": "c8521168444fa42890a6ef28ee2c9677a564ebb9566f28c5d80e98f86186eea5"
+}

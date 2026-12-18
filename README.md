@@ -2,7 +2,13 @@
 
 Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation* by Milad Rostamian and Motahare Shekari.
 
-## Reproduce the results
+## Paired extension for version 9
+
+The [supplementary search and analysis](Paired/README.md) extend the 26 core comparisons to **48 comparisons from 16 reports**. ET Dice improved across all 15 input sets in 22 comparisons. In 9 of those 22, removing T1ce from the complete input cost more after the intervention. Excluding all members of repeated ET reference groups left 3 of 10. The full search record includes 63 unresolved records. The review is targeted.
+
+Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 55-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
+
+## Reproduce the core results
 
 Use Python 3.10 or later. No additional packages, network access or model files are required for the numerical analysis. Run in a fresh copy. The scripts overwrite the derived CSV files.
 
@@ -23,7 +29,7 @@ python3 check_results.py
 
 The 84 hits represented 81 DOI records. All records have a decision in update_screen.csv. The first 50 reports include two from the six searches. Reassessment of 18 records added 16 quantitative reports. U081 described expected results. U066 described its segmentation metrics as placeholders. Neither contributed scores.
 
-The full extraction covers **66 reports**. Of these, 45 provided **112 complete profiles**, or 1,680 sets and 5,040 regional scores. The main description uses 38 profiles from 30 reports. For ET, the mean T1ce contribution exceeded the full-input penalty in 36 of 38. Omitting Guided-learning, which used specialized models for different inputs, gives 36 of 37. The primary paired analysis retains 26 comparisons from eight reports.
+The core extraction covers **66 reports**. Of these, 45 provided **112 complete profiles**, or 1,680 sets and 5,040 regional scores. The main description uses 38 profiles from 30 reports. For ET, the mean T1ce contribution exceeded the full-input penalty in 36 of 38. Omitting Guided-learning, which used specialized models for different inputs, gives 36 of 37. The primary paired analysis retains 26 comparisons from eight reports.
 
 ## File guide
 
