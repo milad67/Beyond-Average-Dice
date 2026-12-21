@@ -2,9 +2,11 @@
 
 Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation* by Milad Rostamian and Motahare Shekari.
 
-## Paired evidence for version 10
+## Paired evidence for version 10.1
 
-The [paired analysis](Paired/README.md) adds 28 comparisons from 11 reports to 26 core comparisons. Across 19 reports, 25 of 54 comparisons improved enhancing-tumor Dice on all 15 input sets. Withholding contrast-enhanced T1 produced a larger full-input penalty in 10 of these 25. Excluding repeated baseline profiles left 3 of 11. Four of the 219 supplementary search records remain unresolved. The 66-report core is fixed. See Paired/Verification/batch10.csv for the 46 final decisions and Paired/Analysis/regional10.csv for all regions.
+The [paired analysis](Paired/README.md) adds 28 comparisons from 11 reports to 26 core comparisons. Across 19 reports, 25 of 54 comparisons improved enhancing-tumor Dice on all 15 input sets. Withholding contrast-enhanced T1 produced a larger full-input penalty in 10 of these 25. Excluding repeated baseline profiles left 3 of 11. Four of the 219 supplementary search records remain unresolved. The 66-report core is fixed. The [retrieval log](Paired/Verification/batch10.csv) gives the 46 final decisions. [Regional results](Paired/Analysis/regional10.csv) cover all three tumor regions.
+
+The [source index](Paired/Verification/score_check.csv) links the nine profiles from the final retrieval to their original tables. The [mean checks](Paired/Verification/printed_means10.csv) show the rounding allowance for each regional mean. The checks did not change the extracted scores or results.
 
 Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 61-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
 
@@ -40,4 +42,4 @@ The core extraction covers **66 reports**. Of these, 45 provided **112 complete 
 - fulltext.py runs from analyse.py. It checks all 45 printed means from reports 56–66 against the cells. Twelve absolute differences exceeded 0.01 points. Six exceeded half the largest cell increment plus half the mean increment under rounding to nearest. See ft_mean_checks.csv. These checks are separate from the 144 checks in the primary paired analysis.
 - ft_factorial.csv gives conditional component gains in U028 and U041. ft_paired_contexts.csv and ft_paired_sensitivity.csv examine U031 separately. The hypothetical exchange of T1 and T1ce is a sensitivity test. Both scenarios retain the original mask codes in FLAIR, T1, T1ce, T2 order. The primary pair index excludes this architecture comparison.
 - ft_scenarios.csv applies each restriction to the 38 main profiles. The flagged-profile analysis removes U064 and U065. ft_impact.csv compares the earlier 27 profiles with the 11 additions. regional_stress_test.csv adds final paired variants on the three eligible editions to obtain 62 profiles.
-- The counts describe published configurations. A profile can combine scores from different fitted models. Shared controls and overlapping benchmark populations limit inference. The follow-up did not undergo duplicate independent extraction.
+- The counts describe published configurations. A profile can combine scores from different fitted models. Shared controls and overlapping benchmark populations limit inference.

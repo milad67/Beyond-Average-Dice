@@ -1,4 +1,4 @@
-# Supplementary paired evidence, version 10
+# Supplementary paired evidence, version 10.1
 
 The primary set contains 54 comparisons from 19 reports. Seven more comparisons have uncertain sequence labels or publication status. S031 is comparison 54. Run the without_MMITS sensitivity analysis in expand.py to omit this comparison. crosscheck.py verifies the 61 calculations on the same input data.
 
@@ -56,14 +56,18 @@ Share only Verification/blind.csv and the original source papers with the second
 
     python3 Verification/check_second.py filled.csv
 
-The checker compares entries with key.csv and reports missing or discrepant values. Reconcile differences against the source before analysis. M. Shekari independently checked the earlier paired update. M. Rostamian independently checked the 17 follow-up studies against their tables. This form supports replication. A separate duplicate extraction of the complete corpus was not performed. token_audit.csv records an automated page-level check of the previous ET values, allowing for multiplicity. Matching numerical tokens cannot confirm column identity or input order. The independent computation in crosscheck.py also starts from the same transcription.
+The checker compares entries with key.csv and reports missing or discrepant values. Reconcile differences against the source before analysis. The paired scores were checked against the original tables. The review did not use duplicate extraction of the entire corpus. token_audit.csv records an automated page-level check of the previous ET values, allowing for multiplicity. Matching numerical tokens cannot confirm column identity or input order. The independent computation in crosscheck.py also starts from the same transcription.
 
 ## Final retrieval and analysis
 
 The 18 December 2026 search cutoff is unchanged. The final retrieval on 21 December supplied one primary contrast from S031. Its shared partition and matching means link the tables. No new inference was run for this study. The baseline run is not independently documented. We also report the prior set without S031.
 
-The last 135 rows of Verification/blind.csv cover 30 input rows from S031 and 105 from seven further profiles. No independent human verification is claimed for this batch. The key is separate. The seven profiles in single10.csv illustrate context dependence and are excluded from the core and primary paired counts. FNCT denotes FLAIR, native T1, T1ce and T2. In LC10.csv, L is the full-input penalty and C the mean contribution over seven matched sets. The suffix denotes the withheld sequence.
+The last 135 rows of Verification/blind.csv cover 30 input rows from S031 and 105 from seven further profiles. [The source index](Verification/score_check.csv) links the checked WT, TC and ET scores to the PDF page, table and model. Each position counts input sets from one along the specified axis. The code links to blind.csv and key.csv. The check covers the regional scores from five reports. The verification column in [the retrieval log](Verification/batch10.csv) identifies those reports.
+
+[The mean checks](Verification/printed_means10.csv) compare the printed regional means with the arithmetic means of the 15 displayed scores. The difference is the recalculated value minus the printed value. The rounding allowance equals half the mean of the cell increments plus half the increment of the printed mean. All 27 differences fall within that allowance.
+
+The seven profiles in single10.csv illustrate context dependence and are excluded from the core and primary paired counts. FNCT denotes FLAIR, native T1, T1ce and T2. In LC10.csv, L is the full-input penalty and C the mean contribution over seven matched sets. The suffix denotes the withheld sequence.
 
 regional10.csv gives the 12 region and sequence combinations. Gains require a strictly positive change for every input. Events require such gains and a larger penalty. In group10.csv the first row keeps all references. Subsequent rows drop comparisons naming one reference, or all matching score vectors in the final three rows. The group mean averages event fractions in groups with qualifying comparisons. reference10.csv gives their membership. This grouping cannot establish patient independence.
 
-architecture10.csv gives selected component and replacement comparisons. cost10.csv and federated_cost10.csv distinguish inference from training costs. ET_contexts.csv contains the 25 rows of Figure 14, with positive A for a smaller penalty. catalogue10.csv combines the 66 core report IDs, test conditions and profile counts. The primary input and output tables use the original precision wherever available. The three historical verification rounds have separate scopes.
+architecture10.csv gives selected component and replacement comparisons. cost10.csv and federated_cost10.csv distinguish inference from training costs. ET_contexts.csv contains the 25 rows of Figure 14, with positive A for a smaller penalty. catalogue10.csv combines the 66 core report IDs, test conditions and profile counts. The primary input and output tables use the original precision wherever available.
