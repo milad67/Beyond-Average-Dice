@@ -1,4 +1,4 @@
-# Supplementary paired evidence, version 10.1
+# Supplementary paired evidence, version 10.3
 
 The primary set contains 54 comparisons from 19 reports. Seven more comparisons have uncertain sequence labels or publication status. S031 is comparison 54. Run the without_MMITS sensitivity analysis in expand.py to omit this comparison. crosscheck.py verifies the 61 calculations on the same input data.
 
@@ -45,22 +45,21 @@ A_sensitivity.csv and robustness.csv distinguish thresholds on both estimates fr
 
 ## Follow-up full texts
 
-Verification/batch91.csv lists 17 PDF fingerprints, pages and table locators. S077 appeared online on 11 December 2026. Analysis/source_rows_91.csv preserves printed input order for S083 and S193. The latter uses the Dice columns in the second block of Table II. The 315 regional values and 21 means enter the profile files above. Analysis/followup.py
-    python3 Analysis/regional10.py checks the mask mapping, transcriptions and mean bounds. It also reproduces the S083 factorial contrast from Table 2 and six matched incomplete-input contrasts for S074 from Table 3. Neither calculation adds a primary pair. factorial91.csv reports the difference between decoder gains with and without the mixture-of-experts encoder. partial_contexts91.csv reports the gain without T1ce minus the gain with it.
+Verification/batch91.csv lists 17 PDF fingerprints, pages and table locators. S077 appeared online on 11 December 2026. Analysis/source_rows_91.csv preserves printed input order for S083 and S193. The latter uses the Dice columns in the second block of Table II. The 315 regional values and 21 means enter the profile files above. The script Analysis/followup.py checks the mask mapping, transcriptions and mean bounds. It also reproduces the S083 factorial contrast from Table 2 and six matched incomplete-input contrasts for S074 from Table 3. Neither calculation adds a primary pair. factorial91.csv reports the difference between decoder gains with and without the mixture-of-experts encoder. partial_contexts91.csv reports the gain without T1ce minus the gain with it.
 
 Analysis/partial91.csv records selected outcomes for the other 15 reports in Table 10. A blank denotes an unavailable matched reference. For S134 both values are positive magnitudes of reported losses. For S215 the contrast removes T1ce within one configuration. The outcomes have different denominators. Do not pool these rows or count them as primary pairs.
 
-## Independent extraction
+## Checking a transcription
 
-Share only Verification/blind.csv and the original source papers with the second reader. Use a copy of the form. Preserve all identifiers and enter WT, TC and ET on the 0–100 scale. The rows cover 52 original paired arms, 58 additional profiles and seven illustrative grids and five other profiles, and the previous 97 ablation arms and 15 supplementary profiles. Leave unverifiable cells blank and document the reason separately. For S187 follow the printed header and record concerns separately. For S070 verify the common MTL endpoint against both tables.
+To repeat the source check, use the original reports and a copy of Verification/blind.csv. Preserve the identifiers and enter WT, TC and ET on the 0–100 scale. Leave unverifiable cells blank and document the reason. For S187, follow the printed header and record concerns separately. For S070, check the common MTL endpoint in both tables. Save the copy as filled.csv.
 
     python3 Verification/check_second.py filled.csv
 
-The checker compares entries with key.csv and reports missing or discrepant values. Reconcile differences against the source before analysis. The paired scores were checked against the original tables. The review did not use duplicate extraction of the entire corpus. token_audit.csv records an automated page-level check of the previous ET values, allowing for multiplicity. Matching numerical tokens cannot confirm column identity or input order. The independent computation in crosscheck.py also starts from the same transcription.
+The checker reports missing entries and differences from key.csv. Resolve discrepancies against the original tables. The page-level checks in token_audit.csv compare the occurrence counts of ET values. They do not establish column order. The script crosscheck.py recalculates the contrasts from the same transcription.
 
 ## Final retrieval and analysis
 
-The 18 December 2026 search cutoff is unchanged. The final retrieval on 21 December supplied one primary contrast from S031. Its shared partition and matching means link the tables. No new inference was run for this study. The baseline run is not independently documented. We also report the prior set without S031.
+The 18 December 2026 search cutoff is unchanged. The final retrieval on 21 December added one primary contrast from S031. A shared partition and matching means link the tables. Because the report does not specify whether the authors retrained the baseline, the sensitivity analysis also omits S031.
 
 The last 135 rows of Verification/blind.csv cover 30 input rows from S031 and 105 from seven further profiles. [The source index](Verification/score_check.csv) links the checked WT, TC and ET scores to the PDF page, table and model. Each position counts input sets from one along the specified axis. The code links to blind.csv and key.csv. The check covers the regional scores from five reports. The verification column in [the retrieval log](Verification/batch10.csv) identifies those reports.
 
@@ -70,4 +69,4 @@ The seven profiles in single10.csv illustrate context dependence and are exclude
 
 regional10.csv gives the 12 region and sequence combinations. Gains require a strictly positive change for every input. Events require such gains and a larger penalty. In group10.csv the first row keeps all references. Subsequent rows drop comparisons naming one reference, or all matching score vectors in the final three rows. The group mean averages event fractions in groups with qualifying comparisons. reference10.csv gives their membership. This grouping cannot establish patient independence.
 
-architecture10.csv gives selected component and replacement comparisons. cost10.csv and federated_cost10.csv distinguish inference from training costs. ET_contexts.csv contains the 25 rows of Figure 14, with positive A for a smaller penalty. catalogue10.csv combines the 66 core report IDs, test conditions and profile counts. The primary input and output tables use the original precision wherever available.
+architecture10.csv gives selected component and replacement comparisons. cost10.csv and federated_cost10.csv distinguish inference from training costs. ET_contexts.csv contains the 25 rows of Figure 15, with positive A for a smaller penalty. catalogue10.csv combines the 66 core report IDs, test conditions and profile counts. The primary input and output tables use the original precision wherever available.

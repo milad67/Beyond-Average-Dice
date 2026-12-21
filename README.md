@@ -2,13 +2,25 @@
 
 Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation* by Milad Rostamian and Motahare Shekari.
 
-## Paired evidence for version 10.1
+## Paired evidence for version 10.3
 
 The [paired analysis](Paired/README.md) adds 28 comparisons from 11 reports to 26 core comparisons. Across 19 reports, 25 of 54 comparisons improved enhancing-tumor Dice on all 15 input sets. Withholding contrast-enhanced T1 produced a larger full-input penalty in 10 of these 25. Excluding repeated baseline profiles left 3 of 11. Four of the 219 supplementary search records remain unresolved. The 66-report core is fixed. The [retrieval log](Paired/Verification/batch10.csv) gives the 46 final decisions. [Regional results](Paired/Analysis/regional10.csv) cover all three tumor regions.
 
 The [source index](Paired/Verification/score_check.csv) links the nine profiles from the final retrieval to their original tables. The [mean checks](Paired/Verification/printed_means10.csv) show the rounding allowance for each regional mean. The checks did not change the extracted scores or results.
 
 Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 61-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
+
+## Architecture diagrams
+
+[Diagram sources](Diagrams/architecture_sources.csv) links Figures 4, 5 and 8 to the original methods. To draw the vector diagrams, install ReportLab and Pillow in a Python 3.10+ environment and run the following command from the repository root. Use Arial or Liberation Sans for the original typography.
+
+~~~sh
+python3 Diagrams/architecture.py
+~~~
+
+The script writes PDF files to Diagrams/figures/ and SVG files to Diagrams/vector/. The public copy of Figure 8 uses sequence labels in place of the MRI panels. The journal supplement contains the display panels. No model inference is needed.
+
+MMITS (S031) changes several components relative to RFNet. The 15 input sets for both models enter comparison 54. MCU-Net (S150) reports sequential additions as means. Its three individual profiles illustrate sequence dependence in Figure 13. The primary paired analysis and all numerical results are unchanged.
 
 ## Reproduce the core results
 
@@ -31,7 +43,7 @@ python3 check_results.py
 
 The 84 hits represented 81 DOI records. All records have a decision in update_screen.csv. The first 50 reports include two from the six searches. Reassessment of 18 records added 16 quantitative reports. U081 described expected results. U066 described its segmentation metrics as placeholders. Neither contributed scores.
 
-The core extraction covers **66 reports**. Of these, 45 provided **112 complete profiles**, or 1,680 sets and 5,040 regional scores. The main description uses 38 profiles from 30 reports. For ET, the mean T1ce contribution exceeded the full-input penalty in 36 of 38. Omitting Guided-learning, which used specialized models for different inputs, gives 36 of 37. The primary paired analysis retains 26 comparisons from eight reports.
+The core extraction covers **66 reports**. Of these, 45 provided **112 complete profiles**, or 1,680 sets and 5,040 regional scores. The main description uses 38 profiles from 30 reports. For ET, the mean T1ce contribution exceeded the full-input penalty in 36 of 38. Omitting Guided-learning, which used specialized models for different inputs, gives 36 of 37. The 26 comparisons from eight core reports form the first part of the 54 comparisons from 19 reports.
 
 ## File guide
 
@@ -39,7 +51,7 @@ The core extraction covers **66 reports**. Of these, 45 provided **112 complete 
 - subsets.csv is the combined input for all 112 profiles. summary.csv, profiles.csv and matched_contexts.csv report the regional results. The 2019 ReHyDIL profile also appears in additional_inputs.csv. Each profile enters the combined input once.
 - IDs 51–54 use additional_inputs.csv and additional_ablations.csv. The field source_Dice retains the source endpoint when separate regions were unavailable. Fail-SafeAI scores were multiplied by 100. U025 has two conflicting reported drops. extension.py checks these files.
 - IDs 55–66 use the ft_ files. ft_decisions.csv also includes excluded record U066. ft_index.csv gives page, table and printed means. Join ft_grids.csv by profile. source_position follows the order of the input sets in the source. ft_partial.csv retains selected incomplete grids. The P2MC values come from SSRN 5958820. The associated journal DOI identifies the same work and was not used for extraction.
-- fulltext.py runs from analyse.py. It checks all 45 printed means from reports 56–66 against the cells. Twelve absolute differences exceeded 0.01 points. Six exceeded half the largest cell increment plus half the mean increment under rounding to nearest. See ft_mean_checks.csv. These checks are separate from the 144 checks in the primary paired analysis.
+- fulltext.py runs from analyse.py. It checks all 45 printed means from reports 56–66 against the cells. Twelve absolute differences exceeded 0.01 points. Six exceeded half the largest cell increment plus half the mean increment under rounding to nearest. See ft_mean_checks.csv. These checks are separate from the 144 checks in the core paired analysis.
 - ft_factorial.csv gives conditional component gains in U028 and U041. ft_paired_contexts.csv and ft_paired_sensitivity.csv examine U031 separately. The hypothetical exchange of T1 and T1ce is a sensitivity test. Both scenarios retain the original mask codes in FLAIR, T1, T1ce, T2 order. The primary pair index excludes this architecture comparison.
 - ft_scenarios.csv applies each restriction to the 38 main profiles. The flagged-profile analysis removes U064 and U065. ft_impact.csv compares the earlier 27 profiles with the 11 additions. regional_stress_test.csv adds final paired variants on the three eligible editions to obtain 62 profiles.
 - The counts describe published configurations. A profile can combine scores from different fitted models. Shared controls and overlapping benchmark populations limit inference.

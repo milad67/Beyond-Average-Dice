@@ -1,0 +1,14 @@
+figure,method,source_key,doi,location,scope
+4,TransBTS,tb,10.1007/978-3-030-87193-2_11,Architecture,Joint convolution before spatial attention
+"4, 5a",CKD-TransBTS,ckd,10.1109/tmi.2023.3250474,Architecture,Attention between paired sequence groups. Panel 5a illustrates the operation with two individual streams.
+"4, 5b, 8c",mmFormer,mm,10.1007/978-3-031-16443-9_11,Architecture,Intramodal and intermodal token processing. The attention diagrams show the generic operation.
+4,NestedFormer,nested,10.1007/978-3-031-16443-9_14,Architecture,Spatial and cross-modality attention
+4,M2FTrans,m2,10.1109/jbhi.2023.3326151,Architecture,Masked attention and channel fusion
+"4, 5e",FMC-Net,addS122,10.63313/ajet.9078,Figures 2–4 and Eqs. 1–11,Spectral completion followed by gated band fusion
+"4, 8a",MMITS,v031,10.1145/3706890.3706963,Figures 1–4 and Tables 1–2,"Separate encoders, modality masks and region-specific fusion. The reference comparison changes several components."
+"4, 5h, 8b",MCU-Net,v150,10.1016/j.bspc.2026.111750,"Figures 1–2, Eqs. 6–20 and Table 5","Shared encoder weights. Completion at levels 1, 3 and 5. Weighted fusion across sequences at each voxel. Table 5 gives means."
+5c,SFusion,sfu,10.1007/978-3-031-43895-0_15,Aggregation,Generic weighted feature sum
+5d,TMFormer,tm,10.1609/aaai.v38i7.28572,Token merging,Illustrative groups only
+5f,MoME,v080,10.1007/978-981-95-5631-1_1,Expert routing,Availability guides expert choice. Example paths are schematic.
+5g,SCAR-Net,v158,10.1016/j.eswa.2026.135136,Figure 1,Style-conditioned recalibration
+"5i, 8c",Mamba,mamba,10.48550/arxiv.2312.00752,Algorithm 2,"Single illustrative scan. Positions index tokens, not MRI sequences."
