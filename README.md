@@ -4,6 +4,10 @@ Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablat
 
 ## Review data and code, version 10.5
 
+[Zenodo archive and DOI](https://doi.org/10.5281/zenodo.25505441) · [GitHub revision archived in Zenodo](https://github.com/milad67/Beyond-Average-Dice/tree/d6bf3f9cd163bb84976a8622a40cfad08159aa7a)
+
+To cite the dataset, use Rostamian, M., & Shekari, M. (2026). *Beyond Average Dice — Data and code for a critical review of fusion ablations and sequence dependence in brain tumor segmentation* (Version 10.5) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25505441
+
 Start with [extraction.csv](extraction.csv) for R identifiers in the paper. Each row combines the comparison, source table, reference, variant and scores. R1 to R227 cover 223 distinct comparisons in the initial 50 reports. A comparison can have more than one metric. The report ID in Table 6 refers to a paper. The R identifier refers to a metric row. For example, R119 and R120 refer to different loss terms in Table 2 of report 34.
 
 | Question | Files |
