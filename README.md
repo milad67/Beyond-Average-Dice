@@ -2,7 +2,7 @@
 
 Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation* by Milad Rostamian and Motahare Shekari.
 
-## Paired evidence for version 10.3
+## Paired evidence for version 10.4
 
 The [paired analysis](Paired/README.md) adds 28 comparisons from 11 reports to 26 core comparisons. Across 19 reports, 25 of 54 comparisons improved enhancing-tumor Dice on all 15 input sets. Withholding contrast-enhanced T1 produced a larger full-input penalty in 10 of these 25. Excluding repeated baseline profiles left 3 of 11. Four of the 219 supplementary search records remain unresolved. The 66-report core is fixed. The [retrieval log](Paired/Verification/batch10.csv) gives the 46 final decisions. [Regional results](Paired/Analysis/regional10.csv) cover all three tumor regions.
 
@@ -10,15 +10,25 @@ The [source index](Paired/Verification/score_check.csv) links the nine profiles 
 
 Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 61-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
 
+## Audit the main results
+
+Run python3 check_review.py from this directory with Python 3.10 or later. It uses the standard library and the archived CSV files. The script reconstructs T1ce contrasts from individual scores.
+
+- The [report register](report_status.csv) lists 66 core reports and 11 additional reports in the primary paired analysis. It distinguishes the bibliographic record from the evidence copy. Publication format does not certify peer review. The numeric columns count entries in the 38-profile and 54-comparison analyses.
+- The [matching assessment](protocol_review.csv) covers 42 candidate operator comparisons from 16 reports. One comparison documented identical cases. None documented all assessed conditions. Unknown means the evidence did not establish a match.
+- T1ce contributed more to enhancing-tumor Dice on average across seven matched inputs than on removal from the full input in 36 of 38 profiles.
+- Among the 25 comparisons with gains on all 15 inputs, four increases in the T1ce penalty exceeded one point. Three had identical baseline profiles across reports and one shared a baseline within MESG-Net. Profile identity refers to the 15 displayed enhancing-tumor scores. It does not establish that weights or cases were shared.
+- Removing every comparison in a repeated group left 26 comparisons. Eleven gained on all input sets. Three of these, from two reports, had larger penalties (0.10 to 0.36 points). Keeping only the standard U-Net reference for FMC-Net in the full analysis left 53 comparisons, 24 gains on all sets and 10 increases among those gains.
+
 ## Architecture diagrams
 
-[Diagram sources](Diagrams/architecture_sources.csv) links Figures 4, 5 and 8 to the original methods. To draw the vector diagrams, install ReportLab and Pillow in a Python 3.10+ environment and run the following command from the repository root. Use Arial or Liberation Sans for the original typography.
+[Diagram sources](Diagrams/architecture_sources.csv) link Figures 4, 5 and 8 to the original methods. To draw the vector diagrams, install ReportLab and Pillow in a Python 3.10+ environment and run the following command from the repository root. Use Arial or Liberation Sans for the original typography.
 
 ~~~sh
 python3 Diagrams/architecture.py
 ~~~
 
-The script writes PDF files to Diagrams/figures/ and SVG files to Diagrams/vector/. The public copy of Figure 8 uses sequence labels in place of the MRI panels. The journal supplement contains the display panels. No model inference is needed.
+The script writes PDF files to Diagrams/figures/ and SVG files to Diagrams/vector/. The public copy of Figure 8 uses sequence labels in place of the MRI panels. The manuscript uses MRI from case B. No model inference is needed.
 
 MMITS (S031) changes several components relative to RFNet. The 15 input sets for both models enter comparison 54. MCU-Net (S150) reports sequential additions as means. Its three individual profiles illustrate sequence dependence in Figure 13. The primary paired analysis and all numerical results are unchanged.
 

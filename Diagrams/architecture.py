@@ -1,5 +1,5 @@
 """Draw Figures 4, 5 and 8 as vector PDF and SVG. See architecture_sources.csv.
-The numerical archive uses labeled channels, the journal supplement has case B.
+The numerical archive uses labeled channels, the manuscript shows case B.
 """
 from vector import *
 from reportlab.pdfbase.pdfmetrics import stringWidth

@@ -1,4 +1,4 @@
-# Supplementary paired evidence, version 10.3
+# Paired evidence, version 10.4
 
 The primary set contains 54 comparisons from 19 reports. Seven more comparisons have uncertain sequence labels or publication status. S031 is comparison 54. Run the without_MMITS sensitivity analysis in expand.py to omit this comparison. crosscheck.py verifies the 61 calculations on the same input data.
 
