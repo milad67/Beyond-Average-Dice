@@ -26,6 +26,7 @@ S083,2018,BL,SG,Semantic-guided decoder,2,extension,0
 S083,2018,BL,ME + SG,Both components,2,extension,1
 S193,2019,No GF or ACF,GF only,Graph-attention fusion,II,extension,0
 S193,2019,No GF or ACF,GF + ACF,Fusion and adversarial constraint,II,extension,1
+S031,2020,RFNet,MMITS,Joint architecture and loss changes,1 and 2,extension,1
 S187,2020,RFNet,RFNet + RMM,RMM,A5,mask sensitivity,1
 S187,2020,mmFormer,mmFormer + RMM,RMM,A5,mask sensitivity,1
 S187,2020,M2FTrans,M2FTrans + RMM,RMM,A5,mask sensitivity,1

@@ -1,0 +1,67 @@
+report_id,source,model,year,example_edition,stage,representation,interaction,missing_strategy,test_scope,contrast_count,profile_count,core_pairs,table_locator
+1,tb,TransBTS,2021,2019,Encoder,Joint feature map,Spatial self-attention,Unknown,"complete, five-fold",1,0,0,tb 3
+2,rf,RFNet,2021,2020,Decoder,Region-specific modality features,Region-aware fusion,Zero maps,15 subsets / all 15 sets in profile data,3,1,0,rf 2
+3,mm,mmFormer,2022,2018,Bottleneck,Sequence tokens,Intermodal transformer,Mask,15 subsets / all 15 sets in profile data,3,1,0,mm 3
+4,ckd,CKD-TransBTS,2023,2021,Encoder,Paired streams,Cross-attention,Unknown,complete,4,0,0,ckd II
+5,ma,M3AE,2023,2018,Pretraining and reconstruction,Image patches,Masked reconstruction,Learned inversion,"validation, 15 subsets / all 15 sets in profile data",5,1,0,ma 3
+6,sfu,SFusion,2023,2020,Fusion block,Available content codes,Correlation and weighting,Stream omission,15 subsets / all 15 sets in profile data,3,2,1,sfu 2 / sfu 3
+7,emrm,Meta-learning,2023,2018,Feature aggregation,Modality representations,Weighted aggregation,Unknown,15 subsets / reported average / all 15 sets in profile data,6,2,0,emrm 4 / emapp 16
+8,gg,GSS,2023,2018,Training,Category features,Group self-support,Unknown,15 subsets / all 15 sets in profile data,6,12,4,gg 7 / gg 8 / gg 6
+9,m2,M2FTrans,2024,2020,Bottleneck and skips,Modality and fusion tokens,Masked attention and channel interaction,Modality mask,15 subsets / all 15 sets in profile data,15,2,0,m2 IV / m2 V / m2 VI / m2 VII
+10,tm,TMFormer,2024,2020,Token aggregation,Ordered tokens,Token merging,Available tokens,15 subsets / all 15 sets in profile data,3,1,0,tm 3
+11,mfc,M3FeCon,2024,2018,Reconstruction,Feature tokens,Cross-modal reconstruction,Learned replacement,15 subsets / all 15 sets in profile data,3,1,0,mfc 2 / mfc 3
+12,mask,Masked predictor,2024,2018,Training,Masked inputs,Predicted autoencoding and divergence,Unknown,T2 only / all 15 sets in profile data,2,2,0,mask VI
+13,hio,In-out fusion,2025,2020,Hierarchical fusion,Multi-level features,In-out fusion,Unknown,15 subsets,2,0,0,hio 4
+14,ls,LS3M,2025,2020,State space,Sequence features,Learned sorting,Zero maps,15 subsets / all 15 sets in profile data,1,1,0,ls 3
+15,imf,IM-Fuse,2025,2023,Bottleneck or multiple scales,Interleaved features,State-space mixing,Zero maps,15 subsets / all 15 sets in profile data,2,1,0,imf 2
+16,kmd,KMD,2025,2018,Training,Modality components,Koopman decomposition,Unknown,15 subsets / 0.2/0.5/0.8 / 0.2/0.8/0.5 / 0.5/0.2/0.8 / 0.5/0.8/0.2 / 0.8/0.2/0.5 / 0.8/0.5/0.2,19,0,0,kmd 1 / kmd 2
+17,kd,MST-KDNet,2025,2024,Training,Student features,Distillation and style matching,Unknown,reported average / all 15 sets in profile data,3,1,0,kd 4
+18,nxt,Parallel fusion,2026,2018,Training,Parallel features,Information and divergence objectives,Unknown,source average / all 15 sets in profile data,3,2,0,nxt V
+19,dist,MMTSeg,2026,2018,Feature extraction,Multimodal features,Hybrid backbone and distillation,Unknown,source average,2,0,0,dist VIII
+20,un,UniME,2026,2023,Encoder,Joint and separate paths,Dual encoding,Unknown,15 subsets / all 15 sets in profile data,3,2,0,un 3 / un 6
+21,hk,HK-Fuse,2026,2023,Deep features and skips,Interleaved features,Delta attention and routing,Zero tokens,15 subsets / all 15 sets in profile data,2,1,0,hk 2
+22,rem,ReMiX-Seg,2026,2023,Latent space,Estimated features,Completion and expert routing,Latent completion,reported average / all 15 sets in profile data,6,2,0,rem 4
+23,sar,SAR-Net,2026,2018,Retrieval,Retrieved features,Voting,Retrieval,reported average / all 15 sets in profile data,1,1,0,sar 2
+24,am,AMGFormer,2026,2018,Transformer,Multi-granular features,Adaptive interaction,Unknown,ET only / all 15 sets in profile data,1,1,0,am Sec.3.3
+25,mem,PMTM,2026,2020,Latent state,Modality tokens,Token and state interaction,Mask,15 subsets / all 15 sets in profile data,4,3,0,mem 7
+26,cal,MMA-LTS,2026,2020,Output,Model confidence,Local temperature scaling,Unknown,source average,1,0,0,cal 3
+27,cma,CMAF-Net,2024,2020,Feature exchange,Cross-modal features,Cross-modal attention,Unknown,15 subsets / all 15 sets in profile data,2,2,0,cma 7
+28,ims,IMS2Trans,2024,unspecified,Feature exchange,Swin features,Addition versus concatenation,Unknown,source average,1,0,0,ims 7
+29,pndc,PNDC,2025,2020,Correction,Prediction regions,Negative contribution correction,Unknown,15 subsets / all 15 sets in profile data,9,18,9,pndc II / pndc III / pndc IV
+30,passion,PASSION,2024,2020,Training,Backbone representations,Imbalance intervention,Unknown,15 subsets / imbalanced training / all 15 sets in profile data,5,6,3,passion 3 / passion 2
+31,mavp,MAVP,2023,2020,Feature conditioning,Modal prompts,Prompt adaptation,Availability-aware prompts,15 subsets / all 15 sets in profile data,5,2,1,mavp 1 / mavp 7 / mavp 6
+32,few,M2SegMamba,2026,2018,Pretraining,State-space features,Pretraining versus supervision,Unknown,15 subsets / all 15 sets in profile data,2,4,2,few I / few II
+33,corr,Latent correlation,2021,2018,Latent space,Modality features,Correlation model,Unknown,15 subsets / all 15 sets in profile data,2,4,2,corr V / corr VI
+34,mmc,MMCFormer,2024,2018,Training,Compensated features,Loss deletion,Compensation,T2 only / all 15 sets in profile data,3,1,0,mmc 2
+35,mti,MTI,2024,2020,Feature exchange,Spatial and channel features,Multimodal transformer,Impute,complete / source aggregate / all 15 sets in profile data,8,3,0,mti I / mti II
+36,uml,UML,2023,2018,Training,Unimodal features,Unimodal learning and reconstruction,Unknown,three folds / FLAIR only / T1 only / T1ce only / T2 only,8,0,0,uml 3 / uml 4
+37,left,Adapter fusion,2026,2018,Feature fusion,Adapter features,Learned versus linear fusion,Unknown,source aggregate,4,0,0,left 14
+38,d3,D3Seg,2026,2023,Completion,Dependencies and latent features,Graph and diffusion,Feature revision,FLAIR T1 / all 15 sets in profile data,3,1,0,d3 IV
+39,f2,F2Net,2023,2020,Input and shared path,Individual and shared streams,Change in sequence set,Unknown,reported subset models,4,0,0,f2 V
+40,graph,M2GCNet,2024,2018,Graph processing,Channel and spatial nodes,Graph convolution,Unknown,complete,5,0,0,graph I
+41,conflict,Conflict mitigation,2024,2018,Feature exchange,Modal features,Conflict mitigation and spatial reinforcement,Unknown,complete,3,0,0,conflict 7
+42,proto,Prototype model,2025,2018,Refinement,Prototypes and features,Feature refinement,Unknown,validation,2,0,0,proto V
+43,funet,FUNet,2026,2023 PED,Fusion block,Frequency and channel features,Fusion substitution,Unknown,pediatric,2,0,0,funet 6
+44,fiham,Progressive fusion,2026,unspecified,Hierarchical fusion,Low-level and progressive features,Sequential modules,Unknown,source aggregate,3,0,0,fiham III
+45,nested,NestedFormer,2022,MeniSeg,Deep features and skips,Spatial tokens and skip maps,Cross-attention and gating,Unknown,tumor and edema,2,0,0,nested 3
+46,pd,PDFormer,2026,2018,Feature conditioning,Modality prompts,Prompt interaction,Activator generation,source aggregate / all 15 sets in profile data,4,2,0,pd 6
+47,mg,MGML,2026,2020,Training and fusion,Modality predictions,Adaptive fusion and consistency regularization,Unknown,source aggregate / 15 subsets / all 15 sets in profile data,9,10,4,mg 2 / mg 1 / mg 4
+48,ccsd,CCSD,2026,2018,Training,"Shared, specific or fused features",Compositional self-distillation,Zero input,source aggregate / both losses / 7 nonempty sets excluding T2 / all 15 sets in profile data,9,1,0,ccsd 3 / ccsd 4 / ccsd 5 / ccsd 6
+49,malc,MALCNet,2026,2019,Latent feature space,Observed and missing tokens,Source-specific attention and selective replacement,Learned latent completion,published aggregate / all 15 sets in profile data,24,2,0,malc 5 / malc 6 / malc 7
+50,adapt,Feature mapper,2026,2021,Feature mapping and inference,SegResNet features,"Mapping, uncertainty aggregation and adaptation",Mapper,validation without T1ce,4,0,0,adapt 5
+51,cmam,CMA-mmFormer,2026,2018,Conditioning,Sequence reliability,Reliability gate,Missingness encoder and gate,Selected input sets,,0,0,"3,5"
+52,fed,FedAMM,2025,2020,Federated training,Client updates,Federated aggregation,Incomplete local inputs,15 aggregate scores per arm,,0,0,"2,3"
+53,failsafe,Fail-SafeAI,2026,2020,Prediction,Evidential outputs,Evidential prediction,Two-channel experiment,Two singletons and one pair,,0,0,2
+54,rehy,ReHyDIL,2025,2019,Training,Hypergraph features,Layer selection,Incomplete inputs,15 regional sets,,1,0,"1,2"
+55,u001,Single-stage KD,2023,2021,Distillation,Teacher and student outputs,Decoder supervision,Input-specific student,Ten student masks plus separate training experiments,,0,0,"1,3,5"
+56,u028,Reversible learning,2025,2018/2021,Encoder,Sequence features,Reversible interaction,Reversible feature synthesis,Two editions with complete grids,,2,0,I-IV
+57,u031,MBDR-V2,2025,2020,Fusion,Multiple branches,Architecture change,Modality association,Two architectures with printed sequence order,,2,0,"1,2"
+58,u034,Adaptive fusion,2025,2018/2020,Fusion,Multilevel features,Adaptive fusion,Masked attention,Two editions with complete grids,,2,0,1-3
+59,u035,MPDF-UNET,2025,2018/2020,Fusion,Modality priors and dynamic features,Intra fusion,Missing-input sampling,Two editions with complete grids,,2,0,2-4
+60,u041,P2MC,2025,2020,Completion,Modality prototypes,Prototype completion,Prototype-driven recovery,"BraTS 2020 only, SSRN version",,1,0,"1,4-7"
+61,u064,MIFPN,2025,2020,Fusion,Encoder features,Feature prompting,Modality prompts,15 regional sets for 2020,,1,0,"1,5"
+62,u065,Prototype learning,2026,2018/2020,Training,Class and modality prototypes,Contrastive losses,Modality masking,2018 grid plus seven 2020 inputs without T1ce,,1,0,"I,II,VI"
+63,u071,Guided-learning,2025,2018,Training,Guided feature paths,Guided learning,Specialized models for different input sets,"15 sets, checkpoint varies",,1,0,1
+64,u075,DFH,2025,2018,Pretraining,Multi-encoder features,Generative learning,Modality reconstruction during pretraining,15 sets and a 14-set ablation,,1,0,"2,3"
+65,u079,IMD-TumorSeg,2025,2018,Completion,Diffusion conditioning,Auxiliary diffusion,Missing modality diffusion,"2018 grid, 2020 results by input count only",,1,0,"1,4"
+66,u080,MARNet,2025,2020,Fusion,Multiscale features,Feature recalibration,Adaptive shape-aware fusion,15 regional sets,,1,0,"I,IV"

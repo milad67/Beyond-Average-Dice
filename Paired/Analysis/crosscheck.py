@@ -27,7 +27,7 @@ def stats(t):
  w=[r for r in t if r[2]]
  return (len(t),len(set(r[1] for r in t)),len(w),sum(r[3] for r in w),sum(r[5]>1 for r in w))
 extra=[]
-for a in [A[:26],A[:40],A[:48],A[:53],A]:
+for a in [A[:26],A[:40],A[:48],A[:54],A]:
  for k in ['all','across_only','any_duplicate','unique_family','first','last']:
   if k=='all':v=a
   elif k in ['first','last']:
@@ -35,14 +35,14 @@ for a in [A[:26],A[:40],A[:48],A[:53],A]:
   else:
    v=[r for r in a if not any(r[0]!=q[0] and q[4]==r[4] and (q[1]!=r[1] or k=='any_duplicate') for q in a)]
    if k=='unique_family':
-    v=[r for r in v if r[0] not in [29,30,32,33,39,49,50,52,57,59]]
+    v=[r for r in v if r[0] not in [29,30,32,33,39,49,50,52,58,60]]
   extra.append([len(a),k,*stats(v),' '.join(str(r[0]) for r in a if r not in v)])
 assert stats(A[:40])==(40,13,19,8,3)
 assert stats(A[:26])==(26,8,13,6,2)
-assert len(A)==60
+assert len(A)==61
 with (p/'cluster_check.csv').open('w',newline='') as f:
  w=csv.writer(f);w.writerow('scope rule n reports wins events events_above_one removed'.split());w.writerows(extra)
-for n,g in [(26,'results'),(53,'expanded_results'),(60,'all_printed_results')]:
+for n,g in [(26,'results'),(54,'expanded_results'),(61,'all_printed_results')]:
  assert len(read(g))==n
  for r,other in zip(A[:n],read(g)):assert int(other['event'])==int(r[2] and r[3])
-print('All 60 differences, matched means, counts and signs reproduced.')
+print('All 61 differences, matched means, counts and signs reproduced.')

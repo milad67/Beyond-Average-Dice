@@ -2,11 +2,11 @@
 
 Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation* by Milad Rostamian and Motahare Shekari.
 
-## Paired extension for version 9.1
+## Paired evidence for version 10
 
-The [supplementary search and analysis](Paired/README.md) extend the 26 core comparisons to **53 comparisons from 18 reports**. ET Dice improved across all 15 input sets in 24 comparisons. In 10 of those 24, removing T1ce from the complete input cost more after the intervention. Excluding all members of repeated ET reference groups left 3 of 10. The full search record includes 46 unresolved records. The latest review of 17 full texts added five pairs from two studies. The other 15 studies contribute separate descriptive results. The review is targeted.
+The [paired analysis](Paired/README.md) adds 28 comparisons from 11 reports to 26 core comparisons. Across 19 reports, 25 of 54 comparisons improved enhancing-tumor Dice on all 15 input sets. Withholding contrast-enhanced T1 produced a larger full-input penalty in 10 of these 25. Excluding repeated baseline profiles left 3 of 11. Four of the 219 supplementary search records remain unresolved. The 66-report core is fixed. See Paired/Verification/batch10.csv for the 46 final decisions and Paired/Analysis/regional10.csv for all regions.
 
-Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 60-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
+Use the commands in Paired/README.md after running the core scripts below. Analysis/expanded_results.csv in that directory stores the increase in the removal penalty. Its sign is opposite to the manuscript contrast A. The 61-comparison sensitivity set is separate. This repository distributes numerical evidence and scripts. It excludes patient images, weights and third-party papers.
 
 ## Reproduce the core results
 
@@ -33,7 +33,7 @@ The core extraction covers **66 reports**. Of these, 45 provided **112 complete 
 
 ## File guide
 
-- all_reports.csv links all IDs to the two manuscript tables and the evidence map. study_matrix.csv gives the intervention and missing-input mechanism. For the first 50 reports only, report_map.csv records the example used in Table 6. The 227 initial metric rows represent 223 contrasts. The 97 settings in ft_ablation_arms.csv are experimental arms, some with shared endpoints. Do not add them to the contrast count.
+- all_reports.csv links all IDs to the study catalogue and the evidence map. study_matrix.csv gives the intervention and missing-input mechanism. For the first 50 reports only, report_map.csv records the example used in Table 6. The 227 initial metric rows represent 223 contrasts. The 97 settings in ft_ablation_arms.csv are experimental arms, some with shared endpoints. Do not add them to the contrast count.
 - subsets.csv is the combined input for all 112 profiles. summary.csv, profiles.csv and matched_contexts.csv report the regional results. The 2019 ReHyDIL profile also appears in additional_inputs.csv. Each profile enters the combined input once.
 - IDs 51–54 use additional_inputs.csv and additional_ablations.csv. The field source_Dice retains the source endpoint when separate regions were unavailable. Fail-SafeAI scores were multiplied by 100. U025 has two conflicting reported drops. extension.py checks these files.
 - IDs 55–66 use the ft_ files. ft_decisions.csv also includes excluded record U066. ft_index.csv gives page, table and printed means. Join ft_grids.csv by profile. source_position follows the order of the input sets in the source. ft_partial.csv retains selected incomplete grids. The P2MC values come from SSRN 5958820. The associated journal DOI identifies the same work and was not used for extraction.

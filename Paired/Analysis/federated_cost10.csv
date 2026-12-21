@@ -1,0 +1,2 @@
+source,table,method,target,rounds_ratio,GB_ratio,time_ratio,peak_memory_ratio,reference
+S173,17,FedSTAR,0.65,0.68,0.69,0.79,1.41,FedAvg

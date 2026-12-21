@@ -1,5 +1,6 @@
 scenario,pairs,reports,wins,events,reports_with_wins,reports_with_event,conditional,macro_conditional,ratio_of_report_means,macro_joint,opposite,removed
 S027,1,1,1,0,1,0,0.0,0.0,0.0,0.0,0,
+S031,1,1,1,0,1,0,0.0,0.0,0.0,0.0,0,
 S060,1,1,0,0,0,0,,,,0.0,1,
 S070,6,1,1,0,1,0,0.0,0.0,0.0,0.0,1,
 S083,3,1,2,1,1,1,0.5,0.5,0.5,0.3333333,0,

@@ -49,19 +49,19 @@ id,source,name,group,coverage,edition,operation,table,search_id,manuscript_table
 48,ccsd,CCSD,4,Profile,2018,Combine distillation losses,3,,6
 49,malc,MALCNet,3,Profile,2019,Add first feature module,5,,6
 50,adapt,Feature mapper,3,Other,2021,Mapper without distillation,5,,6
-51,cmam,CMA-mmFormer,3,Other,2018,Reliability gate,"3,5",U025,7
-52,fed,FedAMM,4,Other,2020,Federated aggregation,"2,3",U074,7
-53,failsafe,Fail-SafeAI,5,Other,2020,Evidential prediction,2,U077,7
-54,rehy,ReHyDIL,4,Profile,2019,Layer selection,"1,2",U078,7
-55,u001,Single-stage KD,4,Other,2021,Decoder supervision,"1,3,5",U001,7
-56,u028,Reversible learning,2,Profile,2018/2021,Reversible interaction,I-IV,U028,7
-57,u031,MBDR-V2,2,Profile,2020,Architecture change,"1,2",U031,7
-58,u034,Adaptive fusion,2,Profile,2018/2020,Adaptive fusion,1-3,U034,7
-59,u035,MPDF-UNET,2,Profile,2018/2020,Intra fusion,2-4,U035,7
-60,u041,P2MC,3,Profile,2020,Prototype completion,"1,4-7",U041,7
-61,u064,MIFPN,3,Profile,2020,Feature prompting,"1,5",U064,7
-62,u065,Prototype learning,4,Profile,2018/2020,Contrastive losses,"I,II,VI",U065,7
-63,u071,Guided-learning,4,Profile,2018,Guided learning,1,U071,7
-64,u075,DFH,3,Profile,2018,Generative learning,"2,3",U075,7
-65,u079,IMD-TumorSeg,3,Profile,2018,Auxiliary diffusion,"1,4",U079,7
-66,u080,MARNet,2,Profile,2020,Feature recalibration,"I,IV",U080,7
+51,cmam,CMA-mmFormer,3,Other,2018,Reliability gate,"3,5",U025,6
+52,fed,FedAMM,4,Other,2020,Federated aggregation,"2,3",U074,6
+53,failsafe,Fail-SafeAI,5,Other,2020,Evidential prediction,2,U077,6
+54,rehy,ReHyDIL,4,Profile,2019,Layer selection,"1,2",U078,6
+55,u001,Single-stage KD,4,Other,2021,Decoder supervision,"1,3,5",U001,6
+56,u028,Reversible learning,2,Profile,2018/2021,Reversible interaction,I-IV,U028,6
+57,u031,MBDR-V2,2,Profile,2020,Architecture change,"1,2",U031,6
+58,u034,Adaptive fusion,2,Profile,2018/2020,Adaptive fusion,1-3,U034,6
+59,u035,MPDF-UNET,2,Profile,2018/2020,Intra fusion,2-4,U035,6
+60,u041,P2MC,3,Profile,2020,Prototype completion,"1,4-7",U041,6
+61,u064,MIFPN,3,Profile,2020,Feature prompting,"1,5",U064,6
+62,u065,Prototype learning,4,Profile,2018/2020,Contrastive losses,"I,II,VI",U065,6
+63,u071,Guided-learning,4,Profile,2018,Guided learning,1,U071,6
+64,u075,DFH,3,Profile,2018,Generative learning,"2,3",U075,6
+65,u079,IMD-TumorSeg,3,Profile,2018,Auxiliary diffusion,"1,4",U079,6
+66,u080,MARNet,2,Profile,2020,Feature recalibration,"I,IV",U080,6

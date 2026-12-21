@@ -8,8 +8,8 @@ def write(f,rows):
 series=read('new_pairs')[1:];grids=read('new_profiles')[1:]
 overall=[];cond=[]
 for label,keep in [('expanded',lambda r:r[6]=='extension'),
- ('v9_primary',lambda r:r[6]=='extension' and r[0] not in ('S083','S193')),
- ('without_second_batch',lambda r:r[6]=='extension' and r[0] not in ('S161','S144','S122','S083','S193')),
+ ('without_MMITS',lambda r:r[6]=='extension' and r[0]!='S031'),('v9_primary',lambda r:r[6]=='extension' and r[0] not in ('S083','S193','S031')),
+ ('without_second_batch',lambda r:r[6]=='extension' and r[0] not in ('S031','S161','S144','S122','S083','S193')),
  ('incremental_GSS',lambda r:r[6]=='extension'),
  ('without_S161',lambda r:r[6]=='extension' and r[0]!='S161'),
  ('without_meningioma',lambda r:r[6]=='extension' and r[:2]!=['S144','2023']),

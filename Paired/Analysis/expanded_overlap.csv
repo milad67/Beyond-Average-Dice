@@ -20,6 +20,7 @@ first,second,identical_ET,max_ET_gap,all_45,ET_15,ET_14_of_15,ET_within_0.10,ET_
 3,38,0,7.28,False,False,False,False,False,False,True
 3,46,15,0.00,True,True,True,True,True,True,True
 3,48,0,7.28,False,False,False,False,False,False,True
+3,54,0,7.58,False,False,False,False,False,False,True
 4,6,2,5.69,False,False,False,False,False,True,True
 4,9,0,8.77,False,False,False,False,False,False,True
 4,12,0,19.61,False,False,False,False,False,False,True
@@ -39,6 +40,7 @@ first,second,identical_ET,max_ET_gap,all_45,ET_15,ET_14_of_15,ET_within_0.10,ET_
 5,38,15,0.00,True,True,True,True,True,True,True
 5,46,0,7.28,False,False,False,False,False,False,True
 5,48,15,0.00,False,True,True,True,True,True,True
+5,54,0,3.64,False,False,False,False,False,True,True
 6,9,0,6.75,False,False,False,False,False,False,True
 6,12,0,16.14,False,False,False,False,False,False,True
 6,16,0,22.40,False,False,False,False,False,True,True
@@ -56,6 +58,7 @@ first,second,identical_ET,max_ET_gap,all_45,ET_15,ET_14_of_15,ET_within_0.10,ET_
 7,38,15,0.00,False,True,True,True,True,True,True
 7,46,0,7.28,False,False,False,False,False,False,True
 7,48,15,0.00,True,True,True,True,True,True,True
+7,54,0,3.64,False,False,False,False,False,True,True
 8,11,0,6.80,False,False,False,False,False,False,True
 8,14,0,18.24,False,False,False,False,False,False,True
 9,12,0,21.91,False,False,False,False,False,False,True
@@ -73,6 +76,7 @@ first,second,identical_ET,max_ET_gap,all_45,ET_15,ET_14_of_15,ET_within_0.10,ET_
 10,38,0,7.28,False,False,False,False,False,False,True
 10,46,14,0.54,False,False,True,False,True,True,True
 10,48,0,7.28,False,False,False,False,False,False,True
+10,54,0,7.45,False,False,False,False,False,False,True
 11,14,0,20.93,False,False,False,False,False,False,True
 12,16,0,36.08,False,False,False,False,False,False,True
 12,18,0,16.14,False,False,False,False,False,False,True
@@ -87,11 +91,13 @@ first,second,identical_ET,max_ET_gap,all_45,ET_15,ET_14_of_15,ET_within_0.10,ET_
 13,38,0,19.43,False,False,False,False,False,False,True
 13,46,0,22.07,False,False,False,False,False,False,True
 13,48,0,19.43,False,False,False,False,False,False,True
+13,54,0,17.65,False,False,False,False,False,False,True
 15,25,0,32.13,False,False,False,False,False,False,True
 15,36,0,21.73,False,False,False,False,False,False,True
 15,38,0,27.28,False,False,False,False,False,True,True
 15,46,0,21.73,False,False,False,False,False,False,True
 15,48,0,27.28,False,False,False,False,False,True,True
+15,54,0,25.92,False,False,False,False,False,True,True
 16,18,0,22.40,False,False,False,False,False,True,True
 16,24,0,29.11,False,False,False,False,False,False,True
 16,35,0,14.87,False,False,False,False,False,False,True
@@ -113,6 +119,7 @@ first,second,identical_ET,max_ET_gap,all_45,ET_15,ET_14_of_15,ET_within_0.10,ET_
 25,38,0,9.90,False,False,False,False,False,False,True
 25,46,0,14.64,False,False,False,False,False,False,True
 25,48,0,9.90,False,False,False,False,False,False,True
+25,54,0,8.22,False,False,False,False,False,False,True
 29,30,15,0.0,True,True,True,True,True,True,True
 29,31,15,0.0,True,True,True,True,True,True,True
 30,31,15,0.0,True,True,True,True,True,True,True
@@ -125,14 +132,18 @@ first,second,identical_ET,max_ET_gap,all_45,ET_15,ET_14_of_15,ET_within_0.10,ET_
 36,38,0,7.28,False,False,False,False,False,False,True
 36,46,15,0.00,True,True,True,True,True,True,True
 36,48,0,7.28,False,False,False,False,False,False,True
+36,54,0,7.58,False,False,False,False,False,False,True
 37,45,0,10.41,False,False,False,False,False,False,True
 37,47,15,0.00,True,True,True,True,True,True,True
 38,46,0,7.28,False,False,False,False,False,False,True
 38,48,15,0.00,False,True,True,True,True,True,True
+38,54,0,3.64,False,False,False,False,False,True,True
 39,40,15,0.0,True,True,True,True,True,True,True
 43,44,0,31.33,False,False,False,False,False,False,True
 45,47,0,10.41,False,False,False,False,False,False,True
 46,48,0,7.28,False,False,False,False,False,False,True
+46,54,0,7.58,False,False,False,False,False,False,True
+48,54,0,3.64,False,False,False,False,False,True,True
 49,50,15,0.0,True,True,True,True,True,True,True
 49,51,15,0.0,True,True,True,True,True,True,True
 50,51,15,0.0,True,True,True,True,True,True,True

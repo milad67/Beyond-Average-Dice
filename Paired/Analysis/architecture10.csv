@@ -1,0 +1,20 @@
+source,table,model,contrast,reference_ET,variant_ET,delta,scope
+S158,3,SCAR-Net,SCR without RGR,59.32,60.72,1.4,aggregate
+S158,3,SCAR-Net,SCR with RGR,60.07,61.43,1.36,aggregate
+S158,4,SCAR-Net,post-fusion to multiscale pre-fusion,60.94,61.43,0.49,RGR fixed
+S023,2,U-Net-MFI,all changes,49.93,59.53,9.6,15-set mean one fold
+S023,2,U-Net-MFI,add code to MFI,59.19,59.53,0.34,15-set mean one fold
+S080,3,MoME,all changes,61.4,64.0,2.6,aggregate
+S080,3,MoME,restore MoME,63.5,64.0,0.5,aggregate
+S108,III,GLR-Net,MM without MCL,68.4,70.0,1.6,aggregate
+S108,III,GLR-Net,MM with MCL,69.8,71.4,1.6,aggregate
+S150,5,MCU-Net,add Mamba encoder,61.3,65.4,4.1,mean
+S150,5,MCU-Net,add LMSC-Net,65.4,67.2,1.8,mean
+S150,5,MCU-Net,add MGSU,67.2,72.1,4.9,mean
+S078,4,IML-MAFI,add MAFI,55.75,57.13,1.38,aggregate
+S147,2,EDM,add EDM,62.4,63.9,1.5,summary
+S061,5,LGM,add LGM,55.7,57.5,1.8,15-set mean
+S016,6,Relation reconstruction,full method,41.06,45.62,4.56,T1 only
+S016,6,Relation reconstruction,full method,42.93,45.60,2.67,T2 only
+S016,6,Relation reconstruction,full method,42.33,43.79,1.46,FLAIR only
+S145,12,DAF-Net,zero filling to mean image,44.2,62.6,18.4,one available input

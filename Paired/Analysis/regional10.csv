@@ -1,0 +1,13 @@
+region,sequence,pairs,reports,wins,events,increases_gt1_among_wins,events_mean,all_pairs_opposite
+WT,FLAIR,54,19,29,5,0,2,14
+WT,T1,54,19,29,7,1,7,11
+WT,T1ce,54,19,29,11,0,5,15
+WT,T2,54,19,29,11,0,2,16
+TC,FLAIR,54,19,31,9,3,6,17
+TC,T1,54,19,31,8,3,3,17
+TC,T1ce,54,19,31,5,4,5,10
+TC,T2,54,19,31,9,3,4,12
+ET,FLAIR,54,19,25,9,2,6,22
+ET,T1,54,19,25,13,2,13,28
+ET,T1ce,54,19,25,10,4,5,20
+ET,T2,54,19,25,12,2,2,26
