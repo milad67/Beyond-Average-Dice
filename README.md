@@ -2,7 +2,21 @@
 
 Data and Python code for *Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation* by Milad Rostamian and Motahare Shekari.
 
-## Paired evidence for version 10.4
+## Review data and code, version 10.5
+
+Start with [extraction.csv](extraction.csv) for R identifiers in the paper. Each row combines the comparison, source table, reference, variant and scores. R1 to R227 cover 223 distinct comparisons in the initial 50 reports. A comparison can have more than one metric. The report ID in Table 6 refers to a paper. The R identifier refers to a metric row. For example, R119 and R120 refer to different loss terms in Table 2 of report 34.
+
+| Question | Files |
+| --- | --- |
+| Which articles contributed to each analysis? | [Report register](report_status.csv), [evidence copies](sources.csv), [core catalogue](all_reports.csv) |
+| Which scores produced the 112 profiles? | [All 1,680 input sets and 5,040 regional scores](subsets.csv) |
+| How were the 54 paired comparisons calculated? | [Input scores for ET](Paired/Analysis/expanded_cells_ET.csv), [contrasts](Paired/Analysis/expanded_results.csv), [sensitivity analyses](Paired/README.md) |
+| What did the searches retrieve? | [Core update](update_screen.csv), [paired search hits](Paired/Search/retrieval.csv), [eligibility decisions](Paired/Search/screen.csv) |
+| Which terms govern reuse? | [Code and table licences](LICENSE.md) |
+
+Run python3 build_extraction.py to regenerate the table and python3 build_extraction.py --check to check it without writing. This release preserves the scores and study selection of version 10.4. The three case illustrations are separate from the review analyses. The archive contains no individual MRI images, masks or model checkpoints.
+
+## Paired evidence
 
 The [paired analysis](Paired/README.md) adds 28 comparisons from 11 reports to 26 core comparisons. Across 19 reports, 25 of 54 comparisons improved enhancing-tumor Dice on all 15 input sets. Withholding contrast-enhanced T1 produced a larger full-input penalty in 10 of these 25. Excluding repeated baseline profiles left 3 of 11. Four of the 219 supplementary search records remain unresolved. The 66-report core is fixed. The [retrieval log](Paired/Verification/batch10.csv) gives the 46 final decisions. [Regional results](Paired/Analysis/regional10.csv) cover all three tumor regions.
 

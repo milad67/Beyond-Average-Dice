@@ -1,4 +1,4 @@
-"""Check the v10.4 manuscript against the released scores. Run without -O."""
+"""Check the v10.5 manuscript against the released scores. Run without -O."""
 from collections import Counter, defaultdict
 import csv
 from decimal import Decimal as D

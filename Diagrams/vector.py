@@ -32,7 +32,7 @@ art.mkdir(exist_ok=True)
 def begin(n,h,title,private=False):
  global p,H,svg,name,export
  H=h;export=here.parent/'Alternatives' if private else dest
- # Legacy drawing IDs map to stable supplement labels and 10.4 figure numbers.
+ # Legacy drawing IDs map to stable supplement labels and 10.5 figure numbers.
  panels={16:8,9:11,10:12,11:14,12:15,13:16,14:17}
  if n in panels:
   export=here/'Panels';export.mkdir(exist_ok=True);name='S'+str(panels[n])
